@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-11-28T07:41:39.271199+00:00",
+  "updated_at": "2026-11-28T19:57:43.156216+00:00",
   "articles": [
+    {
+      "id": "8670152938e7dd70",
+      "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+      "summary": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely to stick around for long.",
+      "url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T19:03:35+00:00"
+    },
+    {
+      "id": "cb314fb56fcba126",
+      "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+      "summary": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
+      "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T17:20:55+00:00"
+    },
+    {
+      "id": "50a29a9ad7a02c71",
+      "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
+      "summary": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T17:02:14+00:00"
+    },
+    {
+      "id": "ad39221b2bdd3e59",
+      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T15:22:32+00:00"
+    },
+    {
+      "id": "aa5981f9bd5f8caf",
+      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+      "summary": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T14:30:00+00:00"
+    },
+    {
+      "id": "49ef0a1b1032c54f",
+      "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
+      "summary": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet.",
+      "url": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T14:09:23+00:00"
+    },
+    {
+      "id": "8a943fa87e781bb8",
+      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+      "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "id": "6b021dad8d7dcc65",
+      "title": "Save $400 on this RTX 5070 Ti gaming laptop",
+      "summary": "You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly.",
+      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T13:39:27+00:00"
+    },
+    {
+      "id": "102d375ed6b890a1",
+      "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+      "summary": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
+      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T13:00:00+00:00"
+    },
+    {
+      "id": "ca1309fc3b4e4a91",
+      "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
+      "summary": "The Samsung 9100 Pro 2TB SSD is half price this Black Friday weekend.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T12:59:37+00:00"
+    },
+    {
+      "id": "cbbb9965b6bff305",
+      "title": "This itch.io game has you stealing RAM as RAM Altman",
+      "summary": "The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\"",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T12:30:00+00:00"
+    },
+    {
+      "id": "1eba356d57ec2ed7",
+      "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
+      "summary": "This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come.",
+      "url": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T12:15:55+00:00"
+    },
+    {
+      "id": "bab523c7a7a5d624",
+      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+      "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T12:00:00+00:00"
+    },
+    {
+      "id": "63f1d046fc177402",
+      "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
+      "summary": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
+      "url": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T11:30:00+00:00"
+    },
+    {
+      "id": "b359e3f6d57feda0",
+      "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
+      "summary": "Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function.",
+      "url": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T11:16:34+00:00"
+    },
+    {
+      "id": "f8a9d8fe4f3e8cd2",
+      "title": "Hair dye that turns your head into a brain-computer interface",
+      "summary": "eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.'",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T11:00:00+00:00"
+    },
+    {
+      "id": "f5dd1b5afe1b0cbf",
+      "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
+      "summary": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T10:45:00+00:00"
+    },
+    {
+      "id": "49a11f0f44330fb7",
+      "title": "Corsair's Xeneon Edge PC touchscreen is $50 off in all colors",
+      "summary": "Corsair's 14.5-inch touchscreen is $50 off in all five colors for Black Friday.",
+      "url": "https://www.tomshardware.com/pc-components/corsairs-xeneon-edge-pc-touchscreen-is-usd50-off-in-all-colors-tiny-14-5-inch-under-monitor-display-is-just-usd200",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T10:30:00+00:00"
+    },
+    {
+      "id": "47c9179736a71eac",
+      "title": "Onkyo's incredible Creator Series desktop PC speakers are almost 50% off — great sound and plenty of connections",
+      "summary": "Both Onkyo's Creator GX-10DB and Creator GX-30ARC desktop speakers are on a pretty decent sale at Amazon for Black Friday.",
+      "url": "https://www.tomshardware.com/speakers/onkyos-incredible-creator-series-desktop-pc-speakers-are-almost-50-percent-off-great-sound-and-plenty-of-connections",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T10:00:00+00:00"
+    },
+    {
+      "id": "af585889b50f721b",
+      "title": "Best Cyber Monday 2026 3D Printer deals live",
+      "summary": "The best Cyber Monday 3D printer deals that you can still buy this weekend.",
+      "url": "https://www.tomshardware.com/live/news/best-black-friday-3d-printer-deals-day-two",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T08:22:48+00:00"
+    },
     {
       "id": "d63a9fc7d59643f4",
       "title": "Best Black Friday 2026 tech deals live",
@@ -1980,186 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-20T11:04:48+00:00"
-    },
-    {
-      "id": "616c0891b30f92b5",
-      "title": "Redditor forced to bring desktop PC in checked luggage on US-to-UK flight with GPU still installed",
-      "summary": "A pissed traveler decided to check their desktop CPU after a check-in attendant refused to have it carried in the cabin, despite being historically allowed by the airline.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/redditor-puts-pc-into-checked-baggage-from-us-to-uk-flight-desktop-unit-miraculously-arrives-in-one-piece",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-20T11:00:00+00:00"
-    },
-    {
-      "id": "aa83cfc421980864",
-      "title": "OpenAI's AI models boost AMD's upcoming flagship GPU design by up to 14% in PPA",
-      "summary": "OpenAI helped AMD improve its upcoming flagship GPU design by 14% PPA — GPT models also helping Lisa Su's outfit boost its new CPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-20T10:30:00+00:00"
-    },
-    {
-      "id": "5e9a1ddb500bf4ca",
-      "title": "Autonomous 5-ton John Deere skid-steer loader trained to perform acrobatic maneuvers using AI",
-      "summary": "Videos of an incredibly acrobatic, nimble, and graceful John Deere 332G 5-tonne skid-steer loader have been shared by a group of researchers from the U.S. and Switzerland.",
-      "url": "https://www.tomshardware.com/tech-industry/robotics/autonomous-5-tonne-john-deere-skid-steer-loader-trained-to-perform-acrobatic-maneuvers-using-ai-researchers-discuss-reinforcement-learning-tech-in-a-paper-titled-heavy-metal-acrobatics",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-20T10:00:00+00:00"
-    },
-    {
-      "id": "fd3f6e58d61a7be5",
-      "title": "Get an RTX 5070 for just $839.99, a rare savings in the GPU wasteland",
-      "summary": "Get an RTX 5070 for just $839.99 — MSI GeForce RTX 5070 Ventus 2X OC 12 GB is currently on sale at Newegg",
-      "url": "https://www.tomshardware.com/pc-components/get-an-rtx-5070-for-just-usd839-99-a-rare-savings-in-the-gpu-wasteland-msi-geforce-rtx-5070-ventus-2x-oc-12-gb-is-currently-on-sale-at-newegg",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-20T00:59:02+00:00"
-    },
-    {
-      "id": "701a571706ec6c00",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "1a2257bdc2a6b7f9",
-      "title": "An update on Blueprints and the path to UE6",
-      "summary": "UE6 projects won’t include Blueprints or the Actor Gameplay Framework. Gameplay will be built in Verse and on the new Scene Graph framework. Epic Games’ EVP of Development Marcus Wassmer explains why, and what it means for your UE5 project.",
-      "url": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "824c03b970f1dc58",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "52fc319b6051ad3c",
-      "title": "Multiples vulnérabilités dans les produits VMware (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une injection SQL (SQLi). Google et Mandiant indiquent que la vulné",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1598/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "740fc61004c62220",
-      "title": "Multiples vulnérabilités dans Siemens Industrial Edge (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Industrial Edge. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1590/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "64de7ae98815ad45",
-      "title": "Multiples vulnérabilités dans les produits IBM (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1597/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "7a409d1e8d9a62db",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1592/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "c7b9dd7a65928af3",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1593/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "ac5acfd692d17223",
-      "title": "Multiples vulnérabilités dans les produits Mattermost (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1588/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "d6f7057dbfce3638",
-      "title": "Multiples vulnérabilités dans Apache Tomcat (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Tomcat. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1587/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "2964ab791a5b3823",
-      "title": "Vulnérabilité dans GitLab (20 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1591/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "6803b0e59a0c1347",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "547ca3211fb6844e",
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à l'intégrité des données et un déni de service.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1596/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "a533e93709e550cf",
-      "title": "Vulnérabilité dans Metabase (20 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Metabase. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1585/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "792656186c5977aa",
-      "title": "Multiples vulnérabilités dans Moodle (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Moodle. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1581/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
-    },
-    {
-      "id": "2da117339271b53e",
-      "title": "Multiples vulnérabilités dans Tenable Security Center (20 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Security Center. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1583/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-20T00:00:00+00:00"
     }
   ],
   "sources": [
