@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-28T19:57:43.156216+00:00",
+  "updated_at": "2026-11-29T07:19:02.934689+00:00",
   "articles": [
+    {
+      "id": "928016d3cf5e9614",
+      "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+      "summary": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
+      "url": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-11-28T21:18:30+00:00"
+    },
     {
       "id": "8670152938e7dd70",
       "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
@@ -2151,15 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-20T11:30:00+00:00"
-    },
-    {
-      "id": "ab8da567f7a156b8",
-      "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
-      "summary": "A huge discount on Amazon has brought the Gen 5 2TB Samsung 9100 Pro down to $349.99, an almost half-price saving compared to its list price.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/score-a-huge-49-percent-saving-on-a-2tb-samsung-9100-pro-ssd-while-you-can-now-17-5-cents-per-gb-ultra-fast-gen-5-drive-is-the-perfect-pc-storage-upgrade-down-to-usd349-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-20T11:04:48+00:00"
     }
   ],
   "sources": [
