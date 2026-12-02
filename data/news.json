@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-01T01:55:00.910790+00:00",
+  "updated_at": "2026-12-02T02:13:52.146808+00:00",
   "articles": [
+    {
+      "id": "5b5d0defa6fdc386",
+      "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
+      "summary": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T21:30:00+00:00"
+    },
+    {
+      "id": "ff4fe97d786b1a9f",
+      "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
+      "summary": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "id": "b71a10c214a5a104",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01T19:58:05+00:00"
+    },
+    {
+      "id": "c933d9097d7618e8",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01T19:40:00+00:00"
+    },
+    {
+      "id": "d4f682253a98df4f",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing...",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01T19:00:00+00:00"
+    },
+    {
+      "id": "16a02f697ee2dd2d",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-01T19:00:00+00:00"
+    },
+    {
+      "id": "bf37c9359a4eed02",
+      "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+      "summary": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T18:38:18+00:00"
+    },
+    {
+      "id": "bca860aea4cb452f",
+      "title": "This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display",
+      "summary": "Grab a budget gaming laptop with an Nvidia RTX 5050 GPU for less than $900.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T17:50:07+00:00"
+    },
+    {
+      "id": "d4d4ded16bc20b0b",
+      "title": "Intel upgrades bundled CPU coolers for 14th-Gen CPUs",
+      "summary": "Intel is updating the bundled coolers it offers for select 14th-Gen Raptor Lake Refresh CPUs, perhaps ahead of the reportedly Raptor Lake Next reveal we could see next year.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T16:45:00+00:00"
+    },
+    {
+      "id": "ea634198ac652d9f",
+      "title": "Amazon launches Eero Enterprise hardware subscription service",
+      "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
+      "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T16:11:40+00:00"
+    },
+    {
+      "id": "4429878c784dc5cc",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-01T15:56:55+00:00"
+    },
+    {
+      "id": "167cc122864d48b1",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-01T15:50:26+00:00"
+    },
+    {
+      "id": "d0b63e90570b8f09",
+      "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
+      "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T15:42:36+00:00"
+    },
+    {
+      "id": "415b1de861d1a17a",
+      "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
+      "summary": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T14:21:10+00:00"
+    },
+    {
+      "id": "85fb1620d2ccb6dd",
+      "title": "Enthusiast creates 3D-printed FPV drone for sabotaging Flock cameras",
+      "summary": "All things drones enthusiast Hoarder Sam has demonstrated their DeFlock drone design. Heaven forbid this tech is used to sabotage surveillance cameras.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T13:22:16+00:00"
+    },
+    {
+      "id": "6ac68785256d0b13",
+      "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
+      "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval.",
+      "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T12:59:11+00:00"
+    },
+    {
+      "id": "f49fc8a96a2bd3eb",
+      "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+      "summary": "The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the company stay out of trouble.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "id": "20b5ef3cc2335c9e",
+      "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
+      "summary": "A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design.",
+      "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-01T11:30:19+00:00"
+    },
     {
       "id": "da8b57256fbfc62b",
       "title": "Best USB charger and power bank deals 2026",
@@ -101,6 +263,15 @@
       "date": "2026-11-30T17:30:00+00:00"
     },
     {
+      "id": "b972b6e5c46914ab",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-11-30T17:30:00+00:00"
+    },
+    {
       "id": "08d557be7703b1c0",
       "title": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off",
       "summary": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $294.99, or $45 off — just what you need for a collection of ever-larger games.",
@@ -159,6 +330,15 @@
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open ",
       "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "id": "bf01440d21fc771b",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open ",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "category": "BTS SIO",
       "source": "GitHub Blog",
       "date": "2026-11-30T16:00:00+00:00"
@@ -965,6 +1145,33 @@
       "date": "2026-11-27T00:00:00+00:00"
     },
     {
+      "id": "64422a70855fa32b",
+      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "5e2f6ca81c5d0706",
+      "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "4d39e4efdbb805d9",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
       "id": "51f609fd8411b58f",
       "title": "Denny’s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
       "summary": "Denny's, the diner where Jensen Huang came up with the idea for Nvidia, has posted a 200-word statement to X in which it expressed its delight at his return to Nvidia after he initially resigned and admitted to an affair with a suspected Chinese spy.",
@@ -1226,6 +1433,24 @@
       "date": "2026-11-26T00:00:00+00:00"
     },
     {
+      "id": "5e7ef1a73add266b",
+      "title": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "27f22f0baf9808a0",
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-26T00:00:00+00:00"
+    },
+    {
       "id": "bf12e0075ca6e3af",
       "title": "Get an RTX 5060 prebuilt for just $750 in deal that seems too good to be true",
       "summary": "Walmart has an exceptional deal on an RTX 5060-powered gaming desktop, which is on sale for just $750 right now.",
@@ -1397,6 +1622,15 @@
       "date": "2026-11-25T16:00:00+00:00"
     },
     {
+      "id": "f1cc6317a0ededab",
+      "title": "Art of play in the age of AI",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-11-25T16:00:00+00:00"
+    },
+    {
       "id": "5e9c9e0997ef72b2",
       "title": "Best Black Friday Gaming PC Deals 2026",
       "summary": "We've gathered the top Black Friday pre-built gaming desktop deals. We're constantly updating this list with the best discounts across all retailers.",
@@ -1428,6 +1662,15 @@
       "title": "How to choose the next safe step in application modernization",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
       "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-11-25T15:00:00+00:00"
+    },
+    {
+      "id": "9c60ae96c5680390",
+      "title": "How to choose the next safe step in application modernization",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "category": "BTS SIO",
       "source": "GitHub Blog",
       "date": "2026-11-25T15:00:00+00:00"
@@ -1739,6 +1982,15 @@
       "date": "2026-11-24T17:00:00+00:00"
     },
     {
+      "id": "a0967f5f8986798c",
+      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+      "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-11-24T17:00:00+00:00"
+    },
+    {
       "id": "fad8b7dded1cca38",
       "title": "Best Black Friday gaming GPU deals 2026",
       "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Black Friday GPU deals across all sales at all retailers.",
@@ -1806,6 +2058,15 @@
       "title": "These are the gifts developers will actually want",
       "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
       "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-11-24T16:00:00+00:00"
+    },
+    {
+      "id": "40ac33f40767aef9",
+      "title": "These are the gifts developers will actually want",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "category": "BTS SIO",
       "source": "GitHub Blog",
       "date": "2026-11-24T16:00:00+00:00"
@@ -1899,267 +2160,6 @@
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "dc557fe9e16c60ac",
-      "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "67d542a451ebc187",
-      "title": "Grab a TP-Link tri-band Wi-Fi 7 router for less than $90",
-      "summary": "TP-Link is aiming for the value crown with a $90 tri-band Wi-Fi 7 router.",
-      "url": "https://www.tomshardware.com/networking/routers/grab-a-speedy-tp-link-tri-band-wi-fi-7-router-for-less-than-usd90-archer-be9500-router-is-55-percent-off-sports-10-gbe-wan-and-two-2-5-gbe-lan-ports",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T22:00:00+00:00"
-    },
-    {
-      "id": "9f6a4ab94c333638",
-      "title": "MacBook Neo falls to all-time low $599 in Amazon Black Friday sale — 256GB Citrus model price matches its original launch (Update: now $649)",
-      "summary": "Apple's MacBook Neo in citrus is down to $599, its original launch price from earlier this year, at Amazon.",
-      "url": "https://www.tomshardware.com/laptops/macbook-neo-falls-to-all-time-low-usd599-in-amazon-black-friday-sale-256gb-citrus-model-price-matches-its-original-launch",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T21:09:03+00:00"
-    },
-    {
-      "id": "11ba5f68c14e8cdb",
-      "title": "Jensen Huang returns to applause from employees at Nvidia HQ",
-      "summary": "Jensen Huang returned to the office after being reinstated to CEO to cheers, according to videos spread on social media.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-returns-to-applause-from-employees-at-nvidia-hq-some-employees-reportedly-disgruntled-by-return-saying-this-is-the-worst-outcome",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T21:00:00+00:00"
-    },
-    {
-      "id": "b741f8055682affe",
-      "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-      "summary": "Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to...",
-      "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-23T19:59:40+00:00"
-    },
-    {
-      "id": "1b745b421ea3e5ca",
-      "title": "Grab this $1199 Asus Prime RTX 5070 Ti for a 1440p or 4K gaming upgrade",
-      "summary": "RTX 5070 Ti graphics cards have been selling for close to twice their MSRP of late, but you can this Asus card for $1199 at Best Buy right now — the cheapest we've seen so far in the Black Friday frenzy.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-usd1199-asus-prime-rtx-5070-ti-for-a-1440p-or-4k-gaming-upgrade-best-buy-deal-gets-you-into-high-end-blackwell-for-hundreds-less",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T19:58:02+00:00"
-    },
-    {
-      "id": "197e1a490f0d1ba7",
-      "title": "Electric Intel Core Ultra 7 270K Plus deal knocks it down to just $232",
-      "summary": "The Intel Core Ultra 7 270K Plus is back in stock at Amazon for an all-time low price of just $232, over $80 off its average selling price.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/electric-intel-core-ultra-7-270k-plus-deal-knocks-it-down-to-just-usd232-25-percent-discount-marks-a-new-all-time-low-for-arrow-lake-refresh",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T19:24:52+00:00"
-    },
-    {
-      "id": "af6c7e3300f8049e",
-      "title": "Stock up on storage with 4TB T-Force G50 SSD at just $0.10 per GB",
-      "summary": "Team Group has an excellent deal on its 4TB T-Force G50 Evo, knocking the price down to just $0.10 per GB ahead on Black Friday.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/stock-up-on-storage-with-4tb-t-force-g50-ssd-at-just-usd0-10-per-gb-entry-level-pcie-4-0-drive-offers-decent-performance-and-lots-of-capacity",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T18:11:09+00:00"
-    },
-    {
-      "id": "6d0274c51bcb32b1",
-      "title": "Crucial’s 1TB P310 SSD plummets to £122 at Amazon for Black Friday",
-      "summary": "Grab 1TB of premium SSD storage for your PC or PS5 in this Amazon Black Friday deal.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/crucials-1tb-p310-ssd-plummets-to-gbp122-at-amazon-for-black-friday-boost-your-playstation-5-or-pc-storage-for-less",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T18:07:53+00:00"
-    },
-    {
-      "id": "9710a8ee8f630583",
-      "title": "Penguin shows off photonic memory box at SC26 that can expand AI accelerator capacity over optical links",
-      "summary": "Penguin Solutions demonstrates external memory box with up to 576 GB of HBM3E and 16 TB of DDR5 inside that connects to hosts using optical links. There is a major caveat with this one as it does not seem to support existing servers and accelerators.",
-      "url": "https://www.tomshardware.com/pc-components/dram/penguin-shows-off-photonic-memory-box-at-sc26-that-can-expand-ai-accelerator-capacity-over-optical-links-device-sports-up-to-576gb-of-hbm3e-customer-samples-expected-in-2027",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T18:00:00+00:00"
-    },
-    {
-      "id": "eb2701ff66febea2",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-23T17:20:37+00:00"
-    },
-    {
-      "id": "c04dcf5137601f99",
-      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
-      "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing...",
-      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-23T17:09:28+00:00"
-    },
-    {
-      "id": "716e7546307b4206",
-      "title": "AMD's top-performing Ryzen 9850X3D is now the same price as the 9800X3D, an all-time low",
-      "summary": "AMD's king of gaming CPUs, the Ryzen 7 9850X3D, is down to its lowest price ever at $399 ahead of Black Friday.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/amds-top-performing-ryzen-9800x3d-is-down-to-its-lowest-price-ever-at-usd399-get-the-fastest-gaming-cpu-and-save-usd80-off-list-price",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T17:00:00+00:00"
-    },
-    {
-      "id": "5c69a1d589f0c87e",
-      "title": "3D printer that promises simultaneous printing from all four heads gets $500,000 in crowdfunding",
-      "summary": "The $899 Co Print Quadro IQEX 3D printer raised over $500,000 on Kickstarter, exceeding its $50,000 goal.",
-      "url": "https://www.tomshardware.com/3d-printing/3d-printer-that-promises-simultaneous-printing-from-all-four-heads-gets-usd500-000-in-crowdfunding-four-printhead-co-print-quadro-msrp-set-at-just-usd899-promises-reduced-waste-and-faster-printing",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T16:30:59+00:00"
-    },
-    {
-      "id": "db6143fc8687bd64",
-      "title": "Save $2,000 on this sick Corsair RTX 5090 prebuilt gaming PC this Black Friday week",
-      "summary": "Most RTX 5090 prebuilts now run over five figures, but you can get this Corsair Vengeance system with 64GB of RAM and a 4TB SSD for $8999.99, or $2,000 off, this Black Friday deals week.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd2-000-on-this-sick-corsair-rtx-5090-prebuilt-gaming-pc-this-black-friday-week-awesome-rig-includes-9800x3d-power-64gb-of-ram-and-2tb-storage",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T16:23:32+00:00"
-    },
-    {
-      "id": "e586ae66d9d3c546",
-      "title": "Samsung Odyssey G8 G80SH 32-inch 4K OLED gaming monitor review: Color, performance and style",
-      "summary": "Samsung’s Odyssey G8 G80SH is a 32-inch Quantum Dot OLED with 4K resolution and 240 Hz. It delivers a huge color gamut along with smooth and responsive gaming and it supports HDR10+ with dynamic tone mapping.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsung-odyssey-g8-g80sh-32-inch-4k-oled-gaming-monitor-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T15:30:00+00:00"
-    },
-    {
-      "id": "7cfe5114f6e6572b",
-      "title": "Nvidia reinstates Jensen Huang as CEO following unanimous vote by company board",
-      "summary": "Nvidia has reinstated Jensen Huang as CEO, president, and a board member.",
-      "url": "https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T14:14:34+00:00"
-    },
-    {
-      "id": "aee8d10893050bf5",
-      "title": "Russia readying nuclear-armed satellite that could destroy every low-Earth-orbit satellite, report claims",
-      "summary": "Intelligence agencies believe that Russia has spent the last several years readying Sputnik-S, a satellite armed with a nuclear weapon that could be used to destroy rival satellites in Earth's orbit — and it's expected to launch before the end of 2026.",
-      "url": "https://www.tomshardware.com/tech-industry/space/russia-readying-nuclear-armed-satellite-that-could-destroy-every-low-earth-orbit-satellite-report-claims-kremlin-blasts-sputnik-s-claims-as-unfounded-allegations-and-propaganda",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-      "id": "5824d455ba93822c",
-      "title": "The RTX 5090’s 16-pin connector just got a free pin-by-pin watchdog",
-      "summary": "RTX Lens, a free open-source Windows app, reads per-pin current from Asus ROG Astral GPUs, WireView Pro II and MSI PSUs.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/the-rtx-5090s-16-pin-connector-just-got-a-free-pin-by-pin-watchdog-rtx-lens-taps-asus-astral-wireview-pro-ii-and-msi-psu-sensors-to-alert-your-phone-or-shut-down-your-pc",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T13:30:00+00:00"
-    },
-    {
-      "id": "8a0ccf685695f2b1",
-      "title": "MacBook modder turns Apple’s Force Touch trackpad into a speaker using haptic engine",
-      "summary": "The MacBook's Force Touch trackpad with its haptic engine can be used to make it into a speaker using some new 'No Speaker' software.",
-      "url": "https://www.tomshardware.com/laptops/macbooks/macbook-modder-turns-apples-force-touch-trackpad-into-a-speaker-using-haptic-engine-macbook-talks-using-only-vibrations-from-the-motor-can-play-speech-tones-and-even-music",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T13:00:00+00:00"
-    },
-    {
-      "id": "bb52cd9e0377df74",
-      "title": "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs",
-      "summary": "AI server OEMs are hiking prices post-contract up to 45% — financial firms building datacenters still pay up as \"the compute is valuable\"",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T12:30:00+00:00"
-    },
-    {
-      "id": "3b9b4f8e86e700f9",
-      "title": "Walmart has slashed $1,090 off this RTX 5070 gaming laptop, nearly half price",
-      "summary": "Save nearly 50% on this HyperX gaming laptop with RTX 5070.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/walmart-has-slashed-usd1-090-off-this-rtx-5070-gaming-laptop-nearly-half-price-get-a-ryzen-9-powered-machine-for-just-usd1-299",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T12:15:00+00:00"
-    },
-    {
-      "id": "a0f20ca2abe1d1c8",
-      "title": "President Trump says Nvidia board rehiring Jensen Huang would be best for the company and US",
-      "summary": "After saying that Nvidia's new CEO should come \"outside the company,\" U.S. Treasury Secretary Scott Bessent now argues that former chief Jensen Huang \"is on the outside,\" paving the way for a return following President Trump's declaration of his \"hope\" that Huang will be back.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/president-trump-says-nvidia-board-rehiring-jensen-huang-would-be-best-for-the-company-and-the-us-treasury-sec-bessent-walks-back-outsider-ceo-comments-claims-huang-is-technically-an-outsider-now",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T11:59:00+00:00"
-    },
-    {
-      "id": "edba3731c8338388",
-      "title": "Save $730 on this RTX 5070 Ti gaming PC from Cyberpower",
-      "summary": "An impressive gaming PC prebuilt with an RTX 5070 TI 16GB powering the graphics. All for just $2.479 in Walmart's Black Friday deal.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-this-rtx-5070-ti-gaming-pc-from-cyberpower-32gb-of-ram-16gb-of-vram-and-a-2tb-ssd-make-for-an-impressive-spec-sheet-for-only-usd2-479",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-23T11:39:43+00:00"
-    },
-    {
-      "id": "891ebef0cad9f388",
-      "title": "Do AI coding agents struggle with non-REST APIs?",
-      "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agen",
-      "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
-      "category": "BTS SIO",
-      "source": "Microsoft DevBlogs",
-      "date": "2026-11-23T10:25:28+00:00"
-    },
-    {
-      "id": "00d52199bef25f9e",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
-      "id": "6fb33d04e2ab51af",
-      "title": "Over 25 Unreal Engine games nominated at The Game Awards 2026",
-      "summary": "The Game Awards is returning to Los Angeles, and more than 25 Unreal Engine games have earned nods. Take a look at the nominated games built with Unreal Engine, from Phantom Blade Zero to Meccha Chameleon.",
-      "url": "https://www.unrealengine.com/news/over-25-unreal-engine-games-nominated-at-the-game-awards-2026",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
-      "id": "e8d5b20a8847da81",
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-23T00:00:00+00:00"
-    },
-    {
-      "id": "735a678da49dbeb9",
-      "title": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une injection de code indirecte à distance (XSS) et une injection de requêtes illégitimes par rebond (CSRF).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-23T00:00:00+00:00"
     }
   ],
   "sources": [
