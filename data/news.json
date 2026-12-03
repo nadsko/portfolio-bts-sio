@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-02T02:13:52.146808+00:00",
+  "updated_at": "2026-12-03T07:06:39.110618+00:00",
   "articles": [
+    {
+      "id": "cbe7fe7c43bf2c42",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-03T05:01:31+00:00"
+    },
+    {
+      "id": "4ffa25ee7aaebc6e",
+      "title": "HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID",
+      "summary": "HighPoint’s Rocket 7602L carries two Gen5 M.2 NVMe SSDs with bootable RAID, active cooling, and USB-C monitoring for $299.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T22:27:51+00:00"
+    },
+    {
+      "id": "d16f1bf5eea8aa98",
+      "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overc",
+      "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T21:30:00+00:00"
+    },
+    {
+      "id": "4a07fd5c2c0cc082",
+      "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
+      "summary": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T21:00:00+00:00"
+    },
+    {
+      "id": "a631707a165c2178",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-02T18:30:34+00:00"
+    },
+    {
+      "id": "8acc02bfee212a07",
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The...",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "id": "8a890e0dc2ba0dce",
+      "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
+      "summary": "Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T17:38:11+00:00"
+    },
+    {
+      "id": "4491adcf2f5098e5",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "id": "6a1108b346cd3546",
+      "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
+      "summary": "It remains unclear if Ms. Powell is still connected with the company",
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T16:30:00+00:00"
+    },
+    {
+      "id": "b63be8ae138dbd99",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-02T15:59:23+00:00"
+    },
+    {
+      "id": "ffaaca4a6f99baea",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-02T15:10:00+00:00"
+    },
+    {
+      "id": "8d911eb36001a8ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-02T15:06:47+00:00"
+    },
+    {
+      "id": "cfa80a752e66d820",
+      "title": "Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control",
+      "summary": "The project involved extensive hardware analysis, AI-assisted coding, and repeated testing to bring Corsair's cooling and RGB controls under one roof without compromising fan and pump functionality",
+      "url": "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T14:43:46+00:00"
+    },
+    {
+      "id": "2f21d100d0d0e7f0",
+      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+      "summary": "The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T12:53:04+00:00"
+    },
+    {
+      "id": "7c27534dd2b3766c",
+      "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
+      "summary": "Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair. Huang said in a lengthy five-page statement that \"America must win the global AI competition,\" and continued to share his opi",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T11:30:00+00:00"
+    },
+    {
+      "id": "5c2c0938eb6d7bc6",
+      "title": "Gift Razer's Wolverine V3 Pro wireless controller for less than half price",
+      "summary": "Pick up Razer's Wolverine V3 Pro wireless hall-effect controller for just $87 at Woot",
+      "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/gift-razers-wolverine-v3-pro-wireless-controller-for-less-than-half-price-woots-unbelievable-usd87-deal-strikes-56-percent-off-msrp",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T11:20:13+00:00"
+    },
+    {
+      "id": "01aa44887270a386",
+      "title": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+      "summary": "Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T11:00:00+00:00"
+    },
+    {
+      "id": "d4de1f72f107a165",
+      "title": "QR code stickers on some Xerox UK printers reroute to adult website",
+      "summary": "An anonymous owner bought a domain previously owned by a Xerox entity and turned it into an adult website.",
+      "url": "https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T10:30:00+00:00"
+    },
+    {
+      "id": "46a476d99ddc8aba",
+      "title": "Play Counter-Strike 1.6 inside AutoCAD with a 24MB plug-in",
+      "summary": "This AutoCAD plug-in loads the Counter-Strike 1.6 Dust 2 map and lets you play against bots directly on the engineering and design app.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/developer-recreates-counter-strike-1-6-in-autocad-24mb-plug-in-lets-gamers-enjoy-dust-2-in-its-full-vector-glory",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-02T10:00:00+00:00"
+    },
+    {
+      "id": "8fe571ad384ef01f",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-02T00:00:00+00:00"
+    },
     {
       "id": "5b5d0defa6fdc386",
       "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
@@ -1172,6 +1352,78 @@
       "date": "2026-11-27T00:00:00+00:00"
     },
     {
+      "id": "e9a63fb36085a965",
+      "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "f3cb96565327abfb",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "ed79d45d38838b3a",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "e98a1ac8fce5c747",
+      "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "b7fd842cf74d1c7b",
+      "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "3c022555e6a1eaf5",
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "f1209b9ee59656f0",
+      "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "73f0b444a921f1a7",
+      "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
       "id": "51f609fd8411b58f",
       "title": "Denny’s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
       "summary": "Denny's, the diner where Jensen Huang came up with the idea for Nvidia, has posted a 200-word statement to X in which it expressed its delight at his return to Nvidia after he initially resigned and admitted to an affair with a suspected Chinese spy.",
@@ -1908,258 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-24T18:53:17+00:00"
-    },
-    {
-      "id": "ab1f5954949b8b3d",
-      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
-      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24T18:44:05+00:00"
-    },
-    {
-      "id": "adb3732b9a60ae29",
-      "title": "3D printer tool changers are cheaper than ever, now starting at just $599 with multiple models at lowest-ever pricing",
-      "summary": "Tool-changer printers save tons of filament when printing multi-color or multi-material models, and they used to be very expensive. But not anymore, as multiple models are now on sale at or near their lowest-ever prices.",
-      "url": "https://www.tomshardware.com/3d-printing/3d-printer-tool-changers-are-cheaper-than-ever-now-starting-at-just-usd599-with-multiple-models-at-lowest-ever-pricing-these-game-changing-multi-material-multi-color-filament-saving-printers-are-all-on-sale",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T18:30:00+00:00"
-    },
-    {
-      "id": "30d009fcfa39d29f",
-      "title": "RAM price tracking 2026",
-      "summary": "Check the best prices on DDR5 and DDR4 memory kits of different capacities.",
-      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/ram-price-tracking-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T17:58:48+00:00"
-    },
-    {
-      "id": "31437106ec6fb44b",
-      "title": "The SSD crisis is being defeated with Black Friday 1TB and 2TB deals at less than $0.15 per GB",
-      "summary": "Some 1TB and 2TB PCIe 4.0 SSDs are cheaper than when we reviewed them at less than $0.15 per GB.",
-      "url": "https://www.tomshardware.com/pc-components/the-ssd-crisis-is-being-defeated-with-black-friday-1tb-and-2tb-deals-at-less-than-usd0-15-per-gb-some-pcie-4-0-ssds-are-now-cheaper-than-when-we-reviewed-them",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T17:40:00+00:00"
-    },
-    {
-      "id": "33f3c02e1b94572e",
-      "title": "The best Switch 2 accessories on sale now",
-      "summary": "Upgrade your Nintendo Switch 2 with these essential accessories",
-      "url": "https://www.tomshardware.com/video-games/handheld-gaming/the-best-nintendo-switch-2-accessories-on-sale-now-for-black-friday-2026-controllers-cameras-cases-screen-protectors-and-more",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T17:33:05+00:00"
-    },
-    {
-      "id": "db82b1b3ec08f7a3",
-      "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
-      "summary": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond. Preparing this data for AI-based market...",
-      "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "id": "7057a24125f9dd57",
-      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-      "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "id": "0e69297806a7f7d4",
-      "title": "These four 27-inch OLED 240 Hz QHD gaming monitors are stellar deals at less than $300",
-      "summary": "You don't have to break the bank to get a 240 Hz OLED gaming monitor",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/these-four-27-inch-oled-240-hz-qhd-gaming-monitors-are-stellar-deals-at-less-than-usd300-acer-aoc-gigabyte-and-innocn-rock-qd-oled-and-woled-panels",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "id": "a0967f5f8986798c",
-      "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-      "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "id": "fad8b7dded1cca38",
-      "title": "Best Black Friday gaming GPU deals 2026",
-      "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Black Friday GPU deals across all sales at all retailers.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-amd-intel",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:59:36+00:00"
-    },
-    {
-      "id": "6a28e842b3bf4bfd",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-24T16:34:13+00:00"
-    },
-    {
-      "id": "91a0cae5ad36415d",
-      "title": "Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings",
-      "summary": "Prosecutors found dozens of recordings of OpenAI meetings and conversations recorded from a covert listening device inside one of the company's conference rooms.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/saudi-openai-eavesdropper-who-bugged-company-office-had-hundreds-of-private-recordings-was-in-frequent-communication-with-saudi-government-perp-had-dozens-of-recordings-of-discussions-of-trade-secrets",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:30:00+00:00"
-    },
-    {
-      "id": "7715eba787168510",
-      "title": "Dell XPS 13 hits all-time low $549 for Black Friday",
-      "summary": "The Dell XPS 13 is at an all-time low price of $549 for Black Friday.",
-      "url": "https://www.tomshardware.com/laptops/dell-xps-13-hits-all-time-low-usd549-for-black-friday-dell-continues-to-challenge-macbook-neo",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:17:46+00:00"
-    },
-    {
-      "id": "385f1a846c310b4b",
-      "title": "Tom's Hardware’s CES 2027 Awards: How to enter your product",
-      "summary": "Here’s how to submit your products for Tom's Hardware CES 2027 Awards.",
-      "url": "https://www.tomshardware.com/pc-components/toms-hardwares-ces-2027-awards-how-to-enter-your-product",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:03:29+00:00"
-    },
-    {
-      "id": "93df888ed16e740f",
-      "title": "Bambu Lab shows off H3C tool changer, first laser at Formnext 2026",
-      "summary": "The latest in 3D printing tech comes to Frankfurt.",
-      "url": "https://www.tomshardware.com/3d-printing/bambu-lab-shows-off-h3c-tool-changer-first-laser-at-formnext-2026-prusa-research-snapmaker-creality-elegoo-anycubic-and-flashforge-also-on-display",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "20fba793f80d6151",
-      "title": "Reinstated Nvidia CEO Jensen Huang must still face China congressional and Senate Banking committees",
-      "summary": "The Nvidia CEO will face the Select Committee on China December 1 and then the Senate Banking Committee on December 3.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "215487d78b45f131",
-      "title": "These are the gifts developers will actually want",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "40ac33f40767aef9",
-      "title": "These are the gifts developers will actually want",
-      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "501829c08003afa7",
-      "title": "This $479 RTX 5060 Ti 8GB gives you a big step up in performance for an RTX 5060 price",
-      "summary": "RTX 5060s and RTX 5060 Ti 8GB cards are selling for about the same price right now, so step up to 5060 Ti power for just a bit more cash with this Gigabyte deal.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/this-usd479-rtx-5060-ti-8gb-gives-you-a-big-step-up-in-performance-for-an-rtx-5060-price-twin-fan-gigabyte-eagle-card-is-a-great-1080p-gaming-upgrade",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T15:44:57+00:00"
-    },
-    {
-      "id": "741fcd8b2d9b09ab",
-      "title": "Is “sort by impact” just vibes?",
-      "summary": "You ask an agent for your top five, sorted by impact, and it hands you a confident list. But you never said what impact means, so what did the agent actually sort by? We ran four models through the same lists 1,500 times to find out, and what we found should change how you ask fo",
-      "url": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
-      "category": "BTS SIO",
-      "source": "Microsoft DevBlogs",
-      "date": "2026-11-24T15:23:13+00:00"
-    },
-    {
-      "id": "48afdff0070d0b2a",
-      "title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
-      "summary": "Where Winds Meet moves between distant mountain landscapes, bustling streets, and quiet moments with its characters. For Everstone Studio, bringing more...",
-      "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-24T14:00:00+00:00"
-    },
-    {
-      "id": "da40938c65a65160",
-      "title": "Sharge's Disk Pro 2 USB hub and actively cooled M.2 enclosure drops to its lowest-ever price",
-      "summary": "Sharge's see-through hub with the ports you need and up to 8TB of storage is now on sale for $66.51 for the Lite model, or $80.91 for the Ultra model that supports up to 8K and faster card reader speeds.",
-      "url": "https://www.tomshardware.com/pc-components/sharges-disk-pro-2-usb-hub-and-actively-cooled-m-2-enclosure-drops-to-its-lowest-ever-price-one-of-my-favorite-products-of-2026-now-starts-at-just-usd66",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T09:30:00+00:00"
-    },
-    {
-      "id": "90e3a6fa4a56e8b6",
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "326f047ea3672e71",
-      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "26885f6bf5a792c5",
-      "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "a8a70c9858ce470b",
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "0a8e226027a3aaa2",
-      "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "id": "f9b456d8574f2d43",
-      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-24T00:00:00+00:00"
     }
   ],
   "sources": [
