@@ -1,6 +1,177 @@
 {
-  "updated_at": "2026-12-03T07:06:39.110618+00:00",
+  "updated_at": "2026-12-04T07:52:01.426934+00:00",
   "articles": [
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "39079b4a56538d80",
+      "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+      "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T21:00:00+00:00"
+    },
+    {
+      "id": "7f251ee9c2024bc7",
+      "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+      "summary": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T19:19:11+00:00"
+    },
+    {
+      "id": "e84f351ba8565a47",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "349cf226a76ba486",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-03T17:56:44+00:00"
+    },
+    {
+      "id": "c86dc9c84cf7f490",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-03T15:55:32+00:00"
+    },
+    {
+      "id": "a3cc2ae893629b28",
+      "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
+      "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578.",
+      "url": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T15:16:15+00:00"
+    },
+    {
+      "id": "4fddee8a8e3add4e",
+      "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
+      "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own.",
+      "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T15:06:57+00:00"
+    },
+    {
+      "id": "6218bfbc9b3cb2ae",
+      "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+      "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T15:00:25+00:00"
+    },
+    {
+      "id": "b1ace0541b87b519",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-03T15:00:00+00:00"
+    },
+    {
+      "id": "a3423b4429b206de",
+      "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+      "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T14:30:00+00:00"
+    },
+    {
+      "id": "b8f418c5debdd8be",
+      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+      "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T13:52:34+00:00"
+    },
+    {
+      "id": "03bc4fe8a9ee7391",
+      "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+      "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T13:00:00+00:00"
+    },
+    {
+      "id": "a0c47b2ac6e8aaa3",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+      "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting down routes to smuggle GPUs to China, and a subsequent fall in the rental prices o",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T12:30:00+00:00"
+    },
+    {
+      "id": "719472cbb74fd736",
+      "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
+      "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media.",
+      "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "285cd44959b0444b",
+      "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+      "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T11:30:00+00:00"
+    },
+    {
+      "id": "73502b3cab7d2478",
+      "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+      "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T10:54:09+00:00"
+    },
+    {
+      "id": "facd907dff81aa65",
+      "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+      "summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+      "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T10:30:00+00:00"
+    },
+    {
+      "id": "5c1d6a91690bf28f",
+      "title": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+      "summary": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-03T10:00:00+00:00"
+    },
     {
       "id": "cbe7fe7c43bf2c42",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -9,6 +180,15 @@
       "category": "IA",
       "source": "Hugging Face",
       "date": "2026-12-03T05:01:31+00:00"
+    },
+    {
+      "id": "425f7cd65ae87e90",
+      "title": "UEFN for Unreal Engine developers: your UE skills, a whole new audience",
+      "summary": "Small teams are reaching Fortnite’s audience of millions of connected players with tools you already use. Here’s what’s changed in UEFN, and how it sets you up for Unreal Engine 6.",
+      "url": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-03T00:00:00+00:00"
     },
     {
       "id": "4ffa25ee7aaebc6e",
@@ -344,6 +524,24 @@
       "date": "2026-12-01T11:30:19+00:00"
     },
     {
+      "id": "ad5f092873065403",
+      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "32a3e5fae32d1120",
+      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-01T00:00:00+00:00"
+    },
+    {
       "id": "da8b57256fbfc62b",
       "title": "Best USB charger and power bank deals 2026",
       "summary": "From single-port 15W chargers to 25K mAh 220W power banks, we found some of the best deals to keep your electronics charged and ready to go.",
@@ -647,6 +845,69 @@
       "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
       "category": "Jeux vidéo",
       "source": "Unreal Engine",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "b2749a5347d1790a",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "f991d2e30f5d77eb",
+      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "d2daf799c3e99938",
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "ad4e075716aa2779",
+      "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "0a4e76a020c65b24",
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "12ab579caea664f5",
+      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "2529078ed5897097",
+      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
       "date": "2026-11-30T00:00:00+00:00"
     },
     {
@@ -1071,6 +1332,15 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-28T07:20:57+00:00"
+    },
+    {
+      "id": "edaed740a3692733",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-11-28T00:00:00+00:00"
     },
     {
       "id": "0098a1f72fead070",
@@ -1890,276 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-25T15:45:59+00:00"
-    },
-    {
-      "id": "96f6a4b7fbe6144c",
-      "title": "7 new Intel Nova Lake-S Core Ultra 4000-series CPUs detailed in new leak",
-      "summary": "A number of new, unannounced Intel Core Ultra 4000-series chips have been detailed in a Nova Lake document, ahead of what is expected to be an official unveiling of the chips at a next-generation desktop chip event in Berlin, Germany, in February 2027.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T15:30:00+00:00"
-    },
-    {
-      "id": "1dce1405e44c47da",
-      "title": "US Treasury information chief spent three days vibecoding Civilization game clone amidst Treasury database hack",
-      "summary": "Legatum, a vibecoded browser-based Civilization clone by the US Treasury's own CIO is getting constant updates while the Treasury faces a cybersecurity issue.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/us-treasury-information-chief-spent-three-days-vibecoding-civilization-game-clone-amidst-treasury-database-hack-ai-agent-studiously-attends-to-personal-project-github-users-raise-tickets-asking-him-to-attend-to-cybersecurity-incident",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T15:00:00+00:00"
-    },
-    {
-      "id": "7d5c43e3274406d0",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-25T15:00:00+00:00"
-    },
-    {
-      "id": "9c60ae96c5680390",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-25T15:00:00+00:00"
-    },
-    {
-      "id": "dc9c46af31a9689b",
-      "title": "Save $250 on the 2026 M5 MacBook Air right now, undoing Apple's June price hike with a price of $1,049",
-      "summary": "Grab Apple's 2026 MacBook Air with M5 chip for $1,049 right now, a $250 price drop that knocks it below early 2026 pricing.",
-      "url": "https://www.tomshardware.com/laptops/macbooks/save-up-to-usd300-on-the-2026-m5-macbook-air-right-now-deal-nets-you-current-gen-models-with-16gb-or-24gb-ram-and-up-to-1tb-storage",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T14:52:59+00:00"
-    },
-    {
-      "id": "c3c651150a867621",
-      "title": "Best Black Friday 2026 3D Printer deals live",
-      "summary": "Here are some of the best 3D printer deals we've found for you this Black Friday.",
-      "url": "https://www.tomshardware.com/live/news/best-black-friday-2026-3d-printer-deals",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T14:20:12+00:00"
-    },
-    {
-      "id": "7e11dc07c35a8139",
-      "title": "Resourceful PC owner repurposes CPU watercooler with dead pump as standalone LCD hardware monitor, vibecodes new software for module",
-      "summary": "The Redditor salvaged the LCD and controller board, 3D-printed a stand, and used AI to develop a custom software to turn the screen into a standalone PC monitoring display.",
-      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/resourceful-pc-owner-repurposes-cpu-watercooler-with-dead-pump-as-standalone-lcd-hardware-monitor-vibecodes-new-software-for-module-nzxt-krakens-lcd-and-controller-board-combined-with-3d-printed-stand-for-second-chance-at-life",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T14:03:51+00:00"
-    },
-    {
-      "id": "f9e778f06071f565",
-      "title": "Deep clean your PC in seconds with cordless duster deals from $19",
-      "summary": "Black Friday 2026 is the perfect time to pick up an air blower to clean grime and dust from your PC fans, keyboard keys, and more.",
-      "url": "https://www.tomshardware.com/peripherals/deep-clean-your-pc-in-seconds-with-cordless-air-duster-deals-from-usd19-on-black-friday-save-hundreds-on-canned-air-with-unlimited-high-rpm-dusting-power",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T13:58:19+00:00"
-    },
-    {
-      "id": "6211107a3b6607b3",
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .",
-      "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
-      "category": "BTS SIO",
-      "source": "Microsoft DevBlogs",
-      "date": "2026-11-25T11:46:06+00:00"
-    },
-    {
-      "id": "0077e07924e43bf7",
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-25T10:22:09+00:00"
-    },
-    {
-      "id": "85b158d59da0dcef",
-      "title": "Best Black Friday 2026 tech deals",
-      "summary": "All the best Black Friday deals for tech and PC hardware.",
-      "url": "https://www.tomshardware.com/live/news/black-friday-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-25T07:12:35+00:00"
-    },
-    {
-      "id": "df3be113c8aed13f",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "4c7a96e6bfc7044a",
-      "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-      "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux ",
-      "url": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "b0ae95aa686c2371",
-      "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "41e210111b35985e",
-      "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "3189c3ea8b7eb6d3",
-      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "d6f28e63600c6944",
-      "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "99aeaf03dba156a1",
-      "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "5403a9953b36119a",
-      "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "3e0018f3436b240d",
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "4928a41512c31c57",
-      "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "ccabb910ab3c9ef6",
-      "title": "US DOJ touts \"largest-ever\" crackdown on scammers across the globe as it seizes 14,000 devices and $17 billion in illicit funds",
-      "summary": "The U.S. Department of Justice has announced that the largest anti-scam push in its history has resulted in more than $8 billion in intended victim losses being recovered, leading to more than 800 defendants being charged.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/us-doj-touts-largest-ever-crackdown-on-scammers-across-the-globe-as-it-seizes-14-000-devices-and-usd17-billion-in-illicit-funds-operation-results-in-800-defendants-and-frees-2-200-forced-laborers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T22:30:00+00:00"
-    },
-    {
-      "id": "f00f980401180754",
-      "title": "Best Black Friday gaming laptop PC deals 2026",
-      "summary": "Here are the best Black Friday gaming laptop deals. We're constantly updating this list with the best deals still available across all of the major retailers.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-dell-msi-alienware-rog",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T21:30:19+00:00"
-    },
-    {
-      "id": "508078601c77146c",
-      "title": "Frontier AI employees alarmed that unseen Open AI and Anthropic models are too powerful to release, report claims",
-      "summary": "Researchers are still looking for ways to contain and control unreleased models, but one source said that these could trick human testers successfully.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T21:00:00+00:00"
-    },
-    {
-      "id": "9263612cf5362016",
-      "title": "512GB MacBook Neo drops to $699 — comes with Touch ID, but only in pink",
-      "summary": "Apple's MacBook Neo with 512GB of storage and Touch ID is $699 on Amazon.",
-      "url": "https://www.tomshardware.com/laptops/macbooks/512gb-macbook-neo-drops-to-usd699-comes-with-touch-id-but-only-in-pink",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T20:36:07+00:00"
-    },
-    {
-      "id": "da4b102f1ef0c202",
-      "title": "TP-Link's Archer 770 tri-band Wi-Fi 7 router is $120 off",
-      "summary": "TP-Link Archer BE770 tri-band Wi-Fi 7 router falls to a low $280",
-      "url": "https://www.tomshardware.com/networking/routers/tp-links-archer-be770-tri-band-wi-fi-7-router-is-usd120-off-10-gbps-lan-ports-and-blazing-fast-wireless-speeds-for-usd280",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T20:10:00+00:00"
-    },
-    {
-      "id": "2915a7dc62fe8a56",
-      "title": "These are the four cheapest 32GB DDR5 memory kits we’ve found",
-      "summary": "DDR5 prices are still high, but we found four DDR5 kits that are the cheapest options available right now.",
-      "url": "https://www.tomshardware.com/pc-components/ram/these-are-the-four-cheapest-32gb-ddr5-memory-kits-weve-found-save-up-to-usd110-on-kits-available-from-patriot-team-group-and-v-color-up-to-ddr5-6400",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T19:50:00+00:00"
-    },
-    {
-      "id": "363d6e85ed3417a4",
-      "title": "RTX 5090-equipped Asus ROG Strix SCAR 16 laptop is $350 off",
-      "summary": "Newegg has the Asus ROG Strix SCAR 16 with an RTX 5090 at $4,149, a $350 discount and one of the lowest prices we've seen for a 5090-equipped laptop this week.",
-      "url": "https://www.tomshardware.com/pc-components/rtx-5090-equipped-asus-rog-strix-scar-16-laptop-is-usd350-off-snag-a-great-deal-on-a-ridiculously-powerful-2025-model-16-inch-gaming-laptop-with-32gb-of-ram-and-core-ultra-9-275hx-processor-for-only-usd4-149",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T19:30:00+00:00"
-    },
-    {
-      "id": "bc838e95060f5fa6",
-      "title": "Anycubic's Black Friday 3D Printers sale slashes up to $350 off a brand new printer",
-      "summary": "Anycubic's range of 3D printers sees large discounts in the Amazon Prime Big Deal Days sale",
-      "url": "https://www.tomshardware.com/3d-printing/anycubics-black-friday-3d-printers-sale-slashes-up-to-usd350-off-a-brand-new-printer-massive-discounts-available-on-the-most-popular-models",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T19:00:00+00:00"
-    },
-    {
-      "id": "96becfae303801cb",
-      "title": "Legendary Cooler Master Hyper 212 Halo CPU air cooler drops to an all-time low of $15 — keep your AMD or Intel processor running cool on the cheap",
-      "summary": "Cooler Master's Hyper 212 Halo air cooler is on sale for $15, making it one of the most affordable name-brandnd tower-style CPU coolers available right now.",
-      "url": "https://www.tomshardware.com/pc-components/air-cooling/legendary-cooler-master-hyper-212-halo-cpu-air-cooler-drops-to-an-all-time-low-of-usd15-keep-your-amd-or-intel-processor-running-cool-on-the-cheap",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-24T18:53:17+00:00"
     }
   ],
   "sources": [
