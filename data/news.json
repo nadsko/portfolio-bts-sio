@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-05T07:38:20.642930+00:00",
+  "updated_at": "2026-12-05T20:24:42.646939+00:00",
   "articles": [
+    {
+      "id": "92d26ce5bf3eeef7",
+      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T16:13:39+00:00"
+    },
+    {
+      "id": "5f5b4144ec8aad1a",
+      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+      "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T15:11:20+00:00"
+    },
+    {
+      "id": "be83520a5c833c52",
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T14:47:15+00:00"
+    },
+    {
+      "id": "86d5ff2aa14f8fe4",
+      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+      "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T14:06:03+00:00"
+    },
+    {
+      "id": "509ec556a036f68c",
+      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
+      "summary": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from big names like Creality, Elegoo, Prusa and more.",
+      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "id": "fec4e83fb9165bdf",
+      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T12:42:33+00:00"
+    },
+    {
+      "id": "51544fdf06203d4f",
+      "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+      "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounde",
+      "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T12:30:00+00:00"
+    },
+    {
+      "id": "c4cc4cf0c5d5ef5b",
+      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+      "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "id": "003ec9f762fc10ea",
+      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+      "summary": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T11:30:00+00:00"
+    },
+    {
+      "id": "3db0a2a7d3dd46c4",
+      "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+      "summary": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
+      "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T11:00:00+00:00"
+    },
     {
       "id": "264d76f0f867e53a",
       "title": "Intel’s Nova Lake processors will not require new CPU cooler",
@@ -2070,96 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-26T15:52:52+00:00"
-    },
-    {
-      "id": "f406b4d02a6a7555",
-      "title": "15 tech gadgets that improved my tech life are on sale for less than $50",
-      "summary": "From electric screwdrivers to high-res webcams, these are inexpensive game-changers.",
-      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/15-tech-gadgets-that-improved-my-tech-life-are-on-sale-for-less-than-usd50-black-friday-pricing-means-some-are-even-under-usd25",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T15:45:16+00:00"
-    },
-    {
-      "id": "22f1dbcb2e78a6c5",
-      "title": "New delidding tool helps you bake your CPU in the oven to remove heatspreader",
-      "summary": "Thermal Grizzly just released a CNC-machined CPU delidding tool designed to be placed in an oven after the IHS is loosened.",
-      "url": "https://www.tomshardware.com/pc-components/cooling/new-delidding-tool-helps-you-bake-your-cpu-in-the-oven-to-remove-heatspreader-delid-heat-mate-complements-delid-die-mate-reducing-mechanical-stress-on-the-cpu",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T15:00:00+00:00"
-    },
-    {
-      "id": "9099ac88cc5b3720",
-      "title": "Best Black Friday RAM deals 2026",
-      "summary": "We're rounding up the best Black Friday RAM deals from retailers across the U.S. here.",
-      "url": "https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T14:57:07+00:00"
-    },
-    {
-      "id": "c1ddac7f63a34188",
-      "title": "Ukraine downs Russian jet-drone with cheap high-powered laser for the first time",
-      "summary": "Ukraine has shot down a Russian jet-powered Shahed drone using an air defense laser for the first time.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-downs-russian-jet-drone-with-cheap-high-powered-laser-for-the-first-time-super-fast-shahed-knocked-out-by-a-4-kilowatt-test-system",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T14:30:00+00:00"
-    },
-    {
-      "id": "a7bc3e61b86f3e7f",
-      "title": "Best Black Friday Wi-Fi router deals 2026",
-      "summary": "Save big with one of these excellent Wi-Fi router Black Friday deals. We're constantly updating this list with the best deals across all retailers.",
-      "url": "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T14:23:51+00:00"
-    },
-    {
-      "id": "cb26888e8e9bbe0f",
-      "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
-      "summary": "Another great entry level PC in the Amazon Black Friday sale.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T14:19:17+00:00"
-    },
-    {
-      "id": "44ae7de16768586d",
-      "title": "Solo developer vibe codes a gallery hosting 36 classic GPU demos",
-      "summary": "A solo developer known as arkits has created an online gallery to view classic 3D graphics demos live in the browser.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/solo-developer-vibe-codes-a-gallery-hosting-36-classic-gpu-demos-preservation-effort-includes-3dfx-voodoo-showcases-from-1997-nvidia-bubble-and-more",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T14:00:00+00:00"
-    },
-    {
-      "id": "67feaba46d912d30",
-      "title": "CPU Price Index 2026",
-      "summary": "In our CPU price index, we find the lowest prices on the most popular CPUs so you don't have to.",
-      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/lowest-cpu-prices-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T13:57:19+00:00"
-    },
-    {
-      "id": "a3378f99c2f0caeb",
-      "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys backed by $15,000 daily fines",
-      "summary": "New York Governor Kathy Hochul has signed a bill that effectively bans the sale of toys with built-in AI chatbots within the state over concerns about what they might say to kids.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T13:30:00+00:00"
-    },
-    {
-      "id": "a734da9d3a1d8760",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-26T11:37:17+00:00"
     }
   ],
   "sources": [
