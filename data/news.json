@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-05T20:24:42.646939+00:00",
+  "updated_at": "2026-12-06T07:25:43.582002+00:00",
   "articles": [
+    {
+      "id": "cf91a1fbdb5c04dd",
+      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-05T21:00:00+00:00"
+    },
     {
       "id": "92d26ce5bf3eeef7",
       "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
@@ -2151,15 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-26T16:00:00+00:00"
-    },
-    {
-      "id": "1706f6524c1b3b26",
-      "title": "Save 21% on this ultra-fast 2TB SanDisk Optimus GX Pro 8100 SSD, now just 17.5 cents per GB",
-      "summary": "A huge discount on the Gen 5 2TB Sandisk Optimus GX Pro 8100, down to $349.99 right now.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/save-21-percent-on-this-ultra-fast-2tb-sandisk-optimus-gx-pro-8100-ssd-now-just-17-5-cents-per-gb-rebranded-sn8100-offers-gen-5-speeds-of-up-to-14-900-mb-s-at-a-record-low-price",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-26T15:52:52+00:00"
     }
   ],
   "sources": [
