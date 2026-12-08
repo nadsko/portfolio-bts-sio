@@ -1,6 +1,177 @@
 {
-  "updated_at": "2026-12-08T01:55:44.870284+00:00",
+  "updated_at": "2026-12-08T18:14:15.169321+00:00",
   "articles": [
+    {
+      "id": "4720ae183c24f10c",
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
+      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-08T17:24:54+00:00"
+    },
+    {
+      "id": "25acd5352d2fc433",
+      "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+      "summary": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T17:00:07+00:00"
+    },
+    {
+      "id": "ef43fb9c865d0336",
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "1051982155453556",
+      "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
+      "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T16:09:46+00:00"
+    },
+    {
+      "id": "890d2b770b84bbb7",
+      "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
+      "summary": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "id": "865772a02d6b1432",
+      "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
+      "summary": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T14:29:54+00:00"
+    },
+    {
+      "id": "c3fd6a86c37e0cce",
+      "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
+      "summary": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "id": "f7dbb99fae8b5138",
+      "title": "AI data centers will add an average of $300 to the cost of new cars next year",
+      "summary": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T13:57:43+00:00"
+    },
+    {
+      "id": "aa6dc633b3310628",
+      "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
+      "summary": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T13:30:00+00:00"
+    },
+    {
+      "id": "e9d17345477c8b8e",
+      "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
+      "summary": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T13:10:00+00:00"
+    },
+    {
+      "id": "e83ea6d386cd4290",
+      "title": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
+      "summary": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
+      "url": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T12:40:00+00:00"
+    },
+    {
+      "id": "cefb0a857ae4815f",
+      "title": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
+      "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
+      "url": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T12:10:00+00:00"
+    },
+    {
+      "id": "9748db8fa408e7fd",
+      "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
+      "summary": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T11:40:00+00:00"
+    },
+    {
+      "id": "491e31e0f02c8712",
+      "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron",
+      "summary": "Redditor mods a GeForce GTX 970 card from 4 GB to 8 GB of VRAM with simple tools — operation was surprisingly easy thanks to built-in memory profile",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T11:15:00+00:00"
+    },
+    {
+      "id": "83ae3dfacba6a073",
+      "title": "Score 32GB DDR5 at its lowest price in months and save $160, now $419",
+      "summary": "Buy 32GB of V-Color Manta XSky RAM for only $419, making it one of the best deals out there for memory right now.",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T10:55:56+00:00"
+    },
+    {
+      "id": "f18d645b9a0e2d6a",
+      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+      "summary": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
+      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T10:50:00+00:00"
+    },
+    {
+      "id": "7b75116dd38ac79e",
+      "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+      "summary": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
+      "url": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T10:25:00+00:00"
+    },
+    {
+      "id": "1690f44a2f8b24ee",
+      "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
+      "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-08T10:00:00+00:00"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-08T00:00:00+00:00"
+    },
     {
       "id": "7aa4bc1de1a6d88d",
       "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
@@ -551,6 +722,51 @@
       "date": "2026-12-04T00:00:00+00:00"
     },
     {
+      "id": "236be0ffa35b50a0",
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "f0cdb74e2da78f79",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "da269b6ea3ca7ef7",
+      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "5bc0da8e1bc04fd0",
+      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "65f2b1a49d11b02a",
+      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
       "id": "39079b4a56538d80",
       "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
       "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.",
@@ -789,6 +1005,24 @@
       "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "5edbf1281be40560",
+      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "13c45cbae147ee01",
+      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-03T00:00:00+00:00"
@@ -1926,240 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-28T13:00:00+00:00"
-    },
-    {
-      "id": "ca1309fc3b4e4a91",
-      "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
-      "summary": "The Samsung 9100 Pro 2TB SSD is half price this Black Friday weekend.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T12:59:37+00:00"
-    },
-    {
-      "id": "cbbb9965b6bff305",
-      "title": "This itch.io game has you stealing RAM as RAM Altman",
-      "summary": "The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\"",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T12:30:00+00:00"
-    },
-    {
-      "id": "1eba356d57ec2ed7",
-      "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
-      "summary": "This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come.",
-      "url": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T12:15:55+00:00"
-    },
-    {
-      "id": "bab523c7a7a5d624",
-      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
-      "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T12:00:00+00:00"
-    },
-    {
-      "id": "63f1d046fc177402",
-      "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
-      "summary": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
-      "url": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T11:30:00+00:00"
-    },
-    {
-      "id": "b359e3f6d57feda0",
-      "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
-      "summary": "Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function.",
-      "url": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T11:16:34+00:00"
-    },
-    {
-      "id": "f8a9d8fe4f3e8cd2",
-      "title": "Hair dye that turns your head into a brain-computer interface",
-      "summary": "eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.'",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T11:00:00+00:00"
-    },
-    {
-      "id": "f5dd1b5afe1b0cbf",
-      "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
-      "summary": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T10:45:00+00:00"
-    },
-    {
-      "id": "49a11f0f44330fb7",
-      "title": "Corsair's Xeneon Edge PC touchscreen is $50 off in all colors",
-      "summary": "Corsair's 14.5-inch touchscreen is $50 off in all five colors for Black Friday.",
-      "url": "https://www.tomshardware.com/pc-components/corsairs-xeneon-edge-pc-touchscreen-is-usd50-off-in-all-colors-tiny-14-5-inch-under-monitor-display-is-just-usd200",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T10:30:00+00:00"
-    },
-    {
-      "id": "47c9179736a71eac",
-      "title": "Onkyo's incredible Creator Series desktop PC speakers are almost 50% off — great sound and plenty of connections",
-      "summary": "Both Onkyo's Creator GX-10DB and Creator GX-30ARC desktop speakers are on a pretty decent sale at Amazon for Black Friday.",
-      "url": "https://www.tomshardware.com/speakers/onkyos-incredible-creator-series-desktop-pc-speakers-are-almost-50-percent-off-great-sound-and-plenty-of-connections",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T10:00:00+00:00"
-    },
-    {
-      "id": "af585889b50f721b",
-      "title": "Best Cyber Monday 2026 3D Printer deals live",
-      "summary": "The best Cyber Monday 3D printer deals that you can still buy this weekend.",
-      "url": "https://www.tomshardware.com/live/news/best-black-friday-3d-printer-deals-day-two",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T08:22:48+00:00"
-    },
-    {
-      "id": "d63a9fc7d59643f4",
-      "title": "Best Black Friday 2026 tech deals live",
-      "summary": "All the best Black Friday deals for tech and PC hardware you can still buy this weekend.",
-      "url": "https://www.tomshardware.com/live/news/black-friday-2026-day-four",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-28T07:20:57+00:00"
-    },
-    {
-      "id": "edaed740a3692733",
-      "title": "Evaluating agents entirely on the Hub",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "id": "0098a1f72fead070",
-      "title": "This Lenovo LOQ notebook with Arc B390 graphics is just $799 this Black Friday",
-      "summary": "Good cheap gaming notebooks are hard to find this Black Friday, but Lenovo's LOQ laptop with Arc B390 graphics gets you there for just $799.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T23:33:28+00:00"
-    },
-    {
-      "id": "67189661507b21f2",
-      "title": "Get a perfect Alienware 4K OLED 32\" display with RGB subpixels for $150 off",
-      "summary": "Get a perfect Alienware AW3226Q 4K OLED 32\" display with RGB subpixels for $549.99, or $150 off — 165 Hz refresh rate, 1000-nits HDR, and Dolby Vision support",
-      "url": "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T23:10:19+00:00"
-    },
-    {
-      "id": "cef7005780cfa1ca",
-      "title": "SanDisk’s lightning-fast Optimus GX Pro 8100 2TB NVMe SSD is 21% off and $0.18 cents per GB",
-      "summary": "2TB SanDisk Optimus GX Pro 8100 PCIe 5.0 SSD is down to an all-time low of $349, making it one of the cheapest 2TB Gen5 drives around.",
-      "url": "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T22:19:56+00:00"
-    },
-    {
-      "id": "46922312711d823c",
-      "title": "Black Friday 2026 gaming monitor deals live",
-      "summary": "The best Black Friday monitor sales, live round-the-clock coverage of all the best deals.",
-      "url": "https://www.tomshardware.com/live/news/black-friday-2026-monitor-deals-oled-4k-gaming",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T21:49:59+00:00"
-    },
-    {
-      "id": "1b89685d790c6421",
-      "title": "AMD's ultimate Ryzen 9 9950X3D2 CPU is down to its lowest price with $140 savings",
-      "summary": "Grab AMD's most powerful CPUs, the Ryzen 9 9950X3D2 or 9950X3D, at all-time-low prices during Black Friday.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/amds-ultimate-ryzen-9-9950x3d2-cpu-is-down-to-its-lowest-price-with-usd140-savings-single-cache-ryzen-9-9950x3d-is-also-on-a-deep-usd115-discount",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T21:29:33+00:00"
-    },
-    {
-      "id": "0b2b1670d64e1a5b",
-      "title": "Samsung's 49-inch OLED gaming monitor drops to a new low price of $854",
-      "summary": "Amazon is offering the Samsung Odyssey G9 G93SC at a price of $854, a new all-time low. The gaming monitor often sells for above $1,20",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T21:06:27+00:00"
-    },
-    {
-      "id": "1f1e7990e328e4d0",
-      "title": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 17% off",
-      "summary": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 20% off — a complement of 12 outlets available with surge protection",
-      "url": "https://www.tomshardware.com/pc-components/protect-your-pc-console-or-tv-with-a-cyberpower-st900u-ups-for-just-usd99-95-or-17-percent-off-a-complement-of-12-outlets-available-with-surge-protection",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T20:30:00+00:00"
-    },
-    {
-      "id": "ce8d4f7091d1eb6b",
-      "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies",
-      "summary": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 — aural bliss for your games and movies",
-      "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T19:49:01+00:00"
-    },
-    {
-      "id": "233c4e554dce51fc",
-      "title": "Get the cheapest RTX 5070 around this Black Friday with Gigabyte's $839 Gaming OC card",
-      "summary": "Looking for a midrange RTX 50-series upgrade this Black Friday? The Gigabyte Gaming RTX 5070 gets you a big cooler and RGB flair for the lowest price we've seen this week.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/get-the-cheapest-rtx-5070-around-this-black-friday-with-gigabytes-usd839-gaming-oc-card-midrange-blackwell-continues-to-shine-with-dlss-4-5-and-dlss-5",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T19:38:08+00:00"
-    },
-    {
-      "id": "87ce4455897f0132",
-      "title": "This Silicon Power SSD is selling for a stunning 10 cents per GB — at only $209, this is the best 2TB SSD deal on Newegg",
-      "summary": "Grab 2TB of storage for 10 cents per GB at Newegg. Silicon Power's P34A60 is one of the best-value SSD deals during the Black Friday sales.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/this-silicon-power-ssd-is-selling-for-a-stunning-10-cents-per-gb-at-only-usd209-this-is-the-best-2tb-ssd-deal-on-newegg",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T19:35:21+00:00"
-    },
-    {
-      "id": "baec09df9c6015d4",
-      "title": "Get a 29% discount on the 280,000-RPM MiaEpic Z3 electric air duster",
-      "summary": "The MiaEpic Z3 electric air duster comes with four nozzles and two brush attachments, allowing you to use it for your PC, accessories, and other things around the house. It also has a massive battery and digital display, helping you keep track of its battery levels, so you never ",
-      "url": "https://www.tomshardware.com/pc-components/get-a-29-percent-discount-on-the-280-000-rpm-miaepic-z3-electric-air-duster-keeping-your-pc-clean-doesnt-have-to-be-pricey",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T19:20:00+00:00"
-    },
-    {
-      "id": "53a6ef4ba23618e5",
-      "title": "Best Black Friday deals on tools for building PCs",
-      "summary": "We've scoured the internet and found the best Black Friday deals on tools.",
-      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/best-pc-building-tool-deals-screwdrivers-blowers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T18:48:17+00:00"
-    },
-    {
-      "id": "4678c3a205a073fe",
-      "title": "Here are the best retro tech deals we've found for Black Friday",
-      "summary": "Retro tech is cool, and we've scoured the internet for the best deals on nostalgic technology.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/here-are-the-best-retro-tech-deals-weve-found-for-black-friday-deals-on-retro-tech-for-the-modern-pc-setup",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T18:30:12+00:00"
     }
   ],
   "sources": [
