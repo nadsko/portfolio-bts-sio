@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-07T07:59:30.737332+00:00",
+  "updated_at": "2026-12-08T01:55:44.870284+00:00",
   "articles": [
+    {
+      "id": "7aa4bc1de1a6d88d",
+      "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
+      "summary": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T22:30:00+00:00"
+    },
+    {
+      "id": "d9847c854ebbd02e",
+      "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
+      "summary": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
+      "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T22:00:00+00:00"
+    },
+    {
+      "id": "44b4a20cb61c6012",
+      "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternative",
+      "summary": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T21:30:00+00:00"
+    },
+    {
+      "id": "3d05de3da557192d",
+      "title": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
+      "summary": "When looking to refactor the way it stored 300 TB of contracting data, Docusign found that its inability to get its hands on new server hardware meant it had to ditch in-house hosting in favor of Microsoft's Azure cloud platform.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T21:00:00+00:00"
+    },
+    {
+      "id": "a0bc238f53fc8d13",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-07T16:54:29+00:00"
+    },
+    {
+      "id": "61f23dedb3e05e82",
+      "title": "Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible $400 (36%) off right now",
+      "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $400 off at W00t! The all-time low price of $699.99 makes this Editor's Choice a great upgrade. Grab it while it lasts!",
+      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T16:30:00+00:00"
+    },
+    {
+      "id": "16d1d9f567e2d930",
+      "title": "HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package",
+      "summary": "With a colorful OLED display, long battery life, and respectable performance, the OmniBook 5 is a credible entry in the $700 to $900 ultraportable field.",
+      "url": "https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T16:00:00+00:00"
+    },
+    {
+      "id": "34a0f3ac88b43bc6",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+      "summary": "Union leaders for Micron Taiwan are set to begin a hunger strike outside Taoyuan City Hall on Monday due to the lack of a unified union across the country.",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T15:58:59+00:00"
+    },
+    {
+      "id": "292bb6045a3bc77a",
+      "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+      "summary": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rival models on Nvidia’s GB300 at 1,589 tokens per second per chip.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "id": "c705535dff13c634",
+      "title": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
+      "summary": "Corsair has withdrawn its recently released Nautilus II AIO CPU cooling units from distribution after users reported leaks.",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T14:22:42+00:00"
+    },
+    {
+      "id": "27d4f4d6008c3df7",
+      "title": "China sends four mice with wireless brain computer interfaces into space",
+      "summary": "China launched a quartet of mice into space last Wednesday, and two of them fitted with wireless brain computer interfaces.",
+      "url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T13:58:23+00:00"
+    },
+    {
+      "id": "2057123754f9e2a0",
+      "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
+      "summary": "SpaceX will be able to \"beat\" undersea cables with future V4 satellites, according to Elon Musk, after JPMorgan Chase CEO Jamie Dimon shared his concerns about the security of the data cables underpinning global finance networks.",
+      "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T13:24:51+00:00"
+    },
+    {
+      "id": "dbc2f39336a2234a",
+      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
+      "summary": "China’s draft rule would require a license to export 3D NAND bonding tech, which could threaten YMTC’s reported patent deals.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T13:02:44+00:00"
+    },
+    {
+      "id": "d7b5d9f222431f97",
+      "title": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
+      "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T12:50:00+00:00"
+    },
+    {
+      "id": "c14dfda97becd25a",
+      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "summary": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T12:25:00+00:00"
+    },
+    {
+      "id": "fd89daee2c6e594c",
+      "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+      "summary": "C.C. Wei walks into a room full of customers and tool CEOs and says, 'I have good news and bad news. The bad news is we have no extra wafers. The good news is, you are all here, so now everyone knows whose fault that is.'",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T12:03:08+00:00"
+    },
+    {
+      "id": "86c65c0f6f25fffa",
+      "title": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187",
+      "summary": "This pre-built ABS rig comes with a ten-core Intel Core i5-14400F CPU, an Nvidia GeForce RTX 5060 GPU, a 1TB SSD, and 32GB of RAM for $1,187.49.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T11:47:05+00:00"
+    },
+    {
+      "id": "effe033f899fbe8d",
+      "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+      "summary": "How AI can help to identify the right materials for next generation of hard drives.",
+      "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T10:30:00+00:00"
+    },
+    {
+      "id": "d0e3210790f7f405",
+      "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
+      "summary": "AMD's FSR Diamond potentially competes with DLSS 5 with neural rendering; let's hope it isn't as horrifying as DLSS 5's first impressions.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-07T10:00:00+00:00"
+    },
+    {
+      "id": "d46886757902f8d6",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-07T00:00:00+00:00"
+    },
     {
       "id": "2651ba1592e8dfd2",
       "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
@@ -555,6 +735,60 @@
       "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "7907376ced1e27ad",
+      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "54f902f2d559340f",
+      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "52fe2e9b623c3975",
+      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "1c82a12a37aab11f",
+      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "146eff172e039563",
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "4c5d54a3d038eb79",
+      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-03T00:00:00+00:00"
@@ -1926,240 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-11-27T18:30:12+00:00"
-    },
-    {
-      "id": "0659c88e2319d2bb",
-      "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
-      "summary": "TKTK",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T18:20:00+00:00"
-    },
-    {
-      "id": "a1a3969449d35c15",
-      "title": "Tons of motherboards are on sale right now, some over 40% off – we sorted through them for you and picked out a few of the best deals",
-      "summary": "We collated all of the motherboards down to these few which offer the some of the best combinations of hardware and cost during Black Friday",
-      "url": "https://www.tomshardware.com/pc-components/tons-of-motherboards-are-on-sale-right-now-some-over-40-percent-off-we-sorted-through-them-for-you-and-picked-out-a-few-of-the-best-deals",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T18:00:00+00:00"
-    },
-    {
-      "id": "10dedfcd75038297",
-      "title": "iBuyPower’s Black Friday offers net you $650 off powerful RTX 5080 prebuilt PC",
-      "summary": "Prebuilt PC extraordinaires iBuyPower is having a huge Black Friday sale across a whole range of products, including a powerful bundle on an all-AMD Ryzen 9 7800X3D / RX 9070 XT build, which will also net you free bundled extras, including a set of Asus peripherals and a 144Hz FH",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/ibuypowers-black-friday-offers-net-you-usd650-off-powerful-rtx-5080-prebuilt-pc-stackable-offer-code-can-net-you-a-bargain-bundle-with-a-free-monitor-and-peripherals",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T17:30:00+00:00"
-    },
-    {
-      "id": "02abb9c544b0535f",
-      "title": "The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for amazing $1,200 off",
-      "summary": "The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for just $3,799 — highest-end gear for less price than a comparable desktop",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/the-hyperx-omen-max-16-gaming-laptop-with-a-rtx-5090-and-a-core-i9-ultra-can-be-yours-for-an-amazing-usd1-200-off-highest-end-gear-for-26-percent-off-less-than-a-comparable-desktop-pc",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T17:20:00+00:00"
-    },
-    {
-      "id": "a05fdeeef9886505",
-      "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-      "summary": "AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretches the demand for smoo",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T17:00:00+00:00"
-    },
-    {
-      "id": "f7e7d0fb24ef3528",
-      "title": "Best Black Friday gaming monitor deals 2026",
-      "summary": "Save big with one of these great Black Friday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T16:59:53+00:00"
-    },
-    {
-      "id": "6513a24f1d37f732",
-      "title": "This $619 PowerColor Radeon RX 9070 GRE is the cheapest around this Black Friday",
-      "summary": "PowerColor's Radeon RX 9070 GRE is just $619 at Amazon this Black Friday — a rare midrange gaming GPU deal in today's tough market.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/this-usd619-powercolor-radeon-rx-9070-gre-is-the-cheapest-around-this-black-friday-grab-a-great-1080p-or-1440p-gaming-upgrade-for-a-great-price",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T16:41:32+00:00"
-    },
-    {
-      "id": "c9a3050ab5aaae9a",
-      "title": "These are the best Black Friday gaming mouse deals we've found so far",
-      "summary": "We've rounded up the best Black Friday deals on gaming mice for every type of gamer — whether you're looking for ultra-lightweight, tons of buttons, or even modular mice, we've got you covered.",
-      "url": "https://www.tomshardware.com/peripherals/gaming-mice/these-are-the-best-black-friday-gaming-mouse-deals-weve-found-so-far-even-the-newer-generations-are-on-sale",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T16:40:42+00:00"
-    },
-    {
-      "id": "b9f681dcfd21b38c",
-      "title": "These are the best gaming laptop deals we've found this Black Friday to suit all budgets",
-      "summary": "Looking to grab yourself a gaming laptop this Black Friday? These are the best deals that we've found so far, and you can net up to $1200 off MSRP on a range of systems across all reasonable budgets.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/these-are-the-best-gaming-laptop-deals-weve-found-this-black-friday-to-suit-all-budgets-save-up-to-usd1-200-off-a-range-of-portable-powerhouses",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T16:12:07+00:00"
-    },
-    {
-      "id": "5a0889a17d297c36",
-      "title": "Grab a new Secretlab gaming chair or desk to upgrade your setup in its Black Friday sale with up to $537 off",
-      "summary": "Grab a new gaming chair or desk in this Secretlab Black Friday sale.",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T16:02:59+00:00"
-    },
-    {
-      "id": "e181ec522d8e1955",
-      "title": "This clever $11 external PC power switch lets you boot your rig without reaching under your desk",
-      "summary": "This $11 desk gadget means you don't have to bend down to turn your PC on or off. It's a must-buy option for anyone with a gaming PC under their desk.",
-      "url": "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T15:43:07+00:00"
-    },
-    {
-      "id": "c8c89ca51d4d9722",
-      "title": "Best motherboard deals 2026",
-      "summary": "Here are the best Black Friday motherboard deals available right now. We're constantly updating this list with the best deals across all your favorite retailers.",
-      "url": "https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-amd-intel",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T15:42:24+00:00"
-    },
-    {
-      "id": "af43e1be93b37282",
-      "title": "Best Black Friday Gaming PC Deals live",
-      "summary": "The very best pre-built gaming PC deals you can buy on Black Friday.",
-      "url": "https://www.tomshardware.com/live/news/black-friday-gaming-pc-deals-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T08:02:03+00:00"
-    },
-    {
-      "id": "680d47ad83d298f9",
-      "title": "Best Black Friday 2026 tech deals live",
-      "summary": "All the best Black Friday deals for tech and PC hardware.",
-      "url": "https://www.tomshardware.com/live/news/black-friday-2026-day-three",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-27T07:19:47+00:00"
-    },
-    {
-      "id": "c2bd7953104652e4",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "64422a70855fa32b",
-      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "5e2f6ca81c5d0706",
-      "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "4d39e4efdbb805d9",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "e9a63fb36085a965",
-      "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "f3cb96565327abfb",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "ed79d45d38838b3a",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "e98a1ac8fce5c747",
-      "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "b7fd842cf74d1c7b",
-      "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "3c022555e6a1eaf5",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "f1209b9ee59656f0",
-      "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "73f0b444a921f1a7",
-      "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-11-27T00:00:00+00:00"
     }
   ],
   "sources": [
