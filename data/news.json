@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-10T14:23:46.845751+00:00",
+  "updated_at": "2026-12-11T09:12:06.161552+00:00",
   "articles": [
+    {
+      "id": "21e50d90d7ee5b05",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-10T22:01:44+00:00"
+    },
+    {
+      "id": "dfe611e2e27d4de2",
+      "title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+      "summary": "Cloudflare is set to remove the 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms.",
+      "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T21:30:00+00:00"
+    },
+    {
+      "id": "aefab045aa524484",
+      "title": "North Korean fake job interview hackers leave keylogger database open — security researchers discover GitHub containing source code revealing how operation worked",
+      "summary": "The sophisticated North Korean hacking operation has some curious operational security lapses.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T21:00:00+00:00"
+    },
+    {
+      "id": "413991a54afca56a",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-10T19:15:09+00:00"
+    },
+    {
+      "id": "cbf4abc2c7323a0b",
+      "title": "MetaHuman 5.9 Released!",
+      "summary": "We’re excited to announce that Unreal Engine 5.9 is now available, and it includes updates and improvements across MetaHuman tools. Download now on the Epic Games Launcher, GitHub, or our Linux page. MetaHuman 5.9 ma…",
+      "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-10T17:45:40+00:00"
+    },
+    {
+      "id": "fdd387678502b4be",
+      "title": "Unreal Engine 5.9 Released",
+      "summary": "Unreal Engine 5.9 brings more of your workflow into the editor. Automate tasks with expanded Python scripting, work with your preferred AI agent through Unreal Assistant and Unreal MCP, and generate assets in Unreal Canvas.",
+      "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-10T17:31:58+00:00"
+    },
+    {
+      "id": "fe7494778d33e459",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "id": "942db8bd41e96f8c",
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "summary": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "id": "6a1a2f8589a9508b",
+      "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
+      "summary": "The Fractal Torrent 2 mid-tower builds on its air-cooling strengths, with larger pre-installed 200mm front fans and integrated airflow guides, making it an excellent option for air-cooled builds.",
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T16:30:13+00:00"
+    },
+    {
+      "id": "10f0824ba70c2704",
+      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+      "summary": "While investigations about Nvidia’s role in AI chip diversion are still under underway, it seems that the company is preparing for every contingency.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T16:19:17+00:00"
+    },
+    {
+      "id": "ac579e84ed199b74",
+      "title": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
+      "summary": "Samsung’s Portable SSD P7 impresses in bursty tests and tasks, with speeds near 4,000 MB/s and a lower price than its P9 sibling. But professional users or those who just want sustained speeds may want to look elsewhere.",
+      "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "id": "f70360255569b1b0",
+      "title": "ASRock adds 34-inch 400Hz dual-mode and two 27-inch 240Hz QHD monitors to Phantom Gaming lineup",
+      "summary": "ASRock’s headlining monitor is the 400Hz, dual-mode Phantom Gaming PG34QSR",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/asrock-adds-34-inch-400hz-dual-mode-and-two-27-inch-240hz-qhd-monitors-to-phantom-gaming-lineup-1440p-offerings-promise-esports-performance",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T15:30:00+00:00"
+    },
+    {
+      "id": "33270ab39ee3c0db",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-10T15:05:52+00:00"
+    },
+    {
+      "id": "d7e65b86582fbb9a",
+      "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+      "summary": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-10T15:02:43+00:00"
+    },
     {
       "id": "df5f7f4fbeb1c8e3",
       "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
@@ -116,6 +242,42 @@
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "category": "IA",
       "source": "Hugging Face",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "cfa192dac0f252fe",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "e139230d88f71be2",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/color-speech",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "3d1ecfdd1ec0de33",
+      "title": "Unreal Engine 5.9 is now available",
+      "summary": "Unreal Engine 5.9 brings AI agents into your workflow with Unreal Canvas, Unreal Assistant, and an expanded Unreal MCP, alongside new tools for animation, rendering, and more.",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "21614dd2f5836d5d",
+      "title": "What’s changing in the Unreal Engine EULA with 5.9",
+      "summary": "Unreal Engine 5.9 ships with a new End User License Agreement (EULA). The update is aimed at making it easier to use Unreal Engine, modify it, and share changes.",
+      "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
@@ -377,6 +539,105 @@
       "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
       "category": "Jeux vidéo",
       "source": "Unreal Engine",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "d380d1238c34f50b",
+      "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "ce84f40ab799fbcd",
+      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "01c29d8eba1a2571",
+      "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "5738dc97efdbed2b",
+      "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "4530f20a737f746e",
+      "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "b9d3584c037ca9a5",
+      "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "b054e04ae5558264",
+      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vul",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "ccea8b64b61e6046",
+      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "94f92203d5a9e42d",
+      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "d75f3f12fa518287",
+      "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "d450790b4e5aed41",
+      "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
       "date": "2026-12-09T00:00:00+00:00"
     },
     {
@@ -1899,267 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-01T16:45:00+00:00"
-    },
-    {
-      "id": "ea634198ac652d9f",
-      "title": "Amazon launches Eero Enterprise hardware subscription service",
-      "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
-      "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T16:11:40+00:00"
-    },
-    {
-      "id": "4429878c784dc5cc",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-01T15:56:55+00:00"
-    },
-    {
-      "id": "167cc122864d48b1",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-01T15:50:26+00:00"
-    },
-    {
-      "id": "d0b63e90570b8f09",
-      "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
-      "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T15:42:36+00:00"
-    },
-    {
-      "id": "415b1de861d1a17a",
-      "title": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
-      "summary": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T14:21:10+00:00"
-    },
-    {
-      "id": "85fb1620d2ccb6dd",
-      "title": "Enthusiast creates 3D-printed FPV drone for sabotaging Flock cameras",
-      "summary": "All things drones enthusiast Hoarder Sam has demonstrated their DeFlock drone design. Heaven forbid this tech is used to sabotage surveillance cameras.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/enthusiast-creates-3d-printed-fpv-drone-for-sabotaging-flock-cameras-completely-normal-spray-painting-drone-hilariously-disguised-as-cosmetic-repair-vehicle-for-ai-powered-mass-surveillance-camera",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T13:22:16+00:00"
-    },
-    {
-      "id": "6ac68785256d0b13",
-      "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
-      "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval.",
-      "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T12:59:11+00:00"
-    },
-    {
-      "id": "f49fc8a96a2bd3eb",
-      "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
-      "summary": "The company opened three new positions — Chief Compliance Officer, Chief Security Office, and Vice President of Global Intelligence/National Security (GINS) — to help the company stay out of trouble.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "id": "20b5ef3cc2335c9e",
-      "title": "Ambitious homelabber builds 9TB data center inside coffee table, ditching cloud five subscriptions for local storage",
-      "summary": "A crafty homelabber has shared some images and details of their new coffee table data center (CTDC) design.",
-      "url": "https://www.tomshardware.com/desktops/servers/ambitious-homelabber-dumps-five-online-storage-services-for-coffee-table-data-center-with-9tb-of-local-storage-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone-rig-replace-four-gdrives-and-icloud",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-01T11:30:19+00:00"
-    },
-    {
-      "id": "ad5f092873065403",
-      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "32a3e5fae32d1120",
-      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "554ba335169e27e2",
-      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "83ec6503042b446a",
-      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "3901b105a2152806",
-      "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "da8b57256fbfc62b",
-      "title": "Best USB charger and power bank deals 2026",
-      "summary": "From single-port 15W chargers to 25K mAh 220W power banks, we found some of the best deals to keep your electronics charged and ready to go.",
-      "url": "https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T23:54:37+00:00"
-    },
-    {
-      "id": "92a9c299b1cc6523",
-      "title": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for $460 off",
-      "summary": "Nab an Acer Predator Orion gaming PC loaded with an RTX 5070 Ti, an Intel Core Ultra 7, and 32 GB of RAM for just $2,439.99 — save $460 on a machine capable of 4K raytraced graphics",
-      "url": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T23:50:23+00:00"
-    },
-    {
-      "id": "9b8f437ae5a11dbb",
-      "title": "Best Cyber Monday RAM deals 2026",
-      "summary": "We're rounding up the best Cyber Monday RAM deals from retailers across the U.S. here.",
-      "url": "https://www.tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T23:25:04+00:00"
-    },
-    {
-      "id": "06348a1b28e1c26d",
-      "title": "Best Cyber Monday SSD deals 2026",
-      "summary": "We've rounded up the best Cyber Monday SSD deals to help you expand your PC's storage without breaking the bank.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T23:01:54+00:00"
-    },
-    {
-      "id": "1218a8f6f31fdb22",
-      "title": "Grab an all-AMD RX 9070 XT gaming PC for $600 off",
-      "summary": "The iBuypower RDY Element 9 Pro R08V2 is an all-AMD rig with a Ryzen 7 7800X3D processor, an RX 9070 XT graphics card, and 32 GB of RAM currently going for a mere $2,349 with promo code CYBERWEEK.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T22:26:26+00:00"
-    },
-    {
-      "id": "10d2162787d225eb",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-11-30T22:15:02+00:00"
-    },
-    {
-      "id": "1dae9aa0127d2a5a",
-      "title": "Best Cyber Monday hard drive deals 2026",
-      "summary": "These are the best Cyber Monday HDD deals, guaranteed to expand your PC's storage without emptying your wallet in 2026. We're constantly updating this list with the best deals across all retailers.",
-      "url": "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T21:54:54+00:00"
-    },
-    {
-      "id": "22f58d54bdf5d1b7",
-      "title": "Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off",
-      "summary": "Save $500 on the Asus ROG G700 gaming PC with an RTX 5080, Core Ultra 7 270K Plus, 32GB of DDR5, and 2TB of storage.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/asus-rog-g700-prebuilt-gaming-pc-with-an-rtx-5080-is-usd500-off-4k-powerhouse-includes-core-7-270k-2tb-of-storage-and-32-gb-of-ram-for-usd3-299-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T20:47:53+00:00"
-    },
-    {
-      "id": "53a1c34b7516213e",
-      "title": "Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage",
-      "summary": "Grab a high-end MacBook Air 13 config with the M5 chip, 24 GB of unified memory, and 1 TB of storage for $400 off.",
-      "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T19:25:53+00:00"
-    },
-    {
-      "id": "0e829d158302768a",
-      "title": "AceMagic's Panther Lake mini PC gets $260 discount on Amazon",
-      "summary": "The Prime-exclusive Amazon deal brings the AceMagic F2A down from $1,299.99 to $1,039.99, saving you $260 on a compact desktop powered by Intel's latest Panther Lake silicon.",
-      "url": "https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T18:17:10+00:00"
-    },
-    {
-      "id": "38e7f0747aa5534c",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "id": "b972b6e5c46914ab",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "id": "08d557be7703b1c0",
-      "title": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $45 off",
-      "summary": "Nab a fast, roomy Crucial P510 PCIe 5.0 with 2 TB of storage for $294.99, or $45 off — just what you need for a collection of ever-larger games.",
-      "url": "https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T17:06:44+00:00"
-    },
-    {
-      "id": "c874fa3a7bd8a0d0",
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "id": "f942947742544acc",
-      "title": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
-      "summary": "Save over $400 on this AMD Ryzen 9-equipped gaming laptop from MSI as a part of their early Black Friday deals, which also comes with a free copy of Onimusha: The Way of the Sword.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-11-30T16:45:00+00:00"
     }
   ],
   "sources": [
