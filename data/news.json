@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-12T05:50:12.574003+00:00",
+  "updated_at": "2026-12-12T22:02:04.065137+00:00",
   "articles": [
+    {
+      "id": "68d163456a6ad032",
+      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+      "summary": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T21:05:00+00:00"
+    },
+    {
+      "id": "5212ccb6e2a5e083",
+      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+      "summary": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T20:05:00+00:00"
+    },
+    {
+      "id": "34bd332e130273ba",
+      "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off",
+      "summary": "The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T19:40:00+00:00"
+    },
+    {
+      "id": "90a5db8fd3faf5cd",
+      "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling",
+      "summary": "Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T19:05:00+00:00"
+    },
+    {
+      "id": "74f05f4f85631906",
+      "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
+      "summary": "GitHub user spin311 built this tool to automatically claim free Epic Games and decided to share it with the world.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T16:40:31+00:00"
+    },
+    {
+      "id": "5f9bb61fdf9986c1",
+      "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+      "summary": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T16:20:00+00:00"
+    },
+    {
+      "id": "cfc9f9c1d39d5fb9",
+      "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
+      "summary": "We run through everything you might have missed on our Premium subscription service, including extensive tests around the best memory speeds for AM5 CPUs, an exploration of whether flash prices are going to get lower, and much more.",
+      "url": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T16:05:00+00:00"
+    },
+    {
+      "id": "c9acdd993b29de7c",
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9 9950X3D2.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T15:40:00+00:00"
+    },
+    {
+      "id": "aaa1d099cc45673c",
+      "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
+      "summary": "Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T14:35:00+00:00"
+    },
+    {
+      "id": "c4264e3bd5743bd1",
+      "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
+      "summary": "Billionaire AI mogul Dario Amodei is fond of animals and “consults” his horse for big decisions when he’s in his vacation home in Italy.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T14:19:45+00:00"
+    },
+    {
+      "id": "744d45e3284b9fef",
+      "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+      "summary": "A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mailbox inside a cardboard box with crumpled paper for padding.",
+      "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T14:05:00+00:00"
+    },
+    {
+      "id": "7603c0b627b3c8c2",
+      "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+      "summary": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T13:35:00+00:00"
+    },
+    {
+      "id": "6c2cd20c1697a7c0",
+      "title": "Dad turns Raspberry Pi into 3D-printed vinyl-themed retro gaming console; games load via NFC",
+      "summary": "A dad has solved the \"looking for a save point\" argument with a custom gaming emulation box.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dad-turns-raspberry-pi-into-3d-printed-vinyl-themed-retro-gaming-console-games-load-via-nfc-built-using-off-the-shelf-parts-for-usd271-project-loads-nintendo-and-playstation",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T13:10:00+00:00"
+    },
+    {
+      "id": "36f278a111843d66",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "summary": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T12:35:00+00:00"
+    },
+    {
+      "id": "e79774583b932bfa",
+      "title": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+      "summary": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T12:05:00+00:00"
+    },
+    {
+      "id": "97168e9e5b1375f6",
+      "title": "U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial",
+      "summary": "'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.'",
+      "url": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T11:35:00+00:00"
+    },
+    {
+      "id": "b45a7748880ca334",
+      "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+      "summary": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Samsung's 2027 ramp of 2nm chip production.",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-12T11:05:00+00:00"
+    },
     {
       "id": "4f06ba59d7e646f6",
       "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
@@ -2007,159 +2160,6 @@
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "7907376ced1e27ad",
-      "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "54f902f2d559340f",
-      "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "52fe2e9b623c3975",
-      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "1c82a12a37aab11f",
-      "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "146eff172e039563",
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "4c5d54a3d038eb79",
-      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "5edbf1281be40560",
-      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "13c45cbae147ee01",
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "4ffa25ee7aaebc6e",
-      "title": "HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID",
-      "summary": "HighPoint’s Rocket 7602L carries two Gen5 M.2 NVMe SSDs with bootable RAID, active cooling, and USB-C monitoring for $299.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-02T22:27:51+00:00"
-    },
-    {
-      "id": "d16f1bf5eea8aa98",
-      "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overc",
-      "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-02T21:30:00+00:00"
-    },
-    {
-      "id": "4a07fd5c2c0cc082",
-      "title": "AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines",
-      "summary": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-02T21:00:00+00:00"
-    },
-    {
-      "id": "a631707a165c2178",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-02T18:30:34+00:00"
-    },
-    {
-      "id": "8acc02bfee212a07",
-      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-      "summary": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The...",
-      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-02T18:00:00+00:00"
-    },
-    {
-      "id": "8a890e0dc2ba0dce",
-      "title": "Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target",
-      "summary": "Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-02T17:38:11+00:00"
-    },
-    {
-      "id": "4491adcf2f5098e5",
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
-      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "id": "6a1108b346cd3546",
-      "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-      "summary": "It remains unclear if Ms. Powell is still connected with the company",
-      "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-02T16:30:00+00:00"
-    },
-    {
-      "id": "b63be8ae138dbd99",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-02T15:59:23+00:00"
     }
   ],
   "sources": [
