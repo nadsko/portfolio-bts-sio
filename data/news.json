@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-13T13:20:11.577917+00:00",
+  "updated_at": "2026-12-14T07:48:41.225149+00:00",
   "articles": [
     {
+      "id": "1b08d5cc7330a163",
+      "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+      "summary": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
+      "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T19:22:59+00:00"
+    },
+    {
+      "id": "e3be52fbd3ee366b",
+      "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
+      "summary": "Uniformation’s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera.",
+      "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T16:30:00+00:00"
+    },
+    {
+      "id": "011c168bb0cd2726",
+      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+      "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
+      "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T15:53:09+00:00"
+    },
+    {
+      "id": "a0171d862fc31dcc",
+      "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+      "summary": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T14:55:00+00:00"
+    },
+    {
+      "id": "cb153b0b263e40ce",
+      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+      "summary": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T14:25:00+00:00"
+    },
+    {
+      "id": "049f01170eaf3c61",
+      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
+      "summary": "A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T14:00:00+00:00"
+    },
+    {
+      "id": "ab66b049f5e448ad",
+      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+      "summary": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-13T13:30:00+00:00"
+    },
+    {
       "id": "e4936b1f3787865f",
-      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show — 5-layer hybrid-bonded design doubles HBM4 width to bypass China's process limits",
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
       "summary": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
       "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
       "category": "Hardware",
@@ -2097,69 +2160,6 @@
       "category": "IA",
       "source": "NVIDIA Developer",
       "date": "2026-12-03T15:00:00+00:00"
-    },
-    {
-      "id": "a3423b4429b206de",
-      "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-      "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T14:30:00+00:00"
-    },
-    {
-      "id": "b8f418c5debdd8be",
-      "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
-      "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T13:52:34+00:00"
-    },
-    {
-      "id": "03bc4fe8a9ee7391",
-      "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
-      "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T13:00:00+00:00"
-    },
-    {
-      "id": "a0c47b2ac6e8aaa3",
-      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
-      "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting down routes to smuggle GPUs to China, and a subsequent fall in the rental prices o",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T12:30:00+00:00"
-    },
-    {
-      "id": "719472cbb74fd736",
-      "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
-      "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media.",
-      "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "id": "285cd44959b0444b",
-      "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
-      "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T11:30:00+00:00"
-    },
-    {
-      "id": "73502b3cab7d2478",
-      "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
-      "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-03T10:54:09+00:00"
     }
   ],
   "sources": [
