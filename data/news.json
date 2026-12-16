@@ -1,6 +1,267 @@
 {
-  "updated_at": "2026-12-15T10:01:36.695589+00:00",
+  "updated_at": "2026-12-16T05:54:25.927700+00:00",
   "articles": [
+    {
+      "id": "fb862569dba127ce",
+      "title": "The state of CXL in 2026: What’s in production, and what isn’t",
+      "summary": "CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud’s pooled memory is in limited release.",
+      "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T22:11:52+00:00"
+    },
+    {
+      "id": "7bca24bf11e830c3",
+      "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+      "summary": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T20:03:56+00:00"
+    },
+    {
+      "id": "470c3da240f30e89",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-15T18:00:53+00:00"
+    },
+    {
+      "id": "4e42e9c4c7b8c106",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "id": "d37b0e1846d5d37f",
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "summary": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person team by a factor of 8 to 1. It puts the progress of 2026 int",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T17:05:00+00:00"
+    },
+    {
+      "id": "352ed589f222e4a7",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "id": "0fa4b1c18b77c1cb",
+      "title": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
+      "summary": "The Spacemate RD1 Plus impresses with a solid design and a wealth of ports, including two HDMI ports.",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "id": "e1430ad15c8a9c93",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "id": "b0322f4778df8572",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-15T15:47:52+00:00"
+    },
+    {
+      "id": "48e94a7be86ddf5c",
+      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
+      "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech.",
+      "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T15:35:00+00:00"
+    },
+    {
+      "id": "a83e276b86e03943",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-15T15:13:08+00:00"
+    },
+    {
+      "id": "6f7351613a425cb7",
+      "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI",
+      "summary": "A defense tech expert used AI to predict messages broadcast by mysterious Russian radio station UVB-76, also sometimes called the 'Doomsday Radio.'",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T15:03:14+00:00"
+    },
+    {
+      "id": "5ea570fc7a447bc2",
+      "title": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill",
+      "summary": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T14:11:16+00:00"
+    },
+    {
+      "id": "c2d69352897e54f6",
+      "title": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
+      "summary": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T13:54:37+00:00"
+    },
+    {
+      "id": "1875a9a421fc74b1",
+      "title": "Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan",
+      "summary": "Developers found that Google Antigravity can place extreme wear on SSDs during long background tasks on Windows, Linux, and macOS. Google's latest updates to the Antigravity CLI and desktop app attempt to fix this behavior, though users may need to update manually if their client",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T13:26:52+00:00"
+    },
+    {
+      "id": "32f6a27f162042ba",
+      "title": "This Retro Games TheA1200 ships in nostalgic chassis with 25 games",
+      "summary": "Relive the nostalgia of the Amiga with the A1200 from Retro Games Ltd. Available from today.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/this-retro-games-thea1200-ships-in-nostalgic-chassis-with-25-games-usd189-commodore-amiga-emulator-is-available-now",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T13:15:41+00:00"
+    },
+    {
+      "id": "3a9515585c2fcdb5",
+      "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays",
+      "summary": "Rapidus enlists Nvidia's Omniverse to accelerate chip production as its 2nm challenges reportedly call it to delay mass production of sophisticated processors.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T13:00:00+00:00"
+    },
+    {
+      "id": "7464c5d518ea4893",
+      "title": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
+      "summary": "Microsoft has announced that it is removing legacy BIOS boot support from future versions of Windows.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T12:47:38+00:00"
+    },
+    {
+      "id": "23a37d95723dcd9d",
+      "title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
+      "summary": "A new version of the Xbox app for PC, released to Xbox Insider testers, has been rewritten in Rust to reportedly improve memory usage by up to 70%.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T12:14:42+00:00"
+    },
+    {
+      "id": "2cea6ab9ebde84bd",
+      "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+      "summary": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was canceling its planned RTX Pro 5500 servers.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T11:55:26+00:00"
+    },
+    {
+      "id": "80130d4119fc4aac",
+      "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+      "summary": "Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T11:35:00+00:00"
+    },
+    {
+      "id": "35130283551c360d",
+      "title": "Elgato's Stream Deck XL is a great holiday gift with $50 off",
+      "summary": "Elgato's Stream Deck is enjoying a $50 discount at B&H Photo. Pick up the Stream Deck XL for the holidays for only $199.",
+      "url": "https://www.tomshardware.com/peripherals/elgatos-stream-deck-xl-is-a-great-holiday-gift-with-usd50-off-this-32-key-lcd-macro-pad-is-now-only-usd199",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T11:19:00+00:00"
+    },
+    {
+      "id": "5fcf4468336bbf65",
+      "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+      "summary": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T11:05:00+00:00"
+    },
+    {
+      "id": "6177d4dbb7712663",
+      "title": "Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5",
+      "summary": "You can save $395 on this ABS gaming PC with a 20-core Intel CPU, an Nvidia GeForce RTX 5060 Ti 16GB, a 1TB SSD, and 32GB of DDR5 RAM, now only $1,804.99.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T10:53:03+00:00"
+    },
+    {
+      "id": "81e04c774b731cc5",
+      "title": "Indiana school district closes for two days after cyberattack knocks out heating and Wi-Fi",
+      "summary": "Another southern Indiana school suffered from a similar problem shortly after.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T10:35:00+00:00"
+    },
+    {
+      "id": "bf1364072647a0df",
+      "title": "14-year-old OCZ Vertex 3 SSD still reports 100% health after 33.3TB of data written",
+      "summary": "After 14 years and 33TB of written data, a vintage OCZ Vertex 3 240GB SSD still shows 100% health in CrystalDiskInfo, long after OCZ went bankrupt.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-15T10:05:00+00:00"
+    },
+    {
+      "id": "1e8315f87ebad291",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "id": "b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "id": "ea49429b6e7cadc1",
+      "title": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
+      "summary": "Our Face Rig Workshop is now free on the Epic Developer Community. Watch all five days of training and download the project files to build your own facial rig in Unreal Engine.",
+      "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-15T00:00:00+00:00"
+    },
     {
       "id": "227cc7531f91ba32",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -1899,267 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-06T13:05:00+00:00"
-    },
-    {
-      "id": "5e10c21743fa8a1c",
-      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
-      "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T12:44:33+00:00"
-    },
-    {
-      "id": "6ff5487501c2d0e3",
-      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-      "summary": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T12:00:00+00:00"
-    },
-    {
-      "id": "9bd290055c5d33f0",
-      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
-      "summary": "It only needs a few seconds of audio to figure out what's on your screen.",
-      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T11:30:00+00:00"
-    },
-    {
-      "id": "33aa7f319af33c90",
-      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
-      "summary": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
-      "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T11:00:00+00:00"
-    },
-    {
-      "id": "cf91a1fbdb5c04dd",
-      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
-      "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T21:00:00+00:00"
-    },
-    {
-      "id": "92d26ce5bf3eeef7",
-      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
-      "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T16:13:39+00:00"
-    },
-    {
-      "id": "5f5b4144ec8aad1a",
-      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-      "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T15:11:20+00:00"
-    },
-    {
-      "id": "be83520a5c833c52",
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T14:47:15+00:00"
-    },
-    {
-      "id": "86d5ff2aa14f8fe4",
-      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
-      "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
-      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T14:06:03+00:00"
-    },
-    {
-      "id": "509ec556a036f68c",
-      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
-      "summary": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from big names like Creality, Elegoo, Prusa and more.",
-      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T13:00:00+00:00"
-    },
-    {
-      "id": "fec4e83fb9165bdf",
-      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-      "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T12:42:33+00:00"
-    },
-    {
-      "id": "51544fdf06203d4f",
-      "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
-      "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounde",
-      "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T12:30:00+00:00"
-    },
-    {
-      "id": "c4cc4cf0c5d5ef5b",
-      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-      "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T12:00:00+00:00"
-    },
-    {
-      "id": "003ec9f762fc10ea",
-      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
-      "summary": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T11:30:00+00:00"
-    },
-    {
-      "id": "3db0a2a7d3dd46c4",
-      "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
-      "summary": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
-      "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-05T11:00:00+00:00"
-    },
-    {
-      "id": "264d76f0f867e53a",
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T21:30:00+00:00"
-    },
-    {
-      "id": "d808a976d73afc53",
-      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "summary": "Sogen Handa said that they built the website as a form of social activism.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T21:00:00+00:00"
-    },
-    {
-      "id": "6d1be1e3f6a78603",
-      "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-      "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T20:44:46+00:00"
-    },
-    {
-      "id": "8af0a6772e09190a",
-      "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
-      "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It’s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T18:10:42+00:00"
-    },
-    {
-      "id": "eb1ca91dabc016f8",
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-04T17:49:23+00:00"
-    },
-    {
-      "id": "3d02d6dba9255e8b",
-      "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
-      "summary": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
-      "url": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T17:15:00+00:00"
-    },
-    {
-      "id": "f8c79ba1395ec20e",
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
-      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-04T16:00:00+00:00"
-    },
-    {
-      "id": "3b437a927f85a4c9",
-      "title": "Lego is finally selling the SMART Brick alone for $30",
-      "summary": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone product next year.",
-      "url": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T15:45:00+00:00"
-    },
-    {
-      "id": "4d233fcb8e8623e4",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-04T15:30:06+00:00"
-    },
-    {
-      "id": "6e1b17a4a50ce82b",
-      "title": "Intel Foundry customers mulling equity investments, CFO reveals",
-      "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T15:30:00+00:00"
-    },
-    {
-      "id": "579d57676315d5d7",
-      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
-      "summary": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
-      "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T14:45:00+00:00"
-    },
-    {
-      "id": "3b5fd5f489a05a69",
-      "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-      "summary": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegations of chip smuggling into China.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T14:16:19+00:00"
-    },
-    {
-      "id": "61d5467e524096d2",
-      "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
-      "summary": "Where large enterprise SSD roadmaps stand on capacity and speed, from the NAND makers to DapuStor, Phison and FADU, date by date.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T13:00:00+00:00"
-    },
-    {
-      "id": "73d6d69322ca232b",
-      "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-      "summary": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-04T12:10:12+00:00"
     }
   ],
   "sources": [
