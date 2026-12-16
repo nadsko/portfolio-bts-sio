@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-16T17:08:29.584813+00:00",
+  "updated_at": "2026-12-16T23:59:57.315245+00:00",
   "articles": [
+    {
+      "id": "d7903ab3748f2df6",
+      "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+      "summary": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T20:30:00+00:00"
+    },
+    {
+      "id": "c8d6657bf28acde2",
+      "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+      "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T20:00:00+00:00"
+    },
+    {
+      "id": "68da20e156c11d26",
+      "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
+      "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T17:37:42+00:00"
+    },
+    {
+      "id": "8b3ae0f2ad6b9568",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-16T17:31:44+00:00"
+    },
+    {
+      "id": "52404887fdc47f67",
+      "title": "Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg",
+      "summary": "Newegg's latest bundle deal eases the financial pain of building a PC, this 3-item combo with 9800X3D, 32GB of fast DDR5-6400 RAM, and Asus X870E motherboard for only $1078 is arguably one of the best combos available.",
+      "url": "https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T17:22:02+00:00"
+    },
     {
       "id": "4db74329501f76d8",
       "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
@@ -2115,51 +2160,6 @@
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-08T00:00:00+00:00"
-    },
-    {
-      "id": "7aa4bc1de1a6d88d",
-      "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
-      "summary": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T22:30:00+00:00"
-    },
-    {
-      "id": "d9847c854ebbd02e",
-      "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
-      "summary": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
-      "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T22:00:00+00:00"
-    },
-    {
-      "id": "44b4a20cb61c6012",
-      "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternative",
-      "summary": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T21:30:00+00:00"
-    },
-    {
-      "id": "3d05de3da557192d",
-      "title": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
-      "summary": "When looking to refactor the way it stored 300 TB of contracting data, Docusign found that its inability to get its hands on new server hardware meant it had to ditch in-house hosting in favor of Microsoft's Azure cloud platform.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T21:00:00+00:00"
-    },
-    {
-      "id": "a0bc238f53fc8d13",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-07T16:54:29+00:00"
     }
   ],
   "sources": [
