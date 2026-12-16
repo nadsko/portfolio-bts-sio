@@ -1,6 +1,222 @@
 {
-  "updated_at": "2026-12-16T05:54:25.927700+00:00",
+  "updated_at": "2026-12-16T17:08:29.584813+00:00",
   "articles": [
+    {
+      "id": "4db74329501f76d8",
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "summary": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "72803fcbe3840937",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "id": "7fc390101c63a437",
+      "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
+      "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T16:03:03+00:00"
+    },
+    {
+      "id": "0afcac3005121d92",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "id": "3ec79cc75d347b97",
+      "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
+      "summary": "ViewSonic delivers impressive performance for the price of a gaming mouse with its VX2726. It’s a 27-inch IPS panel with FHD resolution, 240 Hz, Adaptive-Sync and HDR10.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "id": "0cd97313b227fb8f",
+      "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+      "summary": "Micron sells billions worth of LPDDR5X memory made on outdated process technology for Apple's modems, other devices.",
+      "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T15:50:06+00:00"
+    },
+    {
+      "id": "e7ca50f22be6c027",
+      "title": "Mexico exports feed US AI data center boom",
+      "summary": "27.5% of Mexican exports to the U.S. are now made up 'automatic data processing machines' — essentially servers and other electronics that could be used in AI data centers.",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T15:38:57+00:00"
+    },
+    {
+      "id": "26a2563e848752a3",
+      "title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
+      "summary": "A GitHub pull request in the official YouTube Cobalt project mentions an Nvidia Shield 2 explicitly, including a new darcy_nova codename.",
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T15:26:57+00:00"
+    },
+    {
+      "id": "d5aeb402902f098a",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "summary": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "id": "f25508036c9ce251",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "summary": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T14:15:56+00:00"
+    },
+    {
+      "id": "93de02d5d20f61a3",
+      "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
+      "summary": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T13:10:00+00:00"
+    },
+    {
+      "id": "8ab801521b9414e9",
+      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
+      "summary": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T13:09:07+00:00"
+    },
+    {
+      "id": "01d0e2098c76819c",
+      "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+      "summary": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T12:47:35+00:00"
+    },
+    {
+      "id": "a3dbf756844e3b00",
+      "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
+      "summary": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T12:45:00+00:00"
+    },
+    {
+      "id": "b274f631b75044d1",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-16T12:20:44+00:00"
+    },
+    {
+      "id": "eb0fe75baae9c0c8",
+      "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
+      "summary": "Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit of an online associate's degree and discovered that an AI agent could do virtually all of his assignments — including navigating him through one-on-one meetings with instructors me",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T12:20:00+00:00"
+    },
+    {
+      "id": "eaeaf16949914c2d",
+      "title": "Modder gets Doom running on a 2014 Android touchscreen light switch",
+      "summary": "A developer has ported Doom to a 2014 Android-powered touchscreen light switch, sharing the process on Reddit.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T12:05:48+00:00"
+    },
+    {
+      "id": "7c106c667a941a4f",
+      "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
+      "summary": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
+      "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T11:55:00+00:00"
+    },
+    {
+      "id": "083f0078543207f0",
+      "title": "Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799",
+      "summary": "You can currently save $300 on this powerful AMD-based Asus Republic of Gamers desktop gaming PC at B&H Photo. Packed inside are the 9950X3D and RX 9070 XT, alongside 64GB of DDR5 RAM.",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T11:30:16+00:00"
+    },
+    {
+      "id": "6ff7abb234c9b0b3",
+      "title": "Sunlight-based method extracts up to 95% of gold and precious metals from e-waste",
+      "summary": "University of Sydney researches have demonstrated a new way to extract precious metals from e-waste using gallium, water, and sunlight, potentially minimizing environmental impacts compared to current e-waste metal recovery methods.",
+      "url": "https://www.tomshardware.com/tech-industry/sunlight-based-method-extracts-up-to-95-percent-of-gold-and-precious-metals-from-e-waste-new-method-uses-gallium-water-and-sunlight-ditches-toxic-cyanide-and-high-heat-furnaces",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T11:30:00+00:00"
+    },
+    {
+      "id": "e277736bd0413e44",
+      "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+      "summary": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T11:05:00+00:00"
+    },
+    {
+      "id": "162c8b88c4fe8a28",
+      "title": "Save $251 on this beginner-friendly Elegoo resin 3D printer, down to $399",
+      "summary": "Pick up this Elegoo Saturn 4 Ultra, one of the best resin 3D printers on the market, for only $399 right now, saving you $250.99.",
+      "url": "https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T10:54:28+00:00"
+    },
+    {
+      "id": "d76cadefd2fca1e3",
+      "title": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
+      "summary": "Hard drive shortage hits even large customers like Backblaze — firm says it was pushed to by 20+ TB models, though it was shifting to bigger drives anyway",
+      "url": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-16T10:46:37+00:00"
+    },
+    {
+      "id": "21f8014500f758da",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-16T00:00:00+00:00"
+    },
     {
       "id": "fb862569dba127ce",
       "title": "The state of CXL in 2026: What’s in production, and what isn’t",
@@ -1181,6 +1397,33 @@
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
+      "id": "bb65c62e93d259ec",
+      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "6f398b4c25b3f5e6",
+      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "cb5048d610272e6a",
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-p",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
       "id": "ee775dd53ba93bcf",
       "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
       "summary": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
@@ -1579,7 +1822,7 @@
     {
       "id": "daed721da8c31360",
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, ",
+      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, M",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "category": "Cybersécurité",
       "source": "CERT-FR",
@@ -1917,249 +2160,6 @@
       "category": "BTS SIO",
       "source": "GitHub Blog",
       "date": "2026-12-07T16:54:29+00:00"
-    },
-    {
-      "id": "61f23dedb3e05e82",
-      "title": "Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible $400 (36%) off right now",
-      "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $400 off at W00t! The all-time low price of $699.99 makes this Editor's Choice a great upgrade. Grab it while it lasts!",
-      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T16:30:00+00:00"
-    },
-    {
-      "id": "16d1d9f567e2d930",
-      "title": "HP OmniBook 5 review: Vibrant 14-inch OLED display and 19+ hours of battery life in a 2.6-pound package",
-      "summary": "With a colorful OLED display, long battery life, and respectable performance, the OmniBook 5 is a credible entry in the $700 to $900 ultraportable field.",
-      "url": "https://www.tomshardware.com/laptops/ultrabooks-ultraportables/hp-omnibook-5-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T16:00:00+00:00"
-    },
-    {
-      "id": "34a0f3ac88b43bc6",
-      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
-      "summary": "Union leaders for Micron Taiwan are set to begin a hunger strike outside Taoyuan City Hall on Monday due to the lack of a unified union across the country.",
-      "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T15:58:59+00:00"
-    },
-    {
-      "id": "292bb6045a3bc77a",
-      "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
-      "summary": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rival models on Nvidia’s GB300 at 1,589 tokens per second per chip.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T15:00:00+00:00"
-    },
-    {
-      "id": "c705535dff13c634",
-      "title": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
-      "summary": "Corsair has withdrawn its recently released Nautilus II AIO CPU cooling units from distribution after users reported leaks.",
-      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T14:22:42+00:00"
-    },
-    {
-      "id": "27d4f4d6008c3df7",
-      "title": "China sends four mice with wireless brain computer interfaces into space",
-      "summary": "China launched a quartet of mice into space last Wednesday, and two of them fitted with wireless brain computer interfaces.",
-      "url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T13:58:23+00:00"
-    },
-    {
-      "id": "2057123754f9e2a0",
-      "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
-      "summary": "SpaceX will be able to \"beat\" undersea cables with future V4 satellites, according to Elon Musk, after JPMorgan Chase CEO Jamie Dimon shared his concerns about the security of the data cables underpinning global finance networks.",
-      "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T13:24:51+00:00"
-    },
-    {
-      "id": "dbc2f39336a2234a",
-      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab",
-      "summary": "China’s draft rule would require a license to export 3D NAND bonding tech, which could threaten YMTC’s reported patent deals.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T13:02:44+00:00"
-    },
-    {
-      "id": "d7b5d9f222431f97",
-      "title": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
-      "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T12:50:00+00:00"
-    },
-    {
-      "id": "c14dfda97becd25a",
-      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
-      "summary": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T12:25:00+00:00"
-    },
-    {
-      "id": "fd89daee2c6e594c",
-      "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
-      "summary": "C.C. Wei walks into a room full of customers and tool CEOs and says, 'I have good news and bad news. The bad news is we have no extra wafers. The good news is, you are all here, so now everyone knows whose fault that is.'",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T12:03:08+00:00"
-    },
-    {
-      "id": "86c65c0f6f25fffa",
-      "title": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187",
-      "summary": "This pre-built ABS rig comes with a ten-core Intel Core i5-14400F CPU, an Nvidia GeForce RTX 5060 GPU, a 1TB SSD, and 32GB of RAM for $1,187.49.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T11:47:05+00:00"
-    },
-    {
-      "id": "effe033f899fbe8d",
-      "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
-      "summary": "How AI can help to identify the right materials for next generation of hard drives.",
-      "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T10:30:00+00:00"
-    },
-    {
-      "id": "d0e3210790f7f405",
-      "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
-      "summary": "AMD's FSR Diamond potentially competes with DLSS 5 with neural rendering; let's hope it isn't as horrifying as DLSS 5's first impressions.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-07T10:00:00+00:00"
-    },
-    {
-      "id": "d46886757902f8d6",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "74e9241038b230ee",
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "4df11d4c5ec32ada",
-      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-14",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "b3352601db5f9ea6",
-      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "215ff237fa916481",
-      "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "d901e7dd0d8374dd",
-      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "6f43a8dc7afefce6",
-      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-      "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "id": "2651ba1592e8dfd2",
-      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
-      "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T16:06:54+00:00"
-    },
-    {
-      "id": "ae096572991f766a",
-      "title": "Edifier Hecate G5 Max review: Battery for weeks",
-      "summary": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
-      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T16:00:00+00:00"
-    },
-    {
-      "id": "0369fc9deb73f7e1",
-      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
-      "summary": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T15:05:00+00:00"
-    },
-    {
-      "id": "3efb0066079ea1b8",
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "summary": "A new device called the EpiPad allows users to interact with their forearms for device control.",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T14:40:00+00:00"
-    },
-    {
-      "id": "ee0d628a7bcddaf7",
-      "title": "Steam game lets you build your own GPU from scratch",
-      "summary": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T14:20:41+00:00"
-    },
-    {
-      "id": "b48a5f073089ef75",
-      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
-      "summary": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-06T13:05:00+00:00"
     }
   ],
   "sources": [
