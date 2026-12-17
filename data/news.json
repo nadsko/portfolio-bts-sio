@@ -1,6 +1,222 @@
 {
-  "updated_at": "2026-12-17T12:56:01.012944+00:00",
+  "updated_at": "2026-12-17T22:00:01.118132+00:00",
   "articles": [
+    {
+      "id": "0cd16d80c160db58",
+      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+      "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "id": "1e78c1efe23cc3b8",
+      "title": "Consumer external SSD prices plunge by up to 60% in Japan",
+      "summary": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "id": "36a8b508bb443e33",
+      "title": "Micron announces $25 billion HBM packaging facility in New York state",
+      "summary": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "id": "7604033deae51753",
+      "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
+      "summary": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T19:41:22+00:00"
+    },
+    {
+      "id": "26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-17T19:24:18+00:00"
+    },
+    {
+      "id": "53ac09fdf54f9e72",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "id": "ee706ac258555a12",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-17T17:52:43+00:00"
+    },
+    {
+      "id": "b3cf887e888918dd",
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-17T17:39:15+00:00"
+    },
+    {
+      "id": "3b76a6b5e0d5b796",
+      "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
+      "summary": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November. Console and accessory sales also increased year-over-year, though the Nintendo Switch 2 maintained its title as the best-sell",
+      "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T17:13:27+00:00"
+    },
+    {
+      "id": "1b1bd7951f14b228",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "193deaf2017abdd4",
+      "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
+      "summary": "Broadcom and TOPPAN’s AST joint venture reportedly plans a glass substrate pilot line in Singapore, targeting operation in 2027.",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T16:35:00+00:00"
+    },
+    {
+      "id": "61e1d04e6f28239f",
+      "title": "Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160",
+      "summary": "There's a $160 saving on a 2TB MSI Spatium M560 SSD to be had right now, $60 cheaper than any other Gen 5 drive and down to $279.99 right now.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T16:30:00+00:00"
+    },
+    {
+      "id": "634675694631229c",
+      "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
+      "summary": "A former Samsung and CXMT employee was sentenced to eight years in prison yesterday for handing over a CXMT organizational chart and employee names to South Korean intelligence.",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T16:15:00+00:00"
+    },
+    {
+      "id": "cb959f09b36c6194",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "id": "85036cfe373b9faf",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "id": "d48e392e50dd8d26",
+      "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
+      "summary": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T15:59:48+00:00"
+    },
+    {
+      "id": "0213bd6d3bcb068b",
+      "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
+      "summary": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
+      "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T15:45:00+00:00"
+    },
+    {
+      "id": "7b9dc1711e4de0df",
+      "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+      "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T15:15:00+00:00"
+    },
+    {
+      "id": "68288520abc530c2",
+      "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
+      "summary": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
+      "url": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "id": "2d91ec540b9aac7a",
+      "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
+      "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
+      "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T14:50:51+00:00"
+    },
+    {
+      "id": "5a72ebd20c157721",
+      "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
+      "summary": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T13:35:00+00:00"
+    },
+    {
+      "id": "dd2a9aeeb0693eb4",
+      "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
+      "summary": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T13:14:59+00:00"
+    },
+    {
+      "id": "eba3ffac508f6732",
+      "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+      "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+      "url": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T13:08:05+00:00"
+    },
+    {
+      "id": "722e9c0cb4e8c1df",
+      "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+      "summary": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-17T13:05:00+00:00"
+    },
     {
       "id": "5d7e2230c91084a7",
       "title": "Chinese state media claims Trump is open to expanding chip exports",
@@ -72,6 +288,33 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-17T11:00:00+00:00"
+    },
+    {
+      "id": "995fb32450b59999",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "41ca1e71c1d1023b",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "1ac1aff26e827fce",
+      "title": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
+      "summary": "Call for Proposals for Unreal Fest Seattle 2027 is now open. Interested in presenting a session at the event? Apply today and join us in the Emerald City for our flagship Unreal Fest of 2027.",
+      "url": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-17T00:00:00+00:00"
     },
     {
       "id": "d7903ab3748f2df6",
@@ -1172,6 +1415,42 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
+      "id": "31b73be758e363a7",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "11c1b2613cea1d2e",
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "a1cf3845e8e57d34",
+      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "61d85f243898c1f2",
+      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
       "id": "21e50d90d7ee5b05",
       "title": "Update on the May 2026 GitHub security incident",
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -1881,285 +2160,6 @@
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "d75f3f12fa518287",
-      "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "d450790b4e5aed41",
-      "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "3fd5b6790cb0adb3",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "ab266817844a6f30",
-      "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "32fc37f5f44e4102",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "d9bd742e3250f743",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "daed721da8c31360",
-      "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, M",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "681427a44729d05c",
-      "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
-      "summary": "Shuwei “Sam” Shao, the CEO and owner of a Chinese electronics company, is accused of working with Megaspeed to finance AI servers and help ship them to China against U.S. export controls.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T21:30:00+00:00"
-    },
-    {
-      "id": "6f6ea3ae7d16b55d",
-      "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
-      "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T21:00:00+00:00"
-    },
-    {
-      "id": "03c2db5bfcdf675f",
-      "title": "Secure your repository in two minutes with gh secure",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-08T20:06:26+00:00"
-    },
-    {
-      "id": "4816f202c85eefc0",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-08T20:06:21+00:00"
-    },
-    {
-      "id": "5683b32d4c7afcb9",
-      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-08T18:23:01+00:00"
-    },
-    {
-      "id": "4720ae183c24f10c",
-      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
-      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
-      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-08T17:24:54+00:00"
-    },
-    {
-      "id": "25acd5352d2fc433",
-      "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-      "summary": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T17:00:07+00:00"
-    },
-    {
-      "id": "ef43fb9c865d0336",
-      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
-      "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
-      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "1051982155453556",
-      "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-      "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T16:09:46+00:00"
-    },
-    {
-      "id": "890d2b770b84bbb7",
-      "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-      "summary": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "b9b8fce3ddbeffb0",
-      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-      "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
-      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-08T15:33:42+00:00"
-    },
-    {
-      "id": "865772a02d6b1432",
-      "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
-      "summary": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T14:29:54+00:00"
-    },
-    {
-      "id": "c3fd6a86c37e0cce",
-      "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
-      "summary": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "id": "f7dbb99fae8b5138",
-      "title": "AI data centers will add an average of $300 to the cost of new cars next year",
-      "summary": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T13:57:43+00:00"
-    },
-    {
-      "id": "aa6dc633b3310628",
-      "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
-      "summary": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T13:30:00+00:00"
-    },
-    {
-      "id": "e9d17345477c8b8e",
-      "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
-      "summary": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T13:10:00+00:00"
-    },
-    {
-      "id": "e83ea6d386cd4290",
-      "title": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
-      "summary": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
-      "url": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T12:40:00+00:00"
-    },
-    {
-      "id": "cefb0a857ae4815f",
-      "title": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
-      "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
-      "url": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T12:10:00+00:00"
-    },
-    {
-      "id": "9748db8fa408e7fd",
-      "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
-      "summary": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T11:40:00+00:00"
-    },
-    {
-      "id": "491e31e0f02c8712",
-      "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron",
-      "summary": "Redditor mods a GeForce GTX 970 card from 4 GB to 8 GB of VRAM with simple tools — operation was surprisingly easy thanks to built-in memory profile",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T11:15:00+00:00"
-    },
-    {
-      "id": "83ae3dfacba6a073",
-      "title": "Score 32GB DDR5 at its lowest price in months and save $160, now $419",
-      "summary": "Buy 32GB of V-Color Manta XSky RAM for only $419, making it one of the best deals out there for memory right now.",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T10:55:56+00:00"
-    },
-    {
-      "id": "f18d645b9a0e2d6a",
-      "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
-      "summary": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
-      "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T10:50:00+00:00"
-    },
-    {
-      "id": "7b75116dd38ac79e",
-      "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
-      "summary": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
-      "url": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T10:25:00+00:00"
-    },
-    {
-      "id": "1690f44a2f8b24ee",
-      "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
-      "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-08T10:00:00+00:00"
     }
   ],
   "sources": [
