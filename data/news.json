@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-18T05:14:02.348949+00:00",
+  "updated_at": "2026-12-18T12:36:48.440396+00:00",
   "articles": [
+    {
+      "id": "f3922b33d8e3000b",
+      "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+      "summary": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping up production. But could this lower memory prices in China?",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T12:30:00+00:00"
+    },
+    {
+      "id": "039e54b34c85b489",
+      "title": "Researchers use AI to piece together a millennia-old Babylonian text",
+      "summary": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T12:30:00+00:00"
+    },
+    {
+      "id": "246228af095f3c3e",
+      "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T12:10:00+00:00"
+    },
+    {
+      "id": "9493c35b8ae726c2",
+      "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+      "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "id": "c8da7e9b4910558d",
+      "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set",
+      "summary": "Step into sim racing without breaking the bank",
+      "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T11:50:00+00:00"
+    },
+    {
+      "id": "d71a80afae7fe9de",
+      "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+      "summary": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "id": "946063a25f90d793",
+      "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
+      "summary": "2026 was a record year for crypto hack losses, with a massive 210% increase from 2025.",
+      "url": "https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T11:00:00+00:00"
+    },
     {
       "id": "bfb1dfb3f52ab1a9",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -1469,6 +1532,24 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
+      "id": "c344b63c9aa699f9",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "15f899368dc1c863",
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
       "id": "21e50d90d7ee5b05",
       "title": "Update on the May 2026 GitHub security incident",
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -2076,87 +2157,6 @@
       "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "39b148bd8d8c4167",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "1ac31b0ec397c26b",
-      "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
-      "summary": "Seven days from branch cut to launch: a small team of engineers, each running a fleet of Claude Code agents, brought Unreal Engine 5.9 to the browser on desktop and iPhone. Here’s what worked and what we’d change.",
-      "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "d380d1238c34f50b",
-      "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "ce84f40ab799fbcd",
-      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "01c29d8eba1a2571",
-      "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "5738dc97efdbed2b",
-      "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "4530f20a737f746e",
-      "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "b9d3584c037ca9a5",
-      "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "b054e04ae5558264",
-      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vul",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-09T00:00:00+00:00"
