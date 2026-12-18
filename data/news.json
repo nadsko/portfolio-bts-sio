@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T22:00:01.118132+00:00",
+  "updated_at": "2026-12-18T05:14:02.348949+00:00",
   "articles": [
+    {
+      "id": "bfb1dfb3f52ab1a9",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "id": "ef9e4bc38abeaba4",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-17T23:34:10+00:00"
+    },
     {
       "id": "0cd16d80c160db58",
       "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
@@ -2139,24 +2157,6 @@
       "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vul",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "ccea8b64b61e6046",
-      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "94f92203d5a9e42d",
-      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
       "category": "Cybersécurité",
       "source": "CERT-FR",
       "date": "2026-12-09T00:00:00+00:00"
