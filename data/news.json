@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-18T12:36:48.440396+00:00",
+  "updated_at": "2026-12-18T21:54:49.433451+00:00",
   "articles": [
+    {
+      "id": "2278e1f17d7aa7e0",
+      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+      "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T21:30:00+00:00"
+    },
+    {
+      "id": "72d2a72de57b5858",
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "summary": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "id": "ddfd3dea30ddc89d",
+      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+      "summary": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
+      "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "id": "d7786c4b887198e7",
+      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+      "summary": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T20:02:02+00:00"
+    },
+    {
+      "id": "a9d51b3870305f6b",
+      "title": "For the first time in 7 years, research teams unlock new superconductivity record",
+      "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
+      "url": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T17:45:00+00:00"
+    },
+    {
+      "id": "19ff7b9ef8b0eb70",
+      "title": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour",
+      "summary": "After gamers complained about console overheating, Sony revealed some of its most interesting quality and reliability tests, including a cigarette smoking test, a dust test, intense vibration testing, and more.",
+      "url": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T17:16:44+00:00"
+    },
+    {
+      "id": "d19121d78f4ce345",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "category": "IA",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "id": "ae19d2227e537220",
+      "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
+      "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T16:45:00+00:00"
+    },
+    {
+      "id": "0c7aff9feab3d669",
+      "title": "TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban",
+      "summary": "TP-Link Systems gets a rebrand to Arqorem in the latest effort to appease US regulators",
+      "url": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T16:30:00+00:00"
+    },
+    {
+      "id": "e0dda1308752e25f",
+      "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
+      "summary": "Gainward started selling a \"new\" RTX 3070 Ti in China, confirming previous rumors.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T16:20:00+00:00"
+    },
+    {
+      "id": "4d447d25e91bcbb4",
+      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+      "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and the public grid can't be ignored when discussing how a data center impacts the ",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "335585030f1da7f4",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "e101b386595a568a",
+      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "summary": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs deeper: the fundamental platform performance of Strix and Gorgon Halo just isn't ",
+      "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T15:15:59+00:00"
+    },
+    {
+      "id": "67c6349c50ea05f7",
+      "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+      "summary": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "id": "9fcb79a8c6fdc5d4",
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+      "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T13:52:28+00:00"
+    },
+    {
+      "id": "cc5b22c47320292f",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T13:20:37+00:00"
+    },
+    {
+      "id": "9f4bfc100f6becc6",
+      "title": "Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards",
+      "summary": "Over the last few years, laptop touchpads have increased in size. A number of design influences and technologies are behind the change.",
+      "url": "https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-18T12:50:00+00:00"
+    },
     {
       "id": "f3922b33d8e3000b",
       "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
@@ -72,6 +225,33 @@
       "category": "IA",
       "source": "Hugging Face",
       "date": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "9bdfb6317936e602",
+      "title": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
+      "summary": "The holidays are almost here, so we’re handing out a few gifts early. Explore Unreal Canvas and WebAssembly in UE 5.9, compare Verse and Blueprint, build massive open worlds, try Gaussian splats, and more in this month’s free learning content.",
+      "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "86879d9da1777316",
+      "title": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
+      "summary": "Brown Bag Films made Dasher, its holiday special for Disney Junior and Disney+, entirely in Unreal Engine, keyframe animation included. Find out how moving to a real-time pipeline affected reviews, collaboration, and creative experimentation.",
+      "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline",
+      "category": "Jeux vidéo",
+      "source": "Unreal Engine",
+      "date": "2026-12-18T00:00:00+00:00"
     },
     {
       "id": "ef9e4bc38abeaba4",
@@ -1550,6 +1730,33 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
+      "id": "af0c9a344d9af629",
+      "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "30eedc2366d6d1ed",
+      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "1e629a67d8690d94",
+      "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+      "category": "Cybersécurité",
+      "source": "CERT-FR",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
       "id": "21e50d90d7ee5b05",
       "title": "Update on the May 2026 GitHub security incident",
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
@@ -1953,213 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-09T21:00:00+00:00"
-    },
-    {
-      "id": "28093f77227eb7cb",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-09T19:14:53+00:00"
-    },
-    {
-      "id": "ecd6b38b3c564e5b",
-      "title": "Creative coding from algoraves to quantum computing",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-09T18:29:37+00:00"
-    },
-    {
-      "id": "3179c22625b2246b",
-      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
-      "summary": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
-      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-09T18:09:51+00:00"
-    },
-    {
-      "id": "24db5a4241e19018",
-      "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
-      "summary": "Kodak is bringing back microfilm for long-term records preservation in the face of AI cyberattacks.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T17:41:23+00:00"
-    },
-    {
-      "id": "43db9794c5546acd",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-09T17:04:49+00:00"
-    },
-    {
-      "id": "8c408ba7c6bff167",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-09T17:01:50+00:00"
-    },
-    {
-      "id": "144fb7e6b85e06bf",
-      "title": "Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget",
-      "summary": "The Air Power G10 is Formula V Line’s first case in North America, a budget mid-tower with pivoting front fans and a 3D-printable grille. It has room for most components and comes with four ARGB fans for $90-$100.",
-      "url": "https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "30a0b81a280a9ea0",
-      "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
-      "summary": "A sustained drop in NAND flash spot prices has reached a head this week, with TrendForce reporting a drop of over 20% for 512Gb TLC wafers over the past week.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "805ddd7097edcc5b",
-      "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
-      "summary": "A Redditor solved his overheating SSD issue by stacking 14 thermal pads to connect the SSD with the back panel of his chassis, and we discuss why it worked.",
-      "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T15:30:21+00:00"
-    },
-    {
-      "id": "f86b6ab7bc263788",
-      "title": "Save $340 on this Anycubic resin 3D printer, now at its lowest ever price",
-      "summary": "This Anycubic Photon P1 resin 3D printer is down to a record-low price of $449.99 right now.",
-      "url": "https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T14:24:27+00:00"
-    },
-    {
-      "id": "e09ffc9d0edcbecd",
-      "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
-      "summary": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations — firm believes that AI is veering off course and that the sector will not save itself",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T13:30:00+00:00"
-    },
-    {
-      "id": "07eeec8f6421d508",
-      "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
-      "summary": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T13:00:00+00:00"
-    },
-    {
-      "id": "44d905cb119ac86c",
-      "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
-      "summary": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.",
-      "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T12:45:15+00:00"
-    },
-    {
-      "id": "0227a1056882efa9",
-      "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
-      "summary": "A new study claims the gas turbines that power Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T12:28:20+00:00"
-    },
-    {
-      "id": "1857a51a3d1d5dcf",
-      "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
-      "summary": "Intelligence analysts are also trying to figure out if Megaspeed was established for the sole purpose of smuggling AI chips into China.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T12:00:00+00:00"
-    },
-    {
-      "id": "1f1853f6b2b32c7f",
-      "title": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329",
-      "summary": "You can save $470 on this Newegg-made ABS Cyclone Aqua gaming PC right now, featuring an RTX 5060, Intel Core i7-14700F, 132GB DDR5, and a 1TB SSD for $1,329.99.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T11:37:47+00:00"
-    },
-    {
-      "id": "05da82eca3d5ad64",
-      "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
-      "summary": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
-      "url": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T11:30:00+00:00"
-    },
-    {
-      "id": "9c497ea074e8afc2",
-      "title": "Upgrade how you read Tom’s Hardware with our new free app and ad-free reading experience",
-      "summary": "Earlier this year, we introduced the Tom’s Hardware App, and recently we introduced Tom’s Hardware Premium, now boasting a fully ad-free reading experience across the entire site. Both services extend our rich tapestry of content as we continue to diversify our offerings to give ",
-      "url": "https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T11:00:00+00:00"
-    },
-    {
-      "id": "2834a1147459b993",
-      "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
-      "summary": "Syte-80M, an 80-million-parameter AI, was trained on thousands of professional CS2 matches.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T10:30:00+00:00"
-    },
-    {
-      "id": "f75d25b331a09d7d",
-      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
-      "summary": "Dream-Cubed is a serious attempt to bring generative AI technology to the world of interactive 3D environments.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T10:00:00+00:00"
-    },
-    {
-      "id": "084616d17229e74c",
-      "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online — developer shares free live heatmap and flight-path ",
-      "summary": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density — tracker marked nearly 250 buzzes in a single day",
-      "url": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T10:00:00+00:00"
-    },
-    {
-      "id": "239e767915e8b362",
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "e1b7e163401b2538",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-09T00:00:00+00:00"
     }
   ],
   "sources": [
