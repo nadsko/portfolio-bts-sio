@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-19T05:03:26.092646+00:00",
+  "updated_at": "2026-12-19T11:57:00.687739+00:00",
   "articles": [
+    {
+      "id": "8d9ce1e2251745ef",
+      "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+      "summary": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles ",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-19T11:55:00+00:00"
+    },
+    {
+      "id": "eb662043c76e81cd",
+      "title": "Scientists build edible 'noodle battery' powered by gastric fluids",
+      "summary": "The edible battery uses zinc and gold to store energy and connects to devices implanted in the gastrointestinal tract.",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-19T11:30:00+00:00"
+    },
+    {
+      "id": "e03face94d3fa69f",
+      "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+      "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-19T11:05:00+00:00"
+    },
     {
       "id": "2278e1f17d7aa7e0",
       "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
@@ -2133,33 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-09T22:30:00+00:00"
-    },
-    {
-      "id": "e59932ec776e7e0f",
-      "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls",
-      "summary": "The MATCH Act has ASML concerned that it will lose control of its equipment deployed in China.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T22:00:00+00:00"
-    },
-    {
-      "id": "92e0227702d8042b",
-      "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
-      "summary": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T21:30:00+00:00"
-    },
-    {
-      "id": "9b213d5b53e98bb2",
-      "title": "Lego is mass-producing 3D-printed pieces to add to its sets",
-      "summary": "LEGO's upcoming Clock Tower set will be the third mass-produced set to have a 3D-printed piece, solidifying the manufacturing method as part of LEGO's repertoire.",
-      "url": "https://www.tomshardware.com/3d-printing/lego-is-mass-producing-3d-printed-pieces-to-add-to-its-sets-next-offering-includes-nylon-3d-printed-functional-clock-piece-with-moving-hands",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-09T21:00:00+00:00"
     }
   ],
   "sources": [
