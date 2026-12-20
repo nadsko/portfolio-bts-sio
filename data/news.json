@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T04:53:52.074246+00:00",
+  "updated_at": "2026-12-20T12:04:58.650258+00:00",
   "articles": [
+    {
+      "id": "55c7df6b5b341d0d",
+      "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+      "summary": "At least 130 natural gas power plants are being proposed to deliver power to AI data centers across the United States.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-20T11:50:00+00:00"
+    },
+    {
+      "id": "ca1685375522bf94",
+      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
+      "summary": "OpenDingo said that only 5,383 websites out of the 40,2156 it has tested confirmed and followed visitors' requests to not be tracked.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-20T11:00:00+00:00"
+    },
     {
       "id": "7202683629cf372b",
       "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
@@ -2139,24 +2157,6 @@
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
       "summary": "",
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "cfa192dac0f252fe",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "e139230d88f71be2",
-      "title": "Accelerating Color’s beta development with open models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/color-speech",
       "category": "IA",
       "source": "Hugging Face",
       "date": "2026-12-10T00:00:00+00:00"
