@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T17:16:25.836937+00:00",
+  "updated_at": "2026-12-20T21:31:43.799206+00:00",
   "articles": [
+    {
+      "id": "82625881d425478c",
+      "title": "XGIMI built a laser engraver with a projector inside",
+      "summary": "Projection company XGIMI brings its light expertise to consumer lasers.",
+      "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-20T20:00:00+00:00"
+    },
+    {
+      "id": "3132d3d88d597aea",
+      "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
+      "summary": "This Klipper eight-tool 3D printer undercuts Bambu Lab’s H3C.",
+      "url": "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-20T19:00:00+00:00"
+    },
     {
       "id": "6d0ed4118c8d56be",
       "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
@@ -2142,24 +2160,6 @@
       "category": "IA",
       "source": "NVIDIA Developer",
       "date": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "6a1a2f8589a9508b",
-      "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
-      "summary": "The Fractal Torrent 2 mid-tower builds on its air-cooling strengths, with larger pre-installed 200mm front fans and integrated airflow guides, making it an excellent option for air-cooled builds.",
-      "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-10T16:30:13+00:00"
-    },
-    {
-      "id": "10f0824ba70c2704",
-      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
-      "summary": "While investigations about Nvidia’s role in AI chip diversion are still under underway, it seems that the company is preparing for every contingency.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-10T16:19:17+00:00"
     }
   ],
   "sources": [
