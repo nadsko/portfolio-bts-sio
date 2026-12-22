@@ -1,9 +1,117 @@
 {
-  "updated_at": "2026-12-21T15:03:31.373266+00:00",
+  "updated_at": "2026-12-22T00:28:33.031884+00:00",
   "articles": [
     {
+      "id": "d87b88ef9fc3151d",
+      "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
+      "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "5a7ca9fa0856a71f",
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+      "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+      "category": "BTS SIO",
+      "source": "Microsoft DevBlogs",
+      "date": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-21T18:12:39+00:00"
+    },
+    {
+      "id": "48857fa8de9b8c02",
+      "title": "Highlights from Git 2.98",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-21T17:30:16+00:00"
+    },
+    {
+      "id": "35d7610ad7bc29cc",
+      "title": "Acemagic’s new Retro 5 mini PC is already $200 off at Amazon",
+      "summary": "Acemagic's Retro X5 mini PC is a nostalgic nod to the NES, but with some very capable hardware inside.",
+      "url": "https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T17:30:00+00:00"
+    },
+    {
+      "id": "52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-21T17:08:49+00:00"
+    },
+    {
+      "id": "a194df5da7796941",
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T17:02:09+00:00"
+    },
+    {
+      "id": "ee748040df43cd03",
+      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+      "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T16:30:00+00:00"
+    },
+    {
+      "id": "7478a6d5fcd7d3d0",
+      "title": "China warns of retaliation if Trump signs new export controls into law",
+      "summary": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI hardware to China, and prohibit selling of sophisticated lith",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T16:00:16+00:00"
+    },
+    {
+      "id": "7b4968b29b556a7c",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "8a4955180190263a",
+      "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
+      "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T15:17:49+00:00"
+    },
+    {
+      "id": "75cd2eac1424ec60",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-21T15:10:00+00:00"
+    },
+    {
       "id": "b3cab28068ed9b0a",
-      "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test build days before launch",
+      "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
       "summary": "AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
       "category": "Hardware",
@@ -12,7 +120,7 @@
     },
     {
       "id": "b0bf0255caf22a04",
-      "title": "Micron says it holds zero strategic agreements with Chinese firms — company says China expected to account for less than 10% of 2027 revenue",
+      "title": "Micron says it holds zero strategic agreements with Chinese firms",
       "summary": "Company chairperson and CEO Sanjay Mehrotra says that Micron only expects a single-digit percentage of its revenue to come from China.",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
       "category": "Hardware",
@@ -39,7 +147,7 @@
     },
     {
       "id": "c9c62ee7290a3992",
-      "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff hits nearly 160,000 ",
+      "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
       "summary": "PlayStation Germany shared a nostalgia-inducing post about getting games for Christmas, and the backlash was intense.",
       "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
       "category": "Hardware",
@@ -57,7 +165,7 @@
     },
     {
       "id": "e072b0211df7fdac",
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history",
       "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
       "category": "Hardware",
@@ -2052,114 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-11T14:22:13+00:00"
-    },
-    {
-      "id": "5e175d77a8e2dfee",
-      "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
-      "summary": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep. Rick Crawford (R-Ark.) told reporters.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T12:27:00+00:00"
-    },
-    {
-      "id": "4a3d58743944b971",
-      "title": "Vintage PC software collection kept pristine in locked Kansas vault hits eBay for just $999, dates back to 1979 and VisiCalc spreadsheet software",
-      "summary": "A pristine vault of software dating back to 1979 just went up for sale on eBay.",
-      "url": "https://www.tomshardware.com/software/vintage-pc-software-collection-kept-pristine-in-locked-kansas-vault-hits-ebay-for-just-usd999-dates-back-to-1979-and-visicalc-spreadsheet-software-massive-haul-of-20th-century-software-hits-including-ancient-ibm-windows-and-apple-offerings",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T12:03:30+00:00"
-    },
-    {
-      "id": "03935be14023f195",
-      "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
-      "summary": "Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be headed.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "id": "84e70f5ff123590c",
-      "title": "Save 20% on this GameSir Super Nova wireless controller for your PC and Switch 2, now under $40",
-      "summary": "Save 20% on this feature-packed GameSir wireless gaming controller, now just $39.99.",
-      "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/save-20-percent-on-this-gamesir-super-nova-wireless-controller-for-your-pc-and-switch-2-now-under-usd40-limited-time-deal-nets-you-a-gamepad-with-hall-effect-sticks-charging-dock-and-a-customizable-layout",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T11:40:58+00:00"
-    },
-    {
-      "id": "d01499b7c8dbbdd1",
-      "title": "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?",
-      "summary": "We test DDR5-4800 to 8000 MT/s on the Ryzen 9 9900X and Ryzen 7 9800X3D to see where faster memory pays off, where it doesn't, and whether spending extra is worth the expense.",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T11:30:00+00:00"
-    },
-    {
-      "id": "266bcb8bc1d24e47",
-      "title": "Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost",
-      "summary": "You can save $1,500 on this Skytech gaming PC with an RTX 5090 and 9800X3D, along with 32GB of DDR5 RAM and a 2TB SSD, now priced at just $8,099.99.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T11:04:16+00:00"
-    },
-    {
-      "id": "84cd8728989a392b",
-      "title": "Computing legend Chris Curry passes away at 80",
-      "summary": "British businessman and co-founder of Acorn Computers, Chris Curry, has passed away at the age of 80.",
-      "url": "https://www.tomshardware.com/tech-industry/computing-legend-chris-curry-passes-away-at-80-british-co-founder-of-acorn-computers-whose-engineers-would-go-on-to-develop-the-arm-architecture",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T10:38:58+00:00"
-    },
-    {
-      "id": "710c7b47bfcc8f03",
-      "title": "LinkedIn tracking pixel caught leaking private Backblaze B2 file names and IDs",
-      "summary": "Backblaze gets caught with a tracking pixel leaking metadata in its user-private pages... again — an exercise in poor timing after an updated terms-of-service page raises questions about data harvesting",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-11T10:05:00+00:00"
-    },
-    {
-      "id": "3b891474f1ec041d",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "5232e4b68b587092",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "31b73be758e363a7",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "11c1b2613cea1d2e",
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-      "category": "Cybersécurité",
-      "source": "CERT-FR",
-      "date": "2026-12-11T00:00:00+00:00"
     }
   ],
   "sources": [
