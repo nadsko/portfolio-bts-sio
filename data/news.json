@@ -1,9 +1,108 @@
 {
-  "updated_at": "2026-12-23T13:39:58.541750+00:00",
+  "updated_at": "2026-12-23T22:52:40.078658+00:00",
   "articles": [
     {
+      "id": "7ffe8ee897867f51",
+      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+      "summary": "Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.",
+      "url": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T21:36:57+00:00"
+    },
+    {
+      "id": "e3d85c0bd4ae8d4e",
+      "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "id": "0edf193b2ff3f68d",
+      "title": "Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color",
+      "summary": "Acer delivers a professional monitor with 5K 5120x2880 pixels that’s suitable for casual gaming with a 72 Hz refresh rate and 144 Hz in QHD resolution. It also has factory-calibrated color modes, HDR600, wide gamut color, and a reasonable price tag.",
+      "url": "https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T17:40:00+00:00"
+    },
+    {
+      "id": "ea46b2d18050d95e",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "d6a78d107a7a2ba0",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T16:40:00+00:00"
+    },
+    {
+      "id": "282924ee18e1bfe6",
+      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "summary": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T16:20:00+00:00"
+    },
+    {
+      "id": "218969eb1cea3a12",
+      "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
+      "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal notes and tasks. The c",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T15:51:50+00:00"
+    },
+    {
+      "id": "e8ce9f4747ea0296",
+      "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
+      "summary": "When there's no time left for a delivery, a digital gift is another option for a last-minute present.",
+      "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T15:15:57+00:00"
+    },
+    {
+      "id": "eca4729af656ddf7",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "3a9b26274fcf0e11",
+      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+      "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "id": "de211f96a79d8c6a",
+      "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% p",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T14:00:00+00:00"
+    },
+    {
       "id": "19aca27f604b8a37",
-      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to ga",
+      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
       "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
       "category": "Hardware",
@@ -12,7 +111,7 @@
     },
     {
       "id": "38b4e96e9dc66a13",
-      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
       "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: ",
       "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
       "category": "Hardware",
@@ -21,7 +120,7 @@
     },
     {
       "id": "90ee403c20fd4d0b",
-      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
+      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
       "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
       "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
       "category": "Hardware",
@@ -30,7 +129,7 @@
     },
     {
       "id": "675b9d4b405df2a1",
-      "title": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle",
       "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
       "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
       "category": "Hardware",
@@ -39,7 +138,7 @@
     },
     {
       "id": "1530432a976cd811",
-      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provi",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
       "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
       "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
       "category": "Hardware",
@@ -48,7 +147,7 @@
     },
     {
       "id": "7ee4c559e71e1b81",
-      "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+      "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat",
       "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Property Office to consider the validity of the patents central to Synaptics' argument.",
       "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
       "category": "Hardware",
@@ -57,7 +156,7 @@
     },
     {
       "id": "457bdcffe5291087",
-      "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+      "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
       "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
       "category": "Hardware",
@@ -66,7 +165,7 @@
     },
     {
       "id": "70ca5f3d511e6add",
-      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
       "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
       "category": "Hardware",
@@ -2061,105 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-14T11:35:00+00:00"
-    },
-    {
-      "id": "f7a7b85374b743c7",
-      "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
-      "summary": "Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T11:05:00+00:00"
-    },
-    {
-      "id": "8b39ec5ba4548bb4",
-      "title": "Grab 32GB DDR5 at its lowest price since July and save $160, now $369",
-      "summary": "Buy 32GB of V-Color Manta XSky RAM for only $419, making it one of the best deals out there for memory right now.",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/grab-32gb-ddr5-at-its-lowest-price-since-july-and-save-usd160-now-usd369-this-fast-v-color-ram-is-the-perfect-upgrade-for-your-gaming-pc-with-rgb-lighting-and-6-000-mt-s-speeds",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T10:39:28+00:00"
-    },
-    {
-      "id": "85908ea36a8e4dfc",
-      "title": "Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs",
-      "summary": "Solidigm is set to disclose its PLC 3D NAND memory device at the International Solid-State Circuits Conference (ISSCC) next February. The device features an unprecedented 2.5 Tb capacity using just 240 layers and will be used for hyperscale SSDs to provide industry-leading storag",
-      "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T10:35:00+00:00"
-    },
-    {
-      "id": "456084ab9fbaa221",
-      "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649",
-      "summary": "Bambu Lab's P1S refresh, the P2S, is available in a combo bundle with the AMS 2 Pro multicolor unit at Best Buy with a $100 saving.",
-      "url": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T10:20:19+00:00"
-    },
-    {
-      "id": "41b6da748ed0869b",
-      "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license",
-      "summary": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T10:05:00+00:00"
-    },
-    {
-      "id": "1b08d5cc7330a163",
-      "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
-      "summary": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
-      "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T19:22:59+00:00"
-    },
-    {
-      "id": "e3be52fbd3ee366b",
-      "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
-      "summary": "Uniformation’s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera.",
-      "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T16:30:00+00:00"
-    },
-    {
-      "id": "011c168bb0cd2726",
-      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-      "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
-      "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T15:53:09+00:00"
-    },
-    {
-      "id": "a0171d862fc31dcc",
-      "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
-      "summary": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T14:55:00+00:00"
-    },
-    {
-      "id": "cb153b0b263e40ce",
-      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-      "summary": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T14:25:00+00:00"
-    },
-    {
-      "id": "049f01170eaf3c61",
-      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
-      "summary": "A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T14:00:00+00:00"
     }
   ],
   "sources": [
