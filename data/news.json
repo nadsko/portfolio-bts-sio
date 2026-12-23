@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-23T05:54:52.796690+00:00",
+  "updated_at": "2026-12-23T13:39:58.541750+00:00",
   "articles": [
+    {
+      "id": "19aca27f604b8a37",
+      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to ga",
+      "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "id": "38b4e96e9dc66a13",
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+      "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: ",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T13:18:13+00:00"
+    },
+    {
+      "id": "90ee403c20fd4d0b",
+      "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
+      "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "id": "675b9d4b405df2a1",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+      "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
+      "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T12:50:00+00:00"
+    },
+    {
+      "id": "1530432a976cd811",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provi",
+      "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T12:30:00+00:00"
+    },
+    {
+      "id": "7ee4c559e71e1b81",
+      "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+      "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Property Office to consider the validity of the patents central to Synaptics' argument.",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "id": "457bdcffe5291087",
+      "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+      "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T11:30:00+00:00"
+    },
+    {
+      "id": "70ca5f3d511e6add",
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-23T11:00:00+00:00"
+    },
     {
       "id": "9f7cba195136485e",
       "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
@@ -2088,78 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-13T14:00:00+00:00"
-    },
-    {
-      "id": "ab66b049f5e448ad",
-      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-      "summary": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T13:30:00+00:00"
-    },
-    {
-      "id": "e4936b1f3787865f",
-      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-      "summary": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T13:05:00+00:00"
-    },
-    {
-      "id": "c7ca03c91d9ed9f7",
-      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
-      "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T12:35:00+00:00"
-    },
-    {
-      "id": "33beb23de7dbcfa1",
-      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
-      "summary": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T12:05:00+00:00"
-    },
-    {
-      "id": "1755331d192c5a5b",
-      "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
-      "summary": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
-      "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T11:35:00+00:00"
-    },
-    {
-      "id": "09569e8dff7ef21b",
-      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
-      "summary": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-13T11:05:00+00:00"
-    },
-    {
-      "id": "68d163456a6ad032",
-      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
-      "summary": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-12T21:05:00+00:00"
-    },
-    {
-      "id": "5212ccb6e2a5e083",
-      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
-      "summary": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-12T20:05:00+00:00"
     }
   ],
   "sources": [
