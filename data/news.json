@@ -1,9 +1,126 @@
 {
-  "updated_at": "2026-12-24T13:45:39.495331+00:00",
+  "updated_at": "2026-12-24T22:48:49.216514+00:00",
   "articles": [
     {
+      "id": "1ebdc35d3957befb",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T21:30:00+00:00"
+    },
+    {
+      "id": "5c4337b9d6c7c91e",
+      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to sec",
+      "summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T21:00:00+00:00"
+    },
+    {
+      "id": "a890867a8ad89c38",
+      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+      "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T20:30:00+00:00"
+    },
+    {
+      "id": "ab4e870c7b3f0b32",
+      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+      "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "id": "97168c06571432a6",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives t",
+      "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T16:43:48+00:00"
+    },
+    {
+      "id": "0bea91639f90bd10",
+      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
+      "summary": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T15:50:00+00:00"
+    },
+    {
+      "id": "2cebf77fe8490f9f",
+      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
+      "summary": "The Pentagon just released a memo detailing how Section 849 of the 2026 NDAA, which bans certain 3D printers from military use, should be implemented.",
+      "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T15:20:00+00:00"
+    },
+    {
+      "id": "f85ca53c7ea885e0",
+      "title": "ASRock Z890M Riptide motherboard review: Budget Micro ATX board offers a lot for the money",
+      "summary": "ASRock’s Z890M Riptide WiFi has nearly everything you’d expect from a Z890 motherboard, but in a smaller package. It’s a solid base for a new Arrow Lake-based PC and costs less than the competition.",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "id": "58d4660ef5bc9094",
+      "title": "Grab Apple's MacBook Air with M5 at $300 off",
+      "summary": "Apple's M5-powered MacBook Air lineup gets a Christmas discount, with the base 13-inch model dropping to $999 and the larger 15-inch version starting at $1,199.",
+      "url": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T14:49:45+00:00"
+    },
+    {
+      "id": "6a4f9470e041a454",
+      "title": "China's chipmaking equipment imports hit a record $31.5 billion",
+      "summary": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "id": "64ecd315639274b2",
+      "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+      "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T14:20:00+00:00"
+    },
+    {
+      "id": "3154bbcd8b19ee8c",
+      "title": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
+      "summary": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T14:10:00+00:00"
+    },
+    {
+      "id": "3e1c2dd971bb3af5",
+      "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
+      "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T13:50:00+00:00"
+    },
+    {
       "id": "739c9574ed95a19d",
-      "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
+      "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
       "summary": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
       "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
       "category": "Hardware",
@@ -12,7 +129,7 @@
     },
     {
       "id": "a48858e92b39440e",
-      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
       "summary": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
       "category": "Hardware",
@@ -21,7 +138,7 @@
     },
     {
       "id": "05c10110beef5b90",
-      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
       "summary": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
       "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
       "category": "Hardware",
@@ -2043,123 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-15T11:19:00+00:00"
-    },
-    {
-      "id": "5fcf4468336bbf65",
-      "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
-      "summary": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T11:05:00+00:00"
-    },
-    {
-      "id": "6177d4dbb7712663",
-      "title": "Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5",
-      "summary": "You can save $395 on this ABS gaming PC with a 20-core Intel CPU, an Nvidia GeForce RTX 5060 Ti 16GB, a 1TB SSD, and 32GB of DDR5 RAM, now only $1,804.99.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T10:53:03+00:00"
-    },
-    {
-      "id": "81e04c774b731cc5",
-      "title": "Indiana school district closes for two days after cyberattack knocks out heating and Wi-Fi",
-      "summary": "Another southern Indiana school suffered from a similar problem shortly after.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T10:35:00+00:00"
-    },
-    {
-      "id": "bf1364072647a0df",
-      "title": "14-year-old OCZ Vertex 3 SSD still reports 100% health after 33.3TB of data written",
-      "summary": "After 14 years and 33TB of written data, a vintage OCZ Vertex 3 240GB SSD still shows 100% health in CrystalDiskInfo, long after OCZ went bankrupt.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T10:05:00+00:00"
-    },
-    {
-      "id": "1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "b8d15c129b8995d5",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "summary": "",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "ea49429b6e7cadc1",
-      "title": "Learn face rigging in Unreal Engine with the Face Rig Workshop",
-      "summary": "Our Face Rig Workshop is now free on the Epic Developer Community. Watch all five days of training and download the project files to build your own facial rig in Unreal Engine.",
-      "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "227cc7531f91ba32",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-14T21:49:44+00:00"
-    },
-    {
-      "id": "c9d77f2150e14015",
-      "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
-      "summary": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "11d1e846a7d5bec2",
-      "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
-      "summary": "The pair of U.S. bipartisan bills, SAFE AI and TRACE Acts, both seek to begin tighter regulation over AI models in the nation, with controversial proposals in tow.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T18:23:09+00:00"
-    },
-    {
-      "id": "7b810ec340e580d9",
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "id": "d024f29a89a6a83b",
-      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-      "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
-      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "id": "231663936e5ced6f",
-      "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
-      "summary": "The mod lets you play various PS2 games without ever exiting GTA 6.",
-      "url": "https://www.tomshardware.com/video-games/console-gaming/modder-runs-a-ps2-emulator-inside-gta-6s-in-game-console-gta-vice-city-stories-is-among-the-games-you-can-play-on-jasons-tv",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T16:55:07+00:00"
     }
   ],
   "sources": [
