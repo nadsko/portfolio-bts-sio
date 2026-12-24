@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-24T05:57:51.161546+00:00",
+  "updated_at": "2026-12-24T13:45:39.495331+00:00",
   "articles": [
     {
+      "id": "739c9574ed95a19d",
+      "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
+      "summary": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
+      "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T13:20:00+00:00"
+    },
+    {
+      "id": "a48858e92b39440e",
+      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+      "summary": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "id": "05c10110beef5b90",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
+      "summary": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T12:30:00+00:00"
+    },
+    {
+      "id": "aaa909c9df1f320c",
+      "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
+      "summary": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "id": "c4b180a9ce7b52ef",
+      "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio",
+      "summary": "NoModem repurposes an ESP32-S3's Wi-Fi radio as a software-defined 4G LTE radio with nothing more than a SoftSIM file. It successfully connected 24 of 24 times in tests, though the developer warns that transmitting on licensed spectrum outside a lab is illegal.",
+      "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T11:30:00+00:00"
+    },
+    {
+      "id": "b045c9d59d9cfe4d",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "id": "549203dcbe2ab8b3",
+      "title": "'Twas The Night Before Tom's Christmas 2026",
+      "summary": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
+      "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-24T08:01:00+00:00"
+    },
+    {
       "id": "7ffe8ee897867f51",
-      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order",
       "summary": "Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.",
       "url": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
       "category": "Hardware",
@@ -12,7 +75,7 @@
     },
     {
       "id": "e3d85c0bd4ae8d4e",
-      "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+      "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version",
       "summary": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
       "category": "Hardware",
@@ -30,7 +93,7 @@
     },
     {
       "id": "ea46b2d18050d95e",
-      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot",
       "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
       "category": "Hardware",
@@ -2097,69 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-14T16:55:07+00:00"
-    },
-    {
-      "id": "5652b56a7a87ceeb",
-      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
-      "summary": "Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T15:37:18+00:00"
-    },
-    {
-      "id": "e22ab36691e1f55c",
-      "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million",
-      "summary": "Wikimedia estimates a tripling in hardware costs due to the AI data center craze.",
-      "url": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T14:47:31+00:00"
-    },
-    {
-      "id": "ef7a5ca55632019a",
-      "title": "Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32",
-      "summary": "This open-source 3D scanner is made of LEGO and affordable electronics to capture 3D objects using photogrammetry.",
-      "url": "https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T12:50:00+00:00"
-    },
-    {
-      "id": "d2c7a65cc401801f",
-      "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
-      "summary": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T12:26:39+00:00"
-    },
-    {
-      "id": "0cd8a68b336406a9",
-      "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
-      "summary": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T12:18:07+00:00"
-    },
-    {
-      "id": "849a96f1360dc0d0",
-      "title": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
-      "summary": "A Reddit user originally ordered $50 of RGB lights for RAM slots from Corsair, but got the real deal instead as RAM prices stay ludicrous",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T11:45:47+00:00"
-    },
-    {
-      "id": "4d702f536edcec57",
-      "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
-      "summary": "U.S. introduces worldwide export controls on EDA tools that are used to design backside power delivery networks, process recipes.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-14T11:35:00+00:00"
     }
   ],
   "sources": [
