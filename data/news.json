@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-25T05:53:59.316875+00:00",
+  "updated_at": "2026-12-25T13:38:57.889538+00:00",
   "articles": [
     {
+      "id": "a3701bbd8a39787f",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow",
+      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T13:29:07+00:00"
+    },
+    {
+      "id": "c8732e0ebcf46591",
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
+      "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T13:00:00+00:00"
+    },
+    {
+      "id": "1874549f6572cdb3",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+      "summary": "President Trump said that the bill would hurt the U.S. economy.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T12:37:27+00:00"
+    },
+    {
+      "id": "3613a8758a6dce12",
+      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T12:30:00+00:00"
+    },
+    {
+      "id": "48964404df712f33",
+      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "c8213ce196ef7f63",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T11:44:57+00:00"
+    },
+    {
+      "id": "8c634cf52116f6da",
+      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+      "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-25T11:30:00+00:00"
+    },
+    {
       "id": "1ebdc35d3957befb",
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
       "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
       "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
       "category": "Hardware",
@@ -12,7 +75,7 @@
     },
     {
       "id": "5c4337b9d6c7c91e",
-      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to sec",
+      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
       "summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
       "category": "Hardware",
@@ -21,7 +84,7 @@
     },
     {
       "id": "a890867a8ad89c38",
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
       "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
       "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
       "category": "Hardware",
@@ -30,7 +93,7 @@
     },
     {
       "id": "ab4e870c7b3f0b32",
-      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices",
       "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
       "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
       "category": "Hardware",
@@ -39,7 +102,7 @@
     },
     {
       "id": "97168c06571432a6",
-      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives t",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
       "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
       "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
       "category": "Hardware",
@@ -2097,69 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-15T13:26:52+00:00"
-    },
-    {
-      "id": "32f6a27f162042ba",
-      "title": "This Retro Games TheA1200 ships in nostalgic chassis with 25 games",
-      "summary": "Relive the nostalgia of the Amiga with the A1200 from Retro Games Ltd. Available from today.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/this-retro-games-thea1200-ships-in-nostalgic-chassis-with-25-games-usd189-commodore-amiga-emulator-is-available-now",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T13:15:41+00:00"
-    },
-    {
-      "id": "3a9515585c2fcdb5",
-      "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays",
-      "summary": "Rapidus enlists Nvidia's Omniverse to accelerate chip production as its 2nm challenges reportedly call it to delay mass production of sophisticated processors.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T13:00:00+00:00"
-    },
-    {
-      "id": "7464c5d518ea4893",
-      "title": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
-      "summary": "Microsoft has announced that it is removing legacy BIOS boot support from future versions of Windows.",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T12:47:38+00:00"
-    },
-    {
-      "id": "23a37d95723dcd9d",
-      "title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
-      "summary": "A new version of the Xbox app for PC, released to Xbox Insider testers, has been rewritten in Rust to reportedly improve memory usage by up to 70%.",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T12:14:42+00:00"
-    },
-    {
-      "id": "2cea6ab9ebde84bd",
-      "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
-      "summary": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was canceling its planned RTX Pro 5500 servers.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T11:55:26+00:00"
-    },
-    {
-      "id": "80130d4119fc4aac",
-      "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
-      "summary": "Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.",
-      "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T11:35:00+00:00"
-    },
-    {
-      "id": "35130283551c360d",
-      "title": "Elgato's Stream Deck XL is a great holiday gift with $50 off",
-      "summary": "Elgato's Stream Deck is enjoying a $50 discount at B&H Photo. Pick up the Stream Deck XL for the holidays for only $199.",
-      "url": "https://www.tomshardware.com/peripherals/elgatos-stream-deck-xl-is-a-great-holiday-gift-with-usd50-off-this-32-key-lcd-macro-pad-is-now-only-usd199",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T11:19:00+00:00"
     }
   ],
   "sources": [
