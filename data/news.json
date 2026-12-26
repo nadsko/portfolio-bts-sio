@@ -1,9 +1,108 @@
 {
-  "updated_at": "2026-12-26T12:55:26.915595+00:00",
+  "updated_at": "2026-12-26T21:44:45.301688+00:00",
   "articles": [
     {
+      "id": "102945995975df7a",
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
+      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T20:00:00+00:00"
+    },
+    {
+      "id": "d61173bdccc9d920",
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "id": "bf99e81b2f7e6434",
+      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+      "summary": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.",
+      "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T17:00:00+00:00"
+    },
+    {
+      "id": "bc98f7db242f6505",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a d",
+      "summary": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
+      "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T16:30:00+00:00"
+    },
+    {
+      "id": "8e368d1b2be30f73",
+      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+      "summary": "Morpho enters the UV texture printing arena with a champion.",
+      "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "id": "9701ec167de3d045",
+      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+      "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low price of $679.99 makes this Editor's Choice an incredible upgrade at a great price.",
+      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T15:30:00+00:00"
+    },
+    {
+      "id": "3ad8f8b62e23ab65",
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "id": "b0c9177aaeaeccc6",
+      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+      "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T14:30:00+00:00"
+    },
+    {
+      "id": "3c448bae191dbbb2",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "0c4425aaaadfb460",
+      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+      "summary": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T13:30:00+00:00"
+    },
+    {
+      "id": "5e2d4a97249b05a2",
+      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
+      "summary": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year at a discounted price, with printers starting from $199.",
+      "url": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T13:00:00+00:00"
+    },
+    {
       "id": "d03a54f3a50b8d58",
-      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-",
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
       "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
       "category": "Hardware",
@@ -12,7 +111,7 @@
     },
     {
       "id": "f799591b81edcf90",
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, ",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
       "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
       "category": "Hardware",
@@ -21,7 +120,7 @@
     },
     {
       "id": "d6dc6b7c81c95785",
-      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
       "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
       "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
       "category": "Hardware",
@@ -30,7 +129,7 @@
     },
     {
       "id": "53413bf2e6a0b989",
-      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
       "summary": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
       "category": "Hardware",
@@ -39,7 +138,7 @@
     },
     {
       "id": "bcaa76a8dccaa736",
-      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB con",
+      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
       "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
       "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
       "category": "Hardware",
@@ -48,7 +147,7 @@
     },
     {
       "id": "6ac8605bb80f6495",
-      "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message",
+      "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC",
       "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
       "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
       "category": "Hardware",
@@ -2061,105 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-16T12:05:48+00:00"
-    },
-    {
-      "id": "7c106c667a941a4f",
-      "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
-      "summary": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
-      "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T11:55:00+00:00"
-    },
-    {
-      "id": "083f0078543207f0",
-      "title": "Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799",
-      "summary": "You can currently save $300 on this powerful AMD-based Asus Republic of Gamers desktop gaming PC at B&H Photo. Packed inside are the 9950X3D and RX 9070 XT, alongside 64GB of DDR5 RAM.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5-for-usd2-799-get-usd300-off-9070xt-rig-with-2tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T11:30:16+00:00"
-    },
-    {
-      "id": "6ff7abb234c9b0b3",
-      "title": "Sunlight-based method extracts up to 95% of gold and precious metals from e-waste",
-      "summary": "University of Sydney researches have demonstrated a new way to extract precious metals from e-waste using gallium, water, and sunlight, potentially minimizing environmental impacts compared to current e-waste metal recovery methods.",
-      "url": "https://www.tomshardware.com/tech-industry/sunlight-based-method-extracts-up-to-95-percent-of-gold-and-precious-metals-from-e-waste-new-method-uses-gallium-water-and-sunlight-ditches-toxic-cyanide-and-high-heat-furnaces",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T11:30:00+00:00"
-    },
-    {
-      "id": "e277736bd0413e44",
-      "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
-      "summary": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T11:05:00+00:00"
-    },
-    {
-      "id": "162c8b88c4fe8a28",
-      "title": "Save $251 on this beginner-friendly Elegoo resin 3D printer, down to $399",
-      "summary": "Pick up this Elegoo Saturn 4 Ultra, one of the best resin 3D printers on the market, for only $399 right now, saving you $250.99.",
-      "url": "https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T10:54:28+00:00"
-    },
-    {
-      "id": "d76cadefd2fca1e3",
-      "title": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
-      "summary": "Hard drive shortage hits even large customers like Backblaze — firm says it was pushed to by 20+ TB models, though it was shifting to bigger drives anyway",
-      "url": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T10:46:37+00:00"
-    },
-    {
-      "id": "21f8014500f758da",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "fb862569dba127ce",
-      "title": "The state of CXL in 2026: What’s in production, and what isn’t",
-      "summary": "CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud’s pooled memory is in limited release.",
-      "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T22:11:52+00:00"
-    },
-    {
-      "id": "7bca24bf11e830c3",
-      "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
-      "summary": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T20:03:56+00:00"
-    },
-    {
-      "id": "470c3da240f30e89",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-15T18:00:53+00:00"
-    },
-    {
-      "id": "4e42e9c4c7b8c106",
-      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
-      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-15T18:00:00+00:00"
     }
   ],
   "sources": [
