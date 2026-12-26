@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-26T05:46:28.618590+00:00",
+  "updated_at": "2026-12-26T12:55:26.915595+00:00",
   "articles": [
+    {
+      "id": "d03a54f3a50b8d58",
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-",
+      "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T12:40:00+00:00"
+    },
+    {
+      "id": "f799591b81edcf90",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, ",
+      "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T12:15:00+00:00"
+    },
+    {
+      "id": "d6dc6b7c81c95785",
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T11:50:00+00:00"
+    },
+    {
+      "id": "53413bf2e6a0b989",
+      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+      "summary": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T11:25:00+00:00"
+    },
+    {
+      "id": "bcaa76a8dccaa736",
+      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB con",
+      "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
+      "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "6ac8605bb80f6495",
+      "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message",
+      "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
+      "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-26T10:30:00+00:00"
+    },
     {
       "id": "3c64961b8920ec56",
       "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
@@ -2106,60 +2160,6 @@
       "category": "IA",
       "source": "NVIDIA Developer",
       "date": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "id": "d37b0e1846d5d37f",
-      "title": "AI agents at Anthropic now outnumber employees 8 to 1",
-      "summary": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person team by a factor of 8 to 1. It puts the progress of 2026 int",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T17:05:00+00:00"
-    },
-    {
-      "id": "352ed589f222e4a7",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-15T16:00:00+00:00"
-    },
-    {
-      "id": "0fa4b1c18b77c1cb",
-      "title": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
-      "summary": "The Spacemate RD1 Plus impresses with a solid design and a wealth of ports, including two HDMI ports.",
-      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T16:00:00+00:00"
-    },
-    {
-      "id": "e1430ad15c8a9c93",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-15T16:00:00+00:00"
-    },
-    {
-      "id": "b0322f4778df8572",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-15T15:47:52+00:00"
-    },
-    {
-      "id": "48e94a7be86ddf5c",
-      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
-      "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech.",
-      "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-15T15:35:00+00:00"
     }
   ],
   "sources": [
