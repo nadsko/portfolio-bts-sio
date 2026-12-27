@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-27T05:37:49.058229+00:00",
+  "updated_at": "2026-12-27T13:07:06.843543+00:00",
   "articles": [
+    {
+      "id": "ac703867b469c365",
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+      "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "id": "9fb1b77068c6c7d5",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only r",
+      "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T12:40:00+00:00"
+    },
+    {
+      "id": "aa5b0aff74981832",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+      "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+      "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T12:20:00+00:00"
+    },
+    {
+      "id": "faa4a942562b11a5",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
+      "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "id": "f1c8a55e93a76207",
+      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser",
+      "summary": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
+      "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T11:40:00+00:00"
+    },
+    {
+      "id": "6839556038f33118",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+      "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T11:20:00+00:00"
+    },
+    {
+      "id": "b3eddfb6276e6656",
+      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needi",
+      "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T11:00:00+00:00"
+    },
     {
       "id": "102945995975df7a",
       "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
@@ -2097,69 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-16T14:15:56+00:00"
-    },
-    {
-      "id": "93de02d5d20f61a3",
-      "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
-      "summary": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T13:10:00+00:00"
-    },
-    {
-      "id": "8ab801521b9414e9",
-      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
-      "summary": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T13:09:07+00:00"
-    },
-    {
-      "id": "01d0e2098c76819c",
-      "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
-      "summary": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T12:47:35+00:00"
-    },
-    {
-      "id": "a3dbf756844e3b00",
-      "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
-      "summary": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T12:45:00+00:00"
-    },
-    {
-      "id": "b274f631b75044d1",
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-16T12:20:44+00:00"
-    },
-    {
-      "id": "eb0fe75baae9c0c8",
-      "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
-      "summary": "Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit of an online associate's degree and discovered that an AI agent could do virtually all of his assignments — including navigating him through one-on-one meetings with instructors me",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T12:20:00+00:00"
-    },
-    {
-      "id": "eaeaf16949914c2d",
-      "title": "Modder gets Doom running on a 2014 Android touchscreen light switch",
-      "summary": "A developer has ported Doom to a 2014 Android-powered touchscreen light switch, sharing the process on Reddit.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T12:05:48+00:00"
     }
   ],
   "sources": [
