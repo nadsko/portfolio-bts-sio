@@ -1,9 +1,135 @@
 {
-  "updated_at": "2026-12-27T13:07:06.843543+00:00",
+  "updated_at": "2026-12-27T22:11:18.436771+00:00",
   "articles": [
     {
+      "id": "b29c8e89143a188b",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T18:25:00+00:00"
+    },
+    {
+      "id": "43cab7dba9ea0b16",
+      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+      "summary": "Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations. It supports annotations, multi-device syncing, and works offline without an account. Users can also self-host Bookworm, though the official web-based version s",
+      "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T17:58:07+00:00"
+    },
+    {
+      "id": "181e5f5d8cb7b414",
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "summary": "Roughly Here is a website that uses the latency between your browser and the 50+ public servers it sends requests to in order to get an estimated area.",
+      "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T17:35:00+00:00"
+    },
+    {
+      "id": "87ad70846146e4b2",
+      "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+      "summary": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T17:10:13+00:00"
+    },
+    {
+      "id": "0a4fc2d332ce6e3d",
+      "title": "Popular torrent site EZTV hijacked with Windows malware",
+      "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable. TorrentFreak found 498 of 500 listings affected, including 'Game of Thrones' torrents dating back to 2016.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T16:21:19+00:00"
+    },
+    {
+      "id": "29c5045452980a1c",
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "summary": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T16:05:00+00:00"
+    },
+    {
+      "id": "2a5515a902b86c9f",
+      "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+      "summary": "Acer’s 34-inch Ultra-wide Nitro XZ340CKR is a 5120 x 2160 pixel VA panel that runs at 180 Hz. It can also do 360 Hz at 2560 x 1080 with HDR10, Adaptive-Sync, and wide gamut color. It delivers premium game performance for a surprisingly low price.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "id": "28ee89cf4619ed1d",
+      "title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
+      "summary": "The PS5 only allows certain devices to negotiate DisplayPort communication on the front USB-C port; this homebrew lets users add devices to that list.",
+      "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T15:40:00+00:00"
+    },
+    {
+      "id": "9421a8b68e5b8778",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T15:20:00+00:00"
+    },
+    {
+      "id": "ecbc837df76e4701",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+      "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "id": "4d70567976c50d42",
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T14:35:00+00:00"
+    },
+    {
+      "id": "a87774d20409e084",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+      "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T14:20:00+00:00"
+    },
+    {
+      "id": "c46f4613519ab59a",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "id": "247f4e04146df48d",
+      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+      "summary": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T13:12:08+00:00"
+    },
+    {
       "id": "ac703867b469c365",
-      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
       "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
       "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
       "category": "Hardware",
@@ -12,7 +138,7 @@
     },
     {
       "id": "9fb1b77068c6c7d5",
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only r",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
       "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
       "category": "Hardware",
@@ -21,7 +147,7 @@
     },
     {
       "id": "aa5b0aff74981832",
-      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
       "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
       "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
       "category": "Hardware",
@@ -30,7 +156,7 @@
     },
     {
       "id": "faa4a942562b11a5",
-      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
       "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
       "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
       "category": "Hardware",
@@ -39,7 +165,7 @@
     },
     {
       "id": "f1c8a55e93a76207",
-      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser",
+      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
       "summary": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
       "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
       "category": "Hardware",
@@ -48,7 +174,7 @@
     },
     {
       "id": "6839556038f33118",
-      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
       "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
       "category": "Hardware",
@@ -2034,132 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-16T20:30:00+00:00"
-    },
-    {
-      "id": "c8d6657bf28acde2",
-      "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
-      "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T20:00:00+00:00"
-    },
-    {
-      "id": "68da20e156c11d26",
-      "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-      "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T17:37:42+00:00"
-    },
-    {
-      "id": "8b3ae0f2ad6b9568",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-16T17:31:44+00:00"
-    },
-    {
-      "id": "52404887fdc47f67",
-      "title": "Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg",
-      "summary": "Newegg's latest bundle deal eases the financial pain of building a PC, this 3-item combo with 9800X3D, 32GB of fast DDR5-6400 RAM, and Asus X870E motherboard for only $1078 is arguably one of the best combos available.",
-      "url": "https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T17:22:02+00:00"
-    },
-    {
-      "id": "4db74329501f76d8",
-      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-      "summary": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
-      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "72803fcbe3840937",
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "7fc390101c63a437",
-      "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
-      "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T16:03:03+00:00"
-    },
-    {
-      "id": "0afcac3005121d92",
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "id": "3ec79cc75d347b97",
-      "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
-      "summary": "ViewSonic delivers impressive performance for the price of a gaming mouse with its VX2726. It’s a 27-inch IPS panel with FHD resolution, 240 Hz, Adaptive-Sync and HDR10.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "id": "0cd97313b227fb8f",
-      "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
-      "summary": "Micron sells billions worth of LPDDR5X memory made on outdated process technology for Apple's modems, other devices.",
-      "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T15:50:06+00:00"
-    },
-    {
-      "id": "e7ca50f22be6c027",
-      "title": "Mexico exports feed US AI data center boom",
-      "summary": "27.5% of Mexican exports to the U.S. are now made up 'automatic data processing machines' — essentially servers and other electronics that could be used in AI data centers.",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T15:38:57+00:00"
-    },
-    {
-      "id": "26a2563e848752a3",
-      "title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
-      "summary": "A GitHub pull request in the official YouTube Cobalt project mentions an Nvidia Shield 2 explicitly, including a new darcy_nova codename.",
-      "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T15:26:57+00:00"
-    },
-    {
-      "id": "d5aeb402902f098a",
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "summary": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "id": "f25508036c9ce251",
-      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
-      "summary": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T14:15:56+00:00"
     }
   ],
   "sources": [
