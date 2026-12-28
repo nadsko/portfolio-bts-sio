@@ -1,6 +1,195 @@
 {
-  "updated_at": "2026-12-28T06:16:19.368131+00:00",
+  "updated_at": "2026-12-28T16:44:23.817333+00:00",
   "articles": [
+    {
+      "id": "f1fcd3db51385846",
+      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war",
+      "summary": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post centers around Anthropic's revised \"Claude Constitution,\" w",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T16:27:53+00:00"
+    },
+    {
+      "id": "67360f9d790911b3",
+      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+      "summary": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price.",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "4ce32e5154aa2fd7",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "77a73eaf1907a086",
+      "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+      "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+      "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T15:35:12+00:00"
+    },
+    {
+      "id": "ea103fa8699eb38d",
+      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — company throws in bonus 1TB FireCuda 530R, though original data is gone for good",
+      "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T15:29:41+00:00"
+    },
+    {
+      "id": "eeaab541937ca710",
+      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardwar",
+      "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a tes",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T15:05:00+00:00"
+    },
+    {
+      "id": "24bd40e31b350c2f",
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
+      "summary": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
+      "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T14:50:00+00:00"
+    },
+    {
+      "id": "d17de365533d5f75",
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and y",
+      "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography. Could do the same with dry ArF scanners, says analyst.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T14:30:00+00:00"
+    },
+    {
+      "id": "db240950cba4b084",
+      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices",
+      "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+      "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T14:10:00+00:00"
+    },
+    {
+      "id": "7f9aee5b665bf696",
+      "title": "Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC",
+      "summary": "Looking to build on the AM4 platform? This $643 Ryzen 7 5800X3D, DDR4 RAM and Asus motherboard combo is on discount and a great way to get started without emptying your wallet.",
+      "url": "https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T13:56:16+00:00"
+    },
+    {
+      "id": "3cba429d2aadf0ac",
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T13:50:00+00:00"
+    },
+    {
+      "id": "24def95671c1a59b",
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T13:28:14+00:00"
+    },
+    {
+      "id": "e38bd93494147eac",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+      "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T13:10:00+00:00"
+    },
+    {
+      "id": "7c7974119e5c7ea5",
+      "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027 — new lineup also includes 5K and ultrawide displays",
+      "summary": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes, while Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
+      "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T12:50:00+00:00"
+    },
+    {
+      "id": "8c3fbc304d9849f9",
+      "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears",
+      "summary": "Taiwan has removed all 47 GEODNET rooftop antennas over fears they could support China’s BeiDou satellite navigation system.",
+      "url": "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T12:32:42+00:00"
+    },
+    {
+      "id": "4d256b7cd8f5aae4",
+      "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30%",
+      "summary": "The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "id": "e10e6f4360c00d4f",
+      "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says",
+      "summary": "MLQ.ai counts 2,080 US data center permits in 2026, up 83% from 2025, with AWS leading named operators and Virginia leading states.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T12:24:33+00:00"
+    },
+    {
+      "id": "f7f96585cbc3293e",
+      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage",
+      "summary": "Windows 11's recent homage to the iconic XP-era Bliss wallpaper wasn't generated with AI. Instead, it was created by a small, passionate team, says Microsoft's VP of Windows design.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T12:10:00+00:00"
+    },
+    {
+      "id": "4ba14a7e6a3f967c",
+      "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing",
+      "summary": "Moore Threads is gearing up to introduce its Lushan graphics card based on the Huagang architecture.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T11:50:00+00:00"
+    },
+    {
+      "id": "f8a74ad252feb524",
+      "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+      "summary": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T11:30:00+00:00"
+    },
+    {
+      "id": "e77d560310e02b10",
+      "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware",
+      "summary": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video series outlines the process, including modifications to the original motherboard, a keyboard deep-clean, and sparky powe",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T11:00:00+00:00"
+    },
     {
       "id": "296876172feaad39",
       "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
@@ -1971,195 +2160,6 @@
       "category": "IA",
       "source": "NVIDIA Developer",
       "date": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "id": "85036cfe373b9faf",
-      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "id": "d48e392e50dd8d26",
-      "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
-      "summary": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T15:59:48+00:00"
-    },
-    {
-      "id": "0213bd6d3bcb068b",
-      "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
-      "summary": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
-      "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T15:45:00+00:00"
-    },
-    {
-      "id": "7b9dc1711e4de0df",
-      "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-      "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T15:15:00+00:00"
-    },
-    {
-      "id": "68288520abc530c2",
-      "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
-      "summary": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
-      "url": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "id": "2d91ec540b9aac7a",
-      "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
-      "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
-      "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T14:50:51+00:00"
-    },
-    {
-      "id": "5a72ebd20c157721",
-      "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
-      "summary": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T13:35:00+00:00"
-    },
-    {
-      "id": "dd2a9aeeb0693eb4",
-      "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
-      "summary": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T13:14:59+00:00"
-    },
-    {
-      "id": "eba3ffac508f6732",
-      "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
-      "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
-      "url": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T13:08:05+00:00"
-    },
-    {
-      "id": "722e9c0cb4e8c1df",
-      "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
-      "summary": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T13:05:00+00:00"
-    },
-    {
-      "id": "5d7e2230c91084a7",
-      "title": "Chinese state media claims Trump is open to expanding chip exports",
-      "summary": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T12:40:00+00:00"
-    },
-    {
-      "id": "9e7a05180b01012e",
-      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
-      "summary": "38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction — yet contract prices remain stubbornly high",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T12:15:00+00:00"
-    },
-    {
-      "id": "0cefb55d7d2f32f3",
-      "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
-      "summary": "Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T12:10:37+00:00"
-    },
-    {
-      "id": "2048f6599f4c79f9",
-      "title": "PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update",
-      "summary": "The Alienware Predator gets a new lease on life with components it could never even dream of.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/modder-gives-a-2003-alienware-predator-1-custom-loop-cooling-and-a-ryzen-5800x3d-update-and-alienware-itself-approves",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T11:50:00+00:00"
-    },
-    {
-      "id": "8639df9d8fb76699",
-      "title": "Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing",
-      "summary": "This brand-new high-refresh-rate monitor is only $107. The ViewSonic VX2726 is tremendous bang for your buck.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T11:33:04+00:00"
-    },
-    {
-      "id": "41d7dbad9a5c8beb",
-      "title": "Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99",
-      "summary": "There's a $450 saving to be had each on two iBuyPower gaming machines with an RTX 5060 Ti 16GB and AMD Ryzen 7 7800X3D, along with 1TB SSD, starting from $1,849.99.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T11:30:41+00:00"
-    },
-    {
-      "id": "c7bc2c65dfe0e495",
-      "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
-      "summary": "TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T11:25:00+00:00"
-    },
-    {
-      "id": "359c5aaf03b2ce7e",
-      "title": "Ancient board game Go resurrected as online quantum computer-powered experience",
-      "summary": "A quantum computer-powered version of the ancient boardgame Go went online today. Its maker, Moth, hopes to replicate how Google DeepMind’s AlphaGo helped usher AI into the mainstream a decade ago.",
-      "url": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T11:00:00+00:00"
-    },
-    {
-      "id": "995fb32450b59999",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "id": "41ca1e71c1d1023b",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "id": "1ac1aff26e827fce",
-      "title": "Unreal Fest Returns to Seattle in June 2027: Call for Proposals Now Open",
-      "summary": "Call for Proposals for Unreal Fest Seattle 2027 is now open. Interested in presenting a session at the event? Apply today and join us in the Emerald City for our flagship Unreal Fest of 2027.",
-      "url": "https://www.unrealengine.com/events/apply-to-present-at-unreal-fest-seattle-2027",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-12-17T00:00:00+00:00"
     }
   ],
   "sources": [
