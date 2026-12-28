@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T22:11:18.436771+00:00",
+  "updated_at": "2026-12-28T06:16:19.368131+00:00",
   "articles": [
+    {
+      "id": "296876172feaad39",
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-27T23:20:28+00:00"
+    },
     {
       "id": "b29c8e89143a188b",
       "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
@@ -2151,15 +2160,6 @@
       "category": "Jeux vidéo",
       "source": "Unreal Engine",
       "date": "2026-12-17T00:00:00+00:00"
-    },
-    {
-      "id": "d7903ab3748f2df6",
-      "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-      "summary": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-16T20:30:00+00:00"
     }
   ],
   "sources": [
