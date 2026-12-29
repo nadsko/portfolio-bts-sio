@@ -1,9 +1,99 @@
 {
-  "updated_at": "2026-12-29T14:56:37.238376+00:00",
+  "updated_at": "2026-12-29T23:31:05.003017+00:00",
   "articles": [
     {
+      "id": "952703a66568a058",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T20:49:42+00:00"
+    },
+    {
+      "id": "378059d5a45f8d70",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T19:59:46+00:00"
+    },
+    {
+      "id": "b0cb0b8dfa729fdd",
+      "title": "Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low",
+      "summary": "Upgrade your display with Samsung’s 32-inch Odyssey OLED G7 that's over $400 (45%) off. Snag a dual-mode 4K gaming monitor with a fast 165Hz refresh rate and speedy 330Hz at FHD for only $599 at Samsung.",
+      "url": "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T17:00:00+00:00"
+    },
+    {
+      "id": "1e6264e26bd1b231",
+      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles",
+      "summary": "Widespread reports of PS3 error 80010514 may be related to a latent manufacturing flaw in early game pressings. Some games released before 2010 fail to run even when in seemingly perfect condition. Affected discs still work on jailbroken consoles, indicating that damaged encrypti",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T16:45:00+00:00"
+    },
+    {
+      "id": "7b18eebb91074d08",
+      "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
+      "summary": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor.",
+      "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T16:06:35+00:00"
+    },
+    {
+      "id": "e9fa2f785c37dbdf",
+      "title": "Razer Barracuda V2 Pro review: Even more portable",
+      "summary": "Razer's Barracuda V2 Pro is a wireless headset with simultaneous audio, built-in and detachable mics, ANC, 70 hours of battery life, and a foldable design.",
+      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "id": "b0c49d2403a8341e",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "id": "01a75b27e3475967",
+      "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
+      "summary": "Somebody once gave me free will, and it was universally agreed that this was a bad idea.",
+      "url": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T15:30:19+00:00"
+    },
+    {
+      "id": "b035efee3b5efc62",
+      "title": "LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade",
+      "summary": "The LG gram Pro 17-inch is light for a laptop with discrete graphics, but a few details remain unknown.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T15:25:41+00:00"
+    },
+    {
+      "id": "bd67f24fda0718c2",
+      "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
+      "summary": "Kioxia’s Exceria G3 brings PCIe 5.0 speeds to the value end of the market and our ample 4TB sample proved capable in bursty, everyday use, but the drive has the usual QLC caveats and lackluster performance in some areas.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T15:03:14+00:00"
+    },
+    {
       "id": "c35d7a6d434acf59",
-      "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+      "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
       "summary": "A tool-assisted speedrun uncovered a new arbitrary code execution method in 'Super Mario Bros.,' letting players inject 6502 instructions with controller inputs alone. Hobbyists are now using the exploit to run neural networks, miniature language models, 'Pong,' and 'DOOM' in the",
       "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
       "category": "Hardware",
@@ -21,7 +111,7 @@
     },
     {
       "id": "af20a34bb0d7ae9b",
-      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 ban",
+      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
       "summary": "Anthropic, OpenAI, and other tech companies are spending hundreds of thousands of dollars on people who will help make their data centers more acceptable to surrounding communities.",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
       "category": "Hardware",
@@ -30,7 +120,7 @@
     },
     {
       "id": "1ce7594f0e885c54",
-      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas",
+      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
       "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
       "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
       "category": "Hardware",
@@ -39,7 +129,7 @@
     },
     {
       "id": "4d4e6ea634ae09ef",
-      "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+      "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
       "summary": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
       "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
       "category": "Hardware",
@@ -2070,96 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-18T13:20:37+00:00"
-    },
-    {
-      "id": "9f4bfc100f6becc6",
-      "title": "Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards",
-      "summary": "Over the last few years, laptop touchpads have increased in size. A number of design influences and technologies are behind the change.",
-      "url": "https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T12:50:00+00:00"
-    },
-    {
-      "id": "f3922b33d8e3000b",
-      "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
-      "summary": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping up production. But could this lower memory prices in China?",
-      "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T12:30:00+00:00"
-    },
-    {
-      "id": "039e54b34c85b489",
-      "title": "Researchers use AI to piece together a millennia-old Babylonian text",
-      "summary": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T12:30:00+00:00"
-    },
-    {
-      "id": "246228af095f3c3e",
-      "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-      "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T12:10:00+00:00"
-    },
-    {
-      "id": "9493c35b8ae726c2",
-      "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-      "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "id": "c8da7e9b4910558d",
-      "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set",
-      "summary": "Step into sim racing without breaking the bank",
-      "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T11:50:00+00:00"
-    },
-    {
-      "id": "d71a80afae7fe9de",
-      "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
-      "summary": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T11:30:00+00:00"
-    },
-    {
-      "id": "946063a25f90d793",
-      "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
-      "summary": "2026 was a record year for crypto hack losses, with a massive 210% increase from 2025.",
-      "url": "https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T11:00:00+00:00"
-    },
-    {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-18T05:00:13+00:00"
-    },
-    {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-18T00:00:00+00:00"
     }
   ],
   "sources": [
