@@ -1,9 +1,99 @@
 {
-  "updated_at": "2026-12-29T01:49:00.127429+00:00",
+  "updated_at": "2026-12-29T14:56:37.238376+00:00",
   "articles": [
     {
+      "id": "c35d7a6d434acf59",
+      "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+      "summary": "A tool-assisted speedrun uncovered a new arbitrary code execution method in 'Super Mario Bros.,' letting players inject 6502 instructions with controller inputs alone. Hobbyists are now using the exploit to run neural networks, miniature language models, 'Pong,' and 'DOOM' in the",
+      "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T14:46:22+00:00"
+    },
+    {
+      "id": "16dbfc1abed607be",
+      "title": "Silicon Power’s 4TB PCIe 4.0 SSD is now less than $0.12 cents per GB – at almost $100 off, it’s one of the best deals available for a 4TB PCIe 4.0 M.2 SSD",
+      "summary": "The Silicon Power 4TB UD90 PCIe 4.0 SSD is only 11.5 cents per GB at Newegg. It's a great option for anyone who doesn't need the fastest (or most expensive) drive.",
+      "url": "https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T14:45:46+00:00"
+    },
+    {
+      "id": "af20a34bb0d7ae9b",
+      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 ban",
+      "summary": "Anthropic, OpenAI, and other tech companies are spending hundreds of thousands of dollars on people who will help make their data centers more acceptable to surrounding communities.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T14:15:49+00:00"
+    },
+    {
+      "id": "1ce7594f0e885c54",
+      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas",
+      "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
+      "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T13:21:23+00:00"
+    },
+    {
+      "id": "4d4e6ea634ae09ef",
+      "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+      "summary": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "1ccced966473de1c",
+      "title": "Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises",
+      "summary": "Taiwan’s biggest PC brands have been stockpiling components to ensure they have enough parts to assemble laptops and desktops for the markets they serve. At the same time, the PCs they market are becoming less affordable and are experiencing double-digit sales declines.",
+      "url": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T12:42:51+00:00"
+    },
+    {
+      "id": "c8d7887c6eb48cd4",
+      "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
+      "summary": "Japanese researchers propose HBM-like memory cubes that offer 84GB capacity and 3.1 TB/s bandwidth.",
+      "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T12:30:00+00:00"
+    },
+    {
+      "id": "745928c57b9ed067",
+      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000",
+      "summary": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "id": "64f41ef8f97b487f",
+      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro",
+      "summary": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
+      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T11:30:00+00:00"
+    },
+    {
+      "id": "a75463fa6e8c81b1",
+      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
+      "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+      "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-29T11:00:00+00:00"
+    },
+    {
       "id": "d28663e3c0620f6f",
-      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics",
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness",
       "summary": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
       "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
       "category": "Hardware",
@@ -12,7 +102,7 @@
     },
     {
       "id": "f82db74e8086af69",
-      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush",
       "summary": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
       "category": "Hardware",
@@ -75,7 +165,7 @@
     },
     {
       "id": "67360f9d790911b3",
-      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, sensibly priced",
       "summary": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price.",
       "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
       "category": "Hardware",
@@ -2070,96 +2160,6 @@
       "category": "IA",
       "source": "Hugging Face",
       "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "9bdfb6317936e602",
-      "title": "December Epic learning content: Unreal Canvas, Gaussian splats, and more",
-      "summary": "The holidays are almost here, so we’re handing out a few gifts early. Explore Unreal Canvas and WebAssembly in UE 5.9, compare Verse and Blueprint, build massive open worlds, try Gaussian splats, and more in this month’s free learning content.",
-      "url": "https://www.unrealengine.com/learning/december-epic-learning-content-unreal-canvas-gaussian-splats-and-more",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "86879d9da1777316",
-      "title": "On, Dasher! Inside Brown Bag Films’ all-in Unreal Engine pipeline",
-      "summary": "Brown Bag Films made Dasher, its holiday special for Disney Junior and Disney+, entirely in Unreal Engine, keyframe animation included. Find out how moving to a real-time pipeline affected reviews, collaboration, and creative experimentation.",
-      "url": "https://www.unrealengine.com/spotlights/on-dasher-inside-brown-bag-films-all-in-unreal-engine-pipeline",
-      "category": "Jeux vidéo",
-      "source": "Unreal Engine",
-      "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "ef9e4bc38abeaba4",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-17T23:34:10+00:00"
-    },
-    {
-      "id": "0cd16d80c160db58",
-      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-      "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T20:30:00+00:00"
-    },
-    {
-      "id": "1e78c1efe23cc3b8",
-      "title": "Consumer external SSD prices plunge by up to 60% in Japan",
-      "summary": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T20:00:00+00:00"
-    },
-    {
-      "id": "36a8b508bb443e33",
-      "title": "Micron announces $25 billion HBM packaging facility in New York state",
-      "summary": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T20:00:00+00:00"
-    },
-    {
-      "id": "7604033deae51753",
-      "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
-      "summary": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T19:41:22+00:00"
-    },
-    {
-      "id": "26040c66e29ca444",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-17T19:24:18+00:00"
-    },
-    {
-      "id": "53ac09fdf54f9e72",
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
-      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "id": "ee706ac258555a12",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-17T17:52:43+00:00"
     }
   ],
   "sources": [
