@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-28T16:44:23.817333+00:00",
+  "updated_at": "2026-12-29T01:49:00.127429+00:00",
   "articles": [
     {
+      "id": "d28663e3c0620f6f",
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics",
+      "summary": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
+      "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T20:30:49+00:00"
+    },
+    {
+      "id": "f82db74e8086af69",
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "summary": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T20:00:00+00:00"
+    },
+    {
+      "id": "4f1aef74b07c6bb7",
+      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
+      "summary": "AI Overwatch Act, the Chip Security Act, and the MATCH Act set to become laws even without Trump's approval.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T18:38:36+00:00"
+    },
+    {
+      "id": "520a84025ebce6d5",
+      "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
+      "summary": "China's top legislators set to review a sweeping AI law draft that hopes to unify existing rules, create an oversight body, and set tiered safety standards for domestic and foreign AI. The law is expected to pass next year.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T18:00:00+00:00"
+    },
+    {
+      "id": "ea0fd7d06cd0e123",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
+      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T17:35:00+00:00"
+    },
+    {
+      "id": "4f76f38850470df3",
+      "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
+      "summary": "The U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies.",
+      "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T17:15:00+00:00"
+    },
+    {
+      "id": "7bc1bf104309cce4",
+      "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027",
+      "summary": "ASRock's sneak peek gives us a lot to look forward to at CES 2027. From new Z990 boards with M.2 sockets above the PCIe slot to massive 3,000W power supplies, new monitors, and AIOs, we'll be busy at CES",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-28T16:50:00+00:00"
+    },
+    {
       "id": "f1fcd3db51385846",
-      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war",
+      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
       "summary": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post centers around Anthropic's revised \"Claude Constitution,\" w",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
       "category": "Hardware",
@@ -30,7 +93,7 @@
     },
     {
       "id": "77a73eaf1907a086",
-      "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+      "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
       "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
       "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
       "category": "Hardware",
@@ -39,7 +102,7 @@
     },
     {
       "id": "ea103fa8699eb38d",
-      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — company throws in bonus 1TB FireCuda 530R, though original data is gone for good",
+      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
       "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
       "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
       "category": "Hardware",
@@ -48,7 +111,7 @@
     },
     {
       "id": "eeaab541937ca710",
-      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardwar",
+      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
       "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a tes",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
       "category": "Hardware",
@@ -57,7 +120,7 @@
     },
     {
       "id": "24bd40e31b350c2f",
-      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo",
       "summary": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
       "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
       "category": "Hardware",
@@ -66,7 +129,7 @@
     },
     {
       "id": "d17de365533d5f75",
-      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and y",
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
       "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography. Could do the same with dry ArF scanners, says analyst.",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
       "category": "Hardware",
@@ -75,7 +138,7 @@
     },
     {
       "id": "db240950cba4b084",
-      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices",
+      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713",
       "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
       "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
       "category": "Hardware",
@@ -111,7 +174,7 @@
     },
     {
       "id": "e38bd93494147eac",
-      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
       "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
       "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
       "category": "Hardware",
@@ -120,7 +183,7 @@
     },
     {
       "id": "7c7974119e5c7ea5",
-      "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027 — new lineup also includes 5K and ultrawide displays",
+      "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027",
       "summary": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes, while Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
       "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays",
       "category": "Hardware",
@@ -2097,69 +2160,6 @@
       "category": "IA",
       "source": "Hugging Face",
       "date": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "b3cf887e888918dd",
-      "title": "Flexible Floating Point Precision and Analysis in CCCL",
-      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
-      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-17T17:39:15+00:00"
-    },
-    {
-      "id": "3b76a6b5e0d5b796",
-      "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
-      "summary": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November. Console and accessory sales also increased year-over-year, though the Nintendo Switch 2 maintained its title as the best-sell",
-      "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T17:13:27+00:00"
-    },
-    {
-      "id": "1b1bd7951f14b228",
-      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
-      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "193deaf2017abdd4",
-      "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
-      "summary": "Broadcom and TOPPAN’s AST joint venture reportedly plans a glass substrate pilot line in Singapore, targeting operation in 2027.",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T16:35:00+00:00"
-    },
-    {
-      "id": "61e1d04e6f28239f",
-      "title": "Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160",
-      "summary": "There's a $160 saving on a 2TB MSI Spatium M560 SSD to be had right now, $60 cheaper than any other Gen 5 drive and down to $279.99 right now.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T16:30:00+00:00"
-    },
-    {
-      "id": "634675694631229c",
-      "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
-      "summary": "A former Samsung and CXMT employee was sentenced to eight years in prison yesterday for handing over a CXMT organizational chart and employee names to South Korean intelligence.",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-17T16:15:00+00:00"
-    },
-    {
-      "id": "cb959f09b36c6194",
-      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-      "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
-      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-17T16:00:00+00:00"
     }
   ],
   "sources": [
