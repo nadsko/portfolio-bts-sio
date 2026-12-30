@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-30T14:13:21.604388+00:00",
+  "updated_at": "2026-12-30T23:34:50.201846+00:00",
   "articles": [
+    {
+      "id": "c8f672d5cfdf7afc",
+      "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+      "summary": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T18:59:33+00:00"
+    },
+    {
+      "id": "efd0acc582d07cc4",
+      "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "summary": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T18:15:00+00:00"
+    },
+    {
+      "id": "e8cb339883408782",
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T17:45:00+00:00"
+    },
+    {
+      "id": "bf180e6fd628c01e",
+      "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and fun",
+      "summary": "3D printer maker Bambu Lab is crowing about its successful Let’s Make It Fund drone race. Aerospace engineer Ben Biggs won the event with his Blackbird drone achieving a top speed of 727.4 km/h (451 mph) in a two-way average race.",
+      "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T17:09:48+00:00"
+    },
+    {
+      "id": "4d67f2bc265d211e",
+      "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot",
+      "summary": "Our monitor expert called this \"one of the best HDR OLEDs I’ve reviewed\" and a \"good value\" just last month when it was $900.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T16:39:16+00:00"
+    },
+    {
+      "id": "d726960716cab424",
+      "title": "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors",
+      "summary": "The WL-UTD62M is a solid Thunderbolt 5 dock from Wavlink, offering port variety and consistent performance.",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "id": "15d0de84236a8e3f",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "category": "BTS SIO",
+      "source": "GitHub Blog",
+      "date": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "id": "01d5dbbfc578622f",
+      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 ",
+      "summary": "An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let the underutilized NPU handle frame generation.",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T15:45:11+00:00"
+    },
+    {
+      "id": "9e53f3a6958ad742",
+      "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "summary": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T15:08:53+00:00"
+    },
     {
       "id": "5d809cac41b5e4c9",
       "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
@@ -21,7 +102,7 @@
     },
     {
       "id": "371c805ed82b442e",
-      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extrem",
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
       "summary": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
       "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
       "category": "Hardware",
@@ -30,7 +111,7 @@
     },
     {
       "id": "b5af9150749e2390",
-      "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems",
+      "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool",
       "summary": "ReBIOS is a free, open-source tool that allows legacy BIOS booting back from UEFI-only PCs by running SeaBIOS under a minimal hypervisor.",
       "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
       "category": "Hardware",
@@ -2079,87 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-19T11:05:00+00:00"
-    },
-    {
-      "id": "2278e1f17d7aa7e0",
-      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-      "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T21:30:00+00:00"
-    },
-    {
-      "id": "72d2a72de57b5858",
-      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "summary": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
-      "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T21:00:00+00:00"
-    },
-    {
-      "id": "ddfd3dea30ddc89d",
-      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-      "summary": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
-      "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T20:30:00+00:00"
-    },
-    {
-      "id": "d7786c4b887198e7",
-      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "summary": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T20:02:02+00:00"
-    },
-    {
-      "id": "a9d51b3870305f6b",
-      "title": "For the first time in 7 years, research teams unlock new superconductivity record",
-      "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
-      "url": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T17:45:00+00:00"
-    },
-    {
-      "id": "19ff7b9ef8b0eb70",
-      "title": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour",
-      "summary": "After gamers complained about console overheating, Sony revealed some of its most interesting quality and reliability tests, including a cigarette smoking test, a dust test, intense vibration testing, and more.",
-      "url": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T17:16:44+00:00"
-    },
-    {
-      "id": "d19121d78f4ce345",
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "category": "IA",
-      "source": "NVIDIA Developer",
-      "date": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "id": "ae19d2227e537220",
-      "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
-      "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T16:45:00+00:00"
-    },
-    {
-      "id": "0c7aff9feab3d669",
-      "title": "TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban",
-      "summary": "TP-Link Systems gets a rebrand to Arqorem in the latest effort to appease US regulators",
-      "url": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T16:30:00+00:00"
     }
   ],
   "sources": [
