@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-30T06:12:24.787490+00:00",
+  "updated_at": "2026-12-30T14:13:21.604388+00:00",
   "articles": [
     {
+      "id": "5d809cac41b5e4c9",
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "summary": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application.",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T13:20:00+00:00"
+    },
+    {
+      "id": "1076f6d607737740",
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "id": "371c805ed82b442e",
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extrem",
+      "summary": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T12:40:00+00:00"
+    },
+    {
+      "id": "b5af9150749e2390",
+      "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems",
+      "summary": "ReBIOS is a free, open-source tool that allows legacy BIOS booting back from UEFI-only PCs by running SeaBIOS under a minimal hypervisor.",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T12:20:00+00:00"
+    },
+    {
+      "id": "cab9b68bb227e2c1",
+      "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+      "summary": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "id": "94afd9b57d940633",
+      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
+      "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T11:30:00+00:00"
+    },
+    {
+      "id": "e3db4cad27c3774f",
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+      "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-30T11:00:00+00:00"
+    },
+    {
       "id": "952703a66568a058",
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
       "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
       "category": "Hardware",
@@ -12,7 +75,7 @@
     },
     {
       "id": "378059d5a45f8d70",
-      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
       "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
       "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
       "category": "Hardware",
@@ -2097,69 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-18T16:30:00+00:00"
-    },
-    {
-      "id": "e0dda1308752e25f",
-      "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
-      "summary": "Gainward started selling a \"new\" RTX 3070 Ti in China, confirming previous rumors.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T16:20:00+00:00"
-    },
-    {
-      "id": "4d447d25e91bcbb4",
-      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-      "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and the public grid can't be ignored when discussing how a data center impacts the ",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "335585030f1da7f4",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "category": "BTS SIO",
-      "source": "GitHub Blog",
-      "date": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "e101b386595a568a",
-      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
-      "summary": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs deeper: the fundamental platform performance of Strix and Gorgon Halo just isn't ",
-      "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T15:15:59+00:00"
-    },
-    {
-      "id": "67c6349c50ea05f7",
-      "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
-      "summary": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
-      "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "id": "9fcb79a8c6fdc5d4",
-      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
-      "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T13:52:28+00:00"
-    },
-    {
-      "id": "cc5b22c47320292f",
-      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
-      "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-18T13:20:37+00:00"
     }
   ],
   "sources": [
