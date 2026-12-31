@@ -1,9 +1,90 @@
 {
-  "updated_at": "2026-12-31T14:25:56.110907+00:00",
+  "updated_at": "2026-12-31T23:31:36.736888+00:00",
   "articles": [
     {
+      "id": "e0d8de49105ac245",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates ",
+      "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate ",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T19:52:04+00:00"
+    },
+    {
+      "id": "f7df64f6b7a18aee",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T19:07:12+00:00"
+    },
+    {
+      "id": "36e94a319323d7e1",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T18:10:58+00:00"
+    },
+    {
+      "id": "20adde333ee426b7",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between Decemb",
+      "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T17:32:23+00:00"
+    },
+    {
+      "id": "1d44e7424a490a4f",
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+      "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T17:00:00+00:00"
+    },
+    {
+      "id": "4ef9e68093809d9d",
+      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+      "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T16:47:27+00:00"
+    },
+    {
+      "id": "33a9693ffae3ab72",
+      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+      "summary": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T16:12:36+00:00"
+    },
+    {
+      "id": "76441954f37fba8a",
+      "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
+      "summary": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable performance.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "id": "b6a55c9eb49f061f",
+      "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279",
+      "summary": "Get yourself a 44% saving on an entry-level Anycubic Kobra 4 Combo, making it a fantastic entry-level 3D printer offer to turn all of those PLA dreams into reality.",
+      "url": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2026-12-31T14:43:40+00:00"
+    },
+    {
       "id": "63f092ec6cdcd981",
-      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exempti",
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
       "summary": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracke",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
       "category": "Hardware",
@@ -12,7 +93,7 @@
     },
     {
       "id": "d78c5a434df9cf98",
-      "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance — year-on-year 10% speed bump is welcome news for open-source gamers.",
+      "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
       "summary": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10% speed bump is welcome news for open-source gamers.",
       "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
       "category": "Hardware",
@@ -21,7 +102,7 @@
     },
     {
       "id": "8d0d536c2ab0161a",
-      "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
+      "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
       "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
       "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
       "category": "Hardware",
@@ -30,7 +111,7 @@
     },
     {
       "id": "8392bffc163d15b0",
-      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
       "summary": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
       "category": "Hardware",
@@ -39,7 +120,7 @@
     },
     {
       "id": "a21a390254bae0cf",
-      "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+      "title": "Silver smuggling seizures surge 7X in Hong Kong",
       "summary": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
       "category": "Hardware",
@@ -48,7 +129,7 @@
     },
     {
       "id": "f643cae9172f4f7b",
-      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
+      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
       "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
       "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
       "category": "Hardware",
@@ -57,7 +138,7 @@
     },
     {
       "id": "7f7c380507228356",
-      "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
+      "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
       "summary": "A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But after the company extended him a generous replacement offer with a newer drive, he had to embark on a monthslong adventure to actually receive a replacement.",
       "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
       "category": "Hardware",
@@ -225,6 +306,15 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-30T11:00:00+00:00"
+    },
+    {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "952703a66568a058",
@@ -2070,96 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-20T12:25:00+00:00"
-    },
-    {
-      "id": "76171b71d7be65c4",
-      "title": "Unofficial GTA 6 Linux port clears 30 FPS",
-      "summary": "PengVIn has achieved a 97.2% playability rating on the community-run PortWatchVI GTA VI port tracker.",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T12:10:00+00:00"
-    },
-    {
-      "id": "55c7df6b5b341d0d",
-      "title": "Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
-      "summary": "At least 130 natural gas power plants are being proposed to deliver power to AI data centers across the United States.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T11:50:00+00:00"
-    },
-    {
-      "id": "ca1685375522bf94",
-      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
-      "summary": "OpenDingo said that only 5,383 websites out of the 40,2156 it has tested confirmed and followed visitors' requests to not be tracked.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "id": "7202683629cf372b",
-      "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
-      "summary": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
-      "url": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T16:50:00+00:00"
-    },
-    {
-      "id": "59c996050482f955",
-      "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-      "summary": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.",
-      "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T16:20:00+00:00"
-    },
-    {
-      "id": "38a8eb00e9fac618",
-      "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
-      "summary": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOLED FHD panel with 540 Hz. With special color modes and a unique feature set, it’s ready to take on and serve the most skilled and hardcore gamers.",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T16:00:00+00:00"
-    },
-    {
-      "id": "185c778863b9ccd0",
-      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-      "summary": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T15:50:00+00:00"
-    },
-    {
-      "id": "dc7ce994c84471c3",
-      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-      "summary": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T15:20:00+00:00"
-    },
-    {
-      "id": "839fec11869dda69",
-      "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
-      "summary": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RTX 3080 inside.",
-      "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T14:50:00+00:00"
-    },
-    {
-      "id": "27f7493cce14a512",
-      "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
-      "summary": "After months of issues with an NZXT prebuilt, this Redditor got a replacement PC, only to run into more problems.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-19T14:30:00+00:00"
     }
   ],
   "sources": [
