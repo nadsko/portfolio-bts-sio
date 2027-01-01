@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T23:31:36.736888+00:00",
+  "updated_at": "2027-01-01T06:45:08.702420+00:00",
   "articles": [
     {
       "id": "e0d8de49105ac245",
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates ",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
       "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate ",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
       "category": "Hardware",
@@ -12,7 +12,7 @@
     },
     {
       "id": "f7df64f6b7a18aee",
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
       "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
       "category": "Hardware",
@@ -21,7 +21,7 @@
     },
     {
       "id": "36e94a319323d7e1",
-      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
       "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
       "category": "Hardware",
@@ -30,7 +30,7 @@
     },
     {
       "id": "20adde333ee426b7",
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between Decemb",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
       "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
       "category": "Hardware",
