@@ -1,6 +1,177 @@
 {
-  "updated_at": "2027-01-01T06:45:08.702420+00:00",
+  "updated_at": "2027-01-01T19:47:04.947926+00:00",
   "articles": [
+    {
+      "id": "e234e27d94f8dbb5",
+      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+      "summary": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T19:10:18+00:00"
+    },
+    {
+      "id": "244022302ccb6015",
+      "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
+      "summary": "The Ryzen 7 7800X3D is still an incredibly solid CPU, and you can now get it for $120 off.",
+      "url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T18:20:41+00:00"
+    },
+    {
+      "id": "37b316b6bfc0760f",
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore",
+      "summary": "The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T18:02:37+00:00"
+    },
+    {
+      "id": "a7e7fc1e68f2e045",
+      "title": "Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD",
+      "summary": "Asus’ ROG Strix XG27UCMG is a 27-inch 4K IPS gaming monitor with refresh rates from 240 to 488 Hz, Adaptive-Sync, ELMB Sync, DisplayHDR 400, and wide gamut color. It can adapt to a huge variety of gaming systems and situations.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T17:36:33+00:00"
+    },
+    {
+      "id": "3b150ceda9b2beb2",
+      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+      "summary": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T16:20:00+00:00"
+    },
+    {
+      "id": "f0ee2c641ee23c07",
+      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design",
+      "summary": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
+      "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "id": "98d699095c9e694d",
+      "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+      "summary": "An air fryer has been transformed into a KFC Console-a-like gaming PC by one of our favorite crazed modders. Frustrated by the quiet abandonment of the Cooler Master KFC Console, TrashBench took one of the trendy tiny ovens and ripped out 'everything here that does actually warm ",
+      "url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T15:24:15+00:00"
+    },
+    {
+      "id": "793580c4813a0b4d",
+      "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+      "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T15:00:00+00:00"
+    },
+    {
+      "id": "b8c445a56ffbc49e",
+      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+      "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T14:40:00+00:00"
+    },
+    {
+      "id": "20ae9a67252e1109",
+      "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+      "summary": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+      "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T14:20:00+00:00"
+    },
+    {
+      "id": "526f960b114c6355",
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+      "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "253e26c445574aec",
+      "title": "Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font",
+      "summary": "These aren't new methods of stealing personal data, but they're still subtle and effective.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/malicious-1-pixel-image-on-checkout-page-triggers-credit-card-skimmer-disguised-javascript-steals-details-while-allowing-the-purchase-to-go-through",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T13:50:00+00:00"
+    },
+    {
+      "id": "e5b58d2d0cc2cb9f",
+      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+      "summary": "TrendForce believes that client SSDs may get cheaper in the coming months amid limited demand from PC makers and price cuts by NAND producers.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T13:40:00+00:00"
+    },
+    {
+      "id": "af9877b3452aab33",
+      "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'",
+      "summary": "Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing \"cooked, even burnt to a crisp.\"",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T13:20:00+00:00"
+    },
+    {
+      "id": "c3cbd76e8e75aa61",
+      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+      "summary": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "f942c08beab53cdd",
+      "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
+      "summary": "Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network’s AI agents.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T12:40:00+00:00"
+    },
+    {
+      "id": "4e3792982a6543fb",
+      "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
+      "summary": "AI agents can withstand the tedious negotiation process of finding and buying a car.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T12:20:00+00:00"
+    },
+    {
+      "id": "f721b6672e2d1b6a",
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+      "summary": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "id": "4eca8e7c5cd438f6",
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+      "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T11:40:00+00:00"
+    },
     {
       "id": "e0d8de49105ac245",
       "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
@@ -164,6 +335,15 @@
       "date": "2026-12-31T11:00:00+00:00"
     },
     {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "category": "IA",
+      "source": "Hugging Face",
+      "date": "2026-12-31T00:00:00+00:00"
+    },
+    {
       "id": "c8f672d5cfdf7afc",
       "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
       "summary": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically.",
@@ -306,15 +486,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-30T11:00:00+00:00"
-    },
-    {
-      "id": "bd9980bea6647d2d",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "category": "IA",
-      "source": "Hugging Face",
-      "date": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "952703a66568a058",
@@ -1989,177 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "id": "acfba8004c90c652",
-      "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
-      "summary": "Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 386, with setup taking 12 hours in 86Box.",
-      "url": "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T10:25:00+00:00"
-    },
-    {
-      "id": "82625881d425478c",
-      "title": "XGIMI built a laser engraver with a projector inside",
-      "summary": "Projection company XGIMI brings its light expertise to consumer lasers.",
-      "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T20:00:00+00:00"
-    },
-    {
-      "id": "3132d3d88d597aea",
-      "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
-      "summary": "This Klipper eight-tool 3D printer undercuts Bambu Lab’s H3C.",
-      "url": "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T19:00:00+00:00"
-    },
-    {
-      "id": "6d0ed4118c8d56be",
-      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
-      "summary": "Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T16:31:45+00:00"
-    },
-    {
-      "id": "f6152efa522e83ca",
-      "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
-      "summary": "Taiwanese power supply specialist FSP has released a new range of EnerXCube PC PSUs designed to keep your desktop running after a power outage or blackout using a built-in LiFePO4 battery backup.",
-      "url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T16:25:00+00:00"
-    },
-    {
-      "id": "c3e9fcbff1569811",
-      "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
-      "summary": "Try Meshy 7.5, Meshy's newest AI 3D model generator, for 70% off. New customers pay only $6 for the first month with an exclusive Tom's Hardware code.",
-      "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T16:15:00+00:00"
-    },
-    {
-      "id": "5cb42fa46af8d11e",
-      "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
-      "summary": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T16:05:00+00:00"
-    },
-    {
-      "id": "bb3f03a223efb182",
-      "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
-      "summary": "be quiet!'s flagship returns with a CWT-built Titanium platform, an 800W fanless window, and IO Center software that moves fan and rail control into Windows.",
-      "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T16:00:00+00:00"
-    },
-    {
-      "id": "3837a7be91336542",
-      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-      "summary": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results. EFF hopes that its browser extension will encourage Google to extend its native opt-",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T15:45:00+00:00"
-    },
-    {
-      "id": "e6faec23afa43e6e",
-      "title": "Intel-backed open-source AV2 encoder is now available for testing",
-      "summary": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
-      "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T15:28:38+00:00"
-    },
-    {
-      "id": "ecac067c7f00d8d5",
-      "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
-      "summary": "The team removed matrix multiplication from LLM processing and replaced it with more basic arithmetic to reduce power and memory demands of AI inference.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T15:10:00+00:00"
-    },
-    {
-      "id": "8759334adfb015c0",
-      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
-      "summary": "SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print with the real camera footage on his P1S.",
-      "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T14:50:00+00:00"
-    },
-    {
-      "id": "66967374c950788a",
-      "title": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
-      "summary": "Stuttometer runs quietly in the background, and when it detects a frame spike, it freezes a ~280 ms window of evidence and writes a ranked, structured report of likely causes. It's free to download from GitHub, though the developer has mainly tested it on AMD hardware, and some f",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T14:30:00+00:00"
-    },
-    {
-      "id": "1c664324ae416d1a",
-      "title": "Redditor says a stranger keeps remotely hijacking their 3D printer, starting rogue Christmas prints",
-      "summary": "A Redditor with a rogue Creality K2 Combo asked for tech help yesterday on r/Creality, claiming a mysterious outsider was hijacking their machine.",
-      "url": "https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "id": "4b7a654eae13d2ab",
-      "title": "Drones achieved 12-hour flight time using ground-based 225W laser power",
-      "summary": "Japanese startup SolaNika has claimed a 'world record' flight endurance feat, with its electric drones remaining airborne for 12 hours straight using laser beam power.",
-      "url": "https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T13:40:00+00:00"
-    },
-    {
-      "id": "3373709301fd8f94",
-      "title": "MSI’s Doctor Doom RTX 5070 hits the U.S. at $939.99 — just $10 more than the standard Ventus 2X OC, with a 12 cm Doom figure included",
-      "summary": "Skip the plain Ventus 2X OC. MSI’s Doctor Doom RTX 5070 costs just $10 more at $939.99 on Newegg, and it throws in a 12 cm collectible Doom figure.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T13:10:00+00:00"
-    },
-    {
-      "id": "ce15826a195b160f",
-      "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-      "summary": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T12:50:00+00:00"
-    },
-    {
-      "id": "e5e388aa68ae53af",
-      "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
-      "summary": "UT Dallas students make a robotic arm play an aim-training game, even beating some of its creators.",
-      "url": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T12:30:00+00:00"
-    },
-    {
-      "id": "b5b334606da61797",
-      "title": "Flipper Zero used as a live GPU monitor to monitor stats",
-      "summary": "Flipper Zero, the popular pocket-sized hardware hacking and electronics multitool, has been demonstrated working as a handy GPU monitoring gadget.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-20T12:25:00+00:00"
     }
   ],
   "sources": [
