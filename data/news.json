@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T19:47:04.947926+00:00",
+  "updated_at": "2027-01-02T06:00:19.252513+00:00",
   "articles": [
+    {
+      "id": "af25e6f912983f5d",
+      "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+      "summary": "With a 43% price drop, it's hard to say no to this enormous Samsung display.",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-01T21:43:18+00:00"
+    },
     {
       "id": "e234e27d94f8dbb5",
       "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
@@ -2151,15 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-21T11:20:00+00:00"
-    },
-    {
-      "id": "ec01d3e0181126ba",
-      "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-      "summary": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T11:00:00+00:00"
     }
   ],
   "sources": [
