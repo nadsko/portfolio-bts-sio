@@ -1,6 +1,69 @@
 {
-  "updated_at": "2027-01-02T06:00:19.252513+00:00",
+  "updated_at": "2027-01-02T13:36:12.104603+00:00",
   "articles": [
+    {
+      "id": "53ebc38f9529b368",
+      "title": "LimeWire offshoot builds a BitTorrent client for AI agents — defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users",
+      "summary": "FrostWire’s BitTorrent client for AI agents searches The Pirate Bay and YTS by default and leaves rights checks to the user.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T13:30:00+00:00"
+    },
+    {
+      "id": "ab8edfb2abf252d8",
+      "title": "Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
+      "summary": "A security researcher found the original source code of the Morris worm, a piece of software that spread to an estimated 10% of the 1988 internet, causing widespread outages across military, government, and university systems.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T13:00:00+00:00"
+    },
+    {
+      "id": "e5ff5b3ffe36316d",
+      "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crun",
+      "summary": "Scientists at UC Berkeley claim that they have 'mapped out the entire brain network involved in human navigation' and it’s all thanks to researchers playing driving games while entombed in fMRI machines.",
+      "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T12:40:00+00:00"
+    },
+    {
+      "id": "c69328271196151f",
+      "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outrea",
+      "summary": "Data center companies are trying a different tactic to get their projects and sites back on track.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T12:20:00+00:00"
+    },
+    {
+      "id": "1c933adb92e7c8ad",
+      "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones — adds up to 30 minutes of battery life and cuts noise by 4dB",
+      "summary": "Intel just patented a closed feedback loop to eliminate laptop coil whine, and the solution works exactly like ANC headphones. Mics pick up on the audible buzz and adjust the power supplied to drop the noise back below audible range without significantly denting power efficiency ",
+      "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "id": "9edd35726c1573c3",
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+      "summary": "PewDiePie has released Ajax, a free ‘uncensored’ AI model for home PCs that he trained at home from Alibaba’s Qwen3.5-9B.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T11:30:00+00:00"
+    },
+    {
+      "id": "0fc287e324350bbd",
+      "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with",
+      "summary": "Linux kernel dev cleans up bit-rot in Motorola 68000 CPU support so his Sun 3 workstation lives again — many 1980s machines gets a new lease on life thanks to Claude's AI assistance",
+      "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+      "category": "Hardware",
+      "source": "Tom’s Hardware",
+      "date": "2027-01-02T11:00:00+00:00"
+    },
     {
       "id": "af25e6f912983f5d",
       "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
@@ -2097,69 +2160,6 @@
       "category": "Hardware",
       "source": "Tom’s Hardware",
       "date": "2026-12-21T13:20:00+00:00"
-    },
-    {
-      "id": "e072b0211df7fdac",
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history",
-      "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T12:57:20+00:00"
-    },
-    {
-      "id": "ce6fcbda0f134930",
-      "title": "New 'low-sophistication' industrial malware attacks 100 US water utilities",
-      "summary": "New Turntag malware affects industrial operations with internet-exposed controllers without needing passwords or authorization.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-low-sophistication-industrial-malware-attacks-100-us-water-utilities-nearly-undetectable-turntag-malware-uses-a-total-of-400-lines-of-code-to-attack-industrial-control-systems-exposed-to-the-internet",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T12:50:00+00:00"
-    },
-    {
-      "id": "3288d27f3b8e66bc",
-      "title": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed",
-      "summary": "PS4-EDK2 installs and runs Windows 10 or 11 directly on PS4 hardware through a custom firmware and driver package. It joins winFour, a similar tool, as the first",
-      "url": "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T12:25:00+00:00"
-    },
-    {
-      "id": "797d23b5daf594dc",
-      "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
-      "summary": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T12:05:00+00:00"
-    },
-    {
-      "id": "734f82e034f40639",
-      "title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately",
-      "summary": "Grab RAM for just $295 with the AMD Ryzen 7 9800X3D and an Asus X870E gaming motherboard in this Newegg combo bundle for $1,028.98 with a $205 discount.",
-      "url": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T11:55:00+00:00"
-    },
-    {
-      "id": "443e607546cd4c3c",
-      "title": "South Carolina county approves three new AI data centers despite its own ban",
-      "summary": "The ban has previously been described as ‘toothless.’",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T11:45:00+00:00"
-    },
-    {
-      "id": "422fe8184f254005",
-      "title": "U.S. Senate passes overnight chip export control package targeting China",
-      "summary": "It seems that Congress is taking AI chip export controls in its own hands.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
-      "category": "Hardware",
-      "source": "Tom’s Hardware",
-      "date": "2026-12-21T11:20:00+00:00"
     }
   ],
   "sources": [
